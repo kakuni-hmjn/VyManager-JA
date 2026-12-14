@@ -1,0 +1,223 @@
+{
+  "categories": {
+    "networkMonitoring": "ネットワーク監視",
+    "proxy": "プロキシ"
+  },
+  "apps": {
+    "adguard-home": {
+      "tagline": "ネットワーク全体の広告とトラッカーをブロック",
+      "description": "ネットワーク上のすべてのデバイスで広告とトラッキングをブロックします。AdGuard Homeはコンテンツフィルタリング機能を内蔵したDNSサーバーとして動作し、クライアント側のソフトウェアは不要です。",
+      "fields": {
+        "memory": {
+          "label": "メモリ（MB）"
+        },
+        "timezone": {
+          "label": "タイムゾーン",
+          "description": "例：America/New_York、Europe/London、UTC"
+        }
+      }
+    },
+    "adguard-dnsproxy-doq": {
+      "tagline": "VyOS PowerDNS向けローカルDNS-over-QUICアップストリームプロキシ",
+      "description": "VyOS上でAdGuard dnsproxyをローカル実行し、組み込みのPowerDNS Recursorがクエリを暗号化されたDNS-over-QUICアップストリームへ転送できるようにします。PowerDNSをLANのDNSサーバーとして引き続き使用する環境向けです。",
+      "fields": {
+        "memory": {
+          "label": "メモリ（MB）",
+          "description": "dnsproxyは軽量です。クエリ量が通常より多い場合にのみ増やしてください。"
+        },
+        "listenAddress": {
+          "label": "ローカル待受アドレス",
+          "description": "VyOS上のPowerDNSからこのコンテナへローカル転送する場合は、127.0.0.1を使用してください。"
+        },
+        "listenPort": {
+          "label": "ローカル待受ポート",
+          "description": "dnsproxyがローカルで待ち受けるポートです。通常、VyOSのPowerDNSがLANのDNSで53番ポートを使用するため、53は避けてください。"
+        },
+        "upstream": {
+          "label": "DoQアップストリーム",
+          "description": "暗号化されたアップストリームDNSリゾルバーです。"
+        },
+        "bootstrap1": {
+          "label": "ブートストラップDNS 1",
+          "description": "暗号化DNSが確立される前にアップストリームのホスト名を解決するために使用するブートストラップリゾルバーです。"
+        },
+        "bootstrap2": {
+          "label": "ブートストラップDNS 2",
+          "description": "2番目のブートストラップリゾルバーです。汎用ウィザードでは条件に応じて引数を省略できないため、必須項目となっています。"
+        },
+        "upstreamMode": {
+          "label": "アップストリームモード",
+          "description": "dnsproxyのアップストリーム選択モードです。",
+          "options": {
+            "load_balance": "負荷分散",
+            "parallel": "並列",
+            "fastest_addr": "最速アドレス"
+          }
+        },
+        "timeout": {
+          "label": "アップストリームのタイムアウト",
+          "description": "送信DNSクエリのタイムアウト時間です。"
+        }
+      }
+    },
+    "nprobe": {
+      "tagline": "IPSを内蔵したNetFlow/IPFIXコレクター",
+      "description": "ntop nProbeは、IPS機能を内蔵した高性能なNetFlow v5/v9/IPFIXプローブおよびコレクターです。",
+      "fields": {
+        "memory": {
+          "label": "メモリ（MB）",
+          "description": "メモリ上限です。トラフィック量の多い環境では増やしてください。"
+        },
+        "nfqueue": {
+          "description": "ファイアウォールルールで使用するNFキューを設定します。"
+        }
+      },
+      "files": {
+        "ipsRules": "IPSルール"
+      }
+    },
+    "ntopng": {
+      "tagline": "高性能なWebベースのネットワークトラフィック監視",
+      "description": "ntop ntopngは、ネットワーク使用状況を表示するネットワークトラフィックプローブです。NetFlow/sFlowとパケット解析をサポートし、最新のWebインターフェースを提供します。VyOSルーターのトラフィックを詳細に調査するのに最適です。",
+      "fields": {
+        "memory": {
+          "label": "メモリ（MB）",
+          "description": "多数のフローを追跡する場合、ntopngは大量のメモリを使用することがあります。"
+        },
+        "interface": {
+          "label": "ネットワークインターフェース",
+          "description": "監視するインターフェースです（例：eth0、bond0、eth1）。"
+        },
+        "webPort": {
+          "label": "Webインターフェースポート",
+          "description": "ntopng Web UI用のポートです。"
+        }
+      },
+      "files": {
+        "licenseFile": "ライセンスファイル"
+      }
+    },
+    "pihole": {
+      "tagline": "ネットワーク全体の広告をブロック",
+      "description": "DNSベースのフィルタリングを使用して、ネットワーク上のすべてのデバイスで広告とトラッカーをブロックします。Pi-holeにはWebインターフェースが含まれています。",
+      "fields": {
+        "password": {
+          "label": "管理者パスワード",
+          "description": "Web管理インターフェースのパスワードです。",
+          "placeholder": "安全なパスワードを設定"
+        },
+        "timezone": {
+          "label": "タイムゾーン",
+          "description": "例：America/Chicago、Europe/London"
+        },
+        "memory": {
+          "label": "メモリ（MB）"
+        },
+        "webPort": {
+          "label": "Webインターフェースポート",
+          "description": "Pi-hole Web UI用のポートです。"
+        }
+      }
+    },
+    "nginx-proxy-manager": {
+      "tagline": "美しいUIを備えたリバースプロキシ",
+      "description": "Let's Encryptによる無料SSLを利用して、ネットワーク上のWebサービスを公開します。プロキシホスト、リダイレクト、ストリームを使いやすいWebインターフェースから管理できます。"
+    },
+    "technitium-dns": {
+      "tagline": "Webコンソールを備えた高機能なセルフホスト型DNSサーバー",
+      "description": "ポート5380のWebコンソールを備えた、フル機能のオープンソースDNSサーバー。DNS-over-HTTPS、DNS-over-TLS、DNSSEC、ゾーン管理、広告ブロック、クエリログに対応しています。",
+      "fields": {
+        "serverDomain": {
+          "label": "サーバードメイン",
+          "description": "このDNSサーバーが自身の識別に使用するプライマリドメイン名。"
+        }
+      }
+    },
+    "netbird-cloud": {
+      "name": "NetBird（クラウド）",
+      "tagline": "設定不要のWireGuardメッシュVPN — NetBird Cloudで管理",
+      "description": "このルーターをWireGuardピアとしてNetBird Cloudメッシュに参加させます。セットアップキーを貼り付けるだけで、NetBirdがコントロールプレーンを運用するため、ご自身でホストする必要はありません。",
+      "fields": {
+        "setupKey": {
+          "label": "セットアップキー",
+          "description": "NetBirdダッシュボードのSetup Keysで生成してください。エージェントを無人登録するために必要です。"
+        },
+        "hostname": {
+          "label": "ピア名",
+          "description": "NetBirdネットワークでこのピアに表示される名前です。"
+        }
+      }
+    },
+    "netbird-selfhosted": {
+      "name": "NetBird（セルフホスト）",
+      "tagline": "独自のNetBirdコントロールプレーンを使用するWireGuardメッシュVPN",
+      "description": "このルーターをWireGuardピアとしてNetBirdメッシュに参加させ、ご自身でホストするNetBirdサーバーに接続します。管理URLとセットアップキーを追加してください。",
+      "fields": {
+        "managementUrl": {
+          "label": "管理URL",
+          "description": "セルフホスト型NetBird ManagementサーバーのURLです（スキームとポートを含めてください）。"
+        },
+        "setupKey": {
+          "label": "セットアップキー",
+          "description": "セルフホスト型NetBirdダッシュボードのSetup Keysで生成してください。エージェントを無人登録するために必要です。"
+        },
+        "hostname": {
+          "label": "ピア名",
+          "description": "NetBirdネットワークでこのピアに表示される名前です。"
+        }
+      }
+    },
+    "tailscale-cloud": {
+      "name": "Tailscale（クラウド）",
+      "tagline": "Tailscaleが管理する、設定不要のWireGuardメッシュVPN",
+      "description": "このルーターをWireGuardピアとしてTailscaleのtailnetに参加させます。認証キーを貼り付ければ、コントロールプレーンはTailscaleによって運用されるため、ホストするものはありません。",
+      "fields": {
+        "authKey": {
+          "label": "認証キー",
+          "description": "Tailscale管理コンソールの「Settings → Keys」で生成してください。ノードを無人で登録するために必要です。"
+        },
+        "hostname": {
+          "label": "マシン名",
+          "description": "このマシンがtailnet内で表示される名前。"
+        },
+        "advertiseRoutes": {
+          "label": "アドバタイズするルート",
+          "description": "任意。このルーターがtailnetにアドバタイズするサブネットをカンマ区切りで指定します（サブネットルーター）。指定しない場合は空欄のままにしてください。ルートは管理コンソールでの承認が別途必要です。"
+        }
+      }
+    },
+    "tailscale-headscale": {
+      "tagline": "セルフホスト型Headscaleサーバーに接続するTailscaleクライアント",
+      "description": "このルーターをWireGuardピアとしてHeadscale管理のメッシュに参加させます。Tailscaleクライアントはそのまま使用し、login-server URLを介して自分でホストするHeadscaleサーバーに接続します。",
+      "fields": {
+        "loginServer": {
+          "label": "ログインサーバーのURL",
+          "description": "セルフホストしているHeadscaleサーバーのURL（スキームを含めてください）。"
+        },
+        "authKey": {
+          "label": "認証キー",
+          "description": "Headscaleの事前認証キー（headscale preauthkeys create --user <user>）。ノードを無人で登録するために必要です。",
+          "placeholder": "次のコマンドで生成：headscale preauthkeys create"
+        },
+        "hostname": {
+          "label": "マシン名",
+          "description": "このマシンがHeadscaleネットワーク内で表示される名前。"
+        },
+        "advertiseRoutes": {
+          "label": "アドバタイズするルート",
+          "description": "任意。このルーターがアドバタイズするサブネットをカンマ区切りで指定します（サブネットルーター）。指定しない場合は空欄のままにしてください。ルートはHeadscaleでの承認が別途必要です。"
+        }
+      }
+    },
+    "speedtest": {
+      "tagline": "セルフホスト型インターネット速度テスト",
+      "description": "ご自身のネットワークからブラウザベースのインターネット速度テストを実行します。OpenSpeedTestは、アプリやブラウザプラグインを必要とせず、ダウンロード速度、アップロード速度、レイテンシー、ジッターを測定します。",
+      "fields": {
+        "webPort": {
+          "label": "Webインターフェースのポート",
+          "description": "OpenSpeedTestのWebインターフェースで使用するポート。"
+        }
+      }
+    }
+  }
+}

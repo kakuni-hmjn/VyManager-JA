@@ -1,0 +1,85 @@
+{
+  "cacheServers": "キャッシュサーバー",
+  "errors": {
+    "loadConfig": "RPKI 設定を読み込めませんでした",
+    "saveSettings": "設定を保存できませんでした",
+    "saveCache": "キャッシュサーバーを保存できませんでした",
+    "deleteCache": "キャッシュサーバーを削除できませんでした",
+    "deleteRpki": "RPKI を削除できませんでした",
+    "loadSshKeys": "PKI の OpenSSH 鍵を読み込めませんでした"
+  },
+  "validation": {
+    "addressRequired": "キャッシュサーバーのアドレスは必須です",
+    "addressInvalid": "キャッシュサーバーのアドレスはIPアドレスまたはホスト名である必要があります",
+    "addressExists": "キャッシュサーバー {name} は既に設定されています",
+    "portRequired": "ポートは必須です",
+    "preferenceRequired": "優先度は必須です",
+    "preferenceTaken": "キャッシュサーバー {name} は既にこの優先度を使用しています",
+    "sourceAddressInvalid": "送信元アドレスはIPv4アドレスである必要があります",
+    "sshIncomplete": "SSHトランスポートにはキーとユーザー名の両方が必要です",
+    "usernameInvalid": "SSHのユーザー名はASCII文字で1～128文字である必要があります",
+    "range": {
+      "expire_interval": "失効間隔は {min} ～ {max} 秒の範囲である必要があります",
+      "polling_period": "ポーリング周期は {min} ～ {max} 秒の範囲である必要があります",
+      "retry_interval": "再試行間隔は {min} ～ {max} 秒の範囲である必要があります",
+      "port": "ポートは {min} ～ {max} の範囲である必要があります",
+      "preference": "優先度は {min} ～ {max} の範囲である必要があります"
+    },
+    "numberInvalid": {
+      "expire_interval": "失効間隔は秒単位の整数である必要があります",
+      "polling_period": "ポーリング周期は秒単位の整数である必要があります",
+      "retry_interval": "再試行間隔は秒単位の整数である必要があります",
+      "port": "ポートは整数である必要があります",
+      "preference": "優先度は整数である必要があります"
+    }
+  },
+  "header": {
+    "subtitle": "リソース公開鍵基盤"
+  },
+  "stats": {
+    "sshEnabled": "SSH有効"
+  },
+  "tabs": {
+    "settings": "設定"
+  },
+  "servers": {
+    "description": "BGPルート発生源検証用のRPKIキャッシュサーバーを管理します。",
+    "add": "キャッシュサーバーを追加",
+    "empty": "キャッシュサーバーが設定されていません",
+    "emptyHint": "ルート発生源検証を有効にするには、キャッシュサーバーを追加してください",
+    "address": "アドレス",
+    "port": "ポート",
+    "preference": "優先度",
+    "sourceAddress": "送信元アドレス",
+    "configured": "設定済み"
+  },
+  "settings": {
+    "globalTimers": "グローバルタイマー",
+    "expireInterval": "失効間隔",
+    "pollingPeriod": "ポーリング周期",
+    "retryInterval": "再試行間隔",
+    "defaultPlaceholder": "デフォルト: {value}",
+    "defaultValue": "（デフォルト: {value}秒）"
+  },
+  "modal": {
+    "editTitle": "キャッシュサーバーを編集",
+    "description": "BGP のルート発生源検証用の RPKI キャッシュサーバーを設定します。",
+    "address": "キャッシュサーバーのアドレス",
+    "addressPlaceholder": "例: 192.0.2.1 または rpki.example.com",
+    "sourceAddressPlaceholder": "省略可能な IPv4 送信元アドレス",
+    "useSsh": "SSHトランスポートを使用する",
+    "sshKey": "SSH 鍵",
+    "sshUsername": "SSH ユーザー名",
+    "usernamePlaceholder": "例: rpki-user"
+  },
+  "delete": {
+    "title": "RPKI キャッシュサーバーを削除",
+    "description": "キャッシュサーバー <mono>{address}</mono> を削除しますか？これにより BGP のルート発生源検証に影響します。",
+    "confirm": "サーバーを削除"
+  },
+  "deleteAll": {
+    "title": "RPKI を削除",
+    "description": "RPKI 設定全体（すべてのキャッシュサーバーとタイマーを含む）を削除しますか？BGP のルート発生源検証は停止します。",
+    "confirm": "RPKI を削除"
+  }
+}

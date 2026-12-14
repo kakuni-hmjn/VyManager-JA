@@ -1,0 +1,175 @@
+{
+  "title": {
+    "edit": "ルール {number} を編集 - ポリシー: {policyName}",
+    "create": "ポリシー {policyName} のルールを作成"
+  },
+  "description": {
+    "edit": "{family} ポリシーのルールを更新します",
+    "create": "{family} ポリシーに新しいルールを追加します"
+  },
+  "examplePlaceholder": "例: {example}",
+  "rangePlaceholder": "{min}-{max}",
+  "errors": {
+    "updateFailed": "ルールの更新に失敗しました",
+    "createFailed": "ルールの作成に失敗しました",
+    "groupsLoadFailed": "ファイアウォールグループの読み込みに失敗しました",
+    "ruleNumberRequired": "ルール番号は必須です",
+    "ruleNumberRange": "ルール番号は {min}～{max} の整数で指定してください",
+    "ruleNumberTaken": "このルール番号は既にポリシー内で使用されています",
+    "descriptionTooLong": "説明は {max} 文字以内で入力してください",
+    "sourceGroupConflict": "送信元には、アドレスグループ、ネットワークグループ、ドメイングループのいずれか1つのみ使用できます",
+    "destinationGroupConflict": "宛先には、アドレスグループ、ネットワークグループ、ドメイングループのいずれか1つのみ使用できます",
+    "protocolInvalid": "プロトコルはリストから選択できる名前、または {min}～{max} の整数で指定してください",
+    "protocolNumberNegated": "プロトコル番号は ! で否定できません",
+    "portNeedsProtocol": "ポートまたはポートグループにはプロトコル tcp、udp、tcp_udp が必要です",
+    "tcpNeedsProtocolTcp": "TCP フラグと TCP MSS にはプロトコル tcp が必要です",
+    "tcpFlagConflict": "TCP フラグ {value} を一致と否定の両方に指定することはできません",
+    "setTcpMssNeedsSyn": "TCP MSS の設定には TCP フラグ syn が必要です",
+    "icmpNeedsProtocolIcmp": "ICMP の一致条件にはプロトコル icmp が必要です",
+    "icmpv6NeedsProtocolIcmpv6": "ICMPv6 タイプにはプロトコル icmpv6 が必要です",
+    "icmpv6TypeInvalid": "ICMPv6 タイプはリストから選択できる名前、または {min}～{max} の整数で指定してください",
+    "icmpCodeRange": "ICMP コードは {min}～{max} の範囲で指定してください",
+    "icmpTypeRange": "ICMP タイプは {min}～{max} の範囲で指定してください",
+    "icmpTypeNameConflict": "ICMP タイプ名は ICMP タイプまたは ICMP コードと併用できません",
+    "icmpCodeNeedsType": "ICMP コードには ICMP タイプが必要です",
+    "ttlRange": "TTL は {min}～{max} の範囲で指定してください",
+    "hopLimitRange": "ホップリミットは {min}～{max} の範囲で指定してください",
+    "tcpMssRange": "TCP MSS は数値または {min}～{max} の範囲を指定してください",
+    "packetLengthRange": "パケット長 {value} は数値または {min}～{max} の範囲を指定してください",
+    "dscpRange": "DSCP {value} は数値または {min}～{max} の範囲を指定してください",
+    "markRange": "マークは数値または {min}～{max} の範囲を指定してください",
+    "connectionMarkRange": "接続マーク {value} は {min} から {max} までの単一の数値を指定してください（範囲は指定できません）",
+    "negationNotAllowed": "{value}: この一致条件では先頭に ! を使用できません",
+    "limitBurstRange": "レート制限のバーストは {min}～{max} の範囲で指定してください",
+    "limitRateInvalid": "レート制限速度には {min}～{max} の数値と単位が必要です",
+    "limitRateUnsupported": "このデバイスではレート制限速度を設定できません",
+    "geoipCountryUnknown": "不明な GeoIP 国コード {value} です",
+    "geoipAsnRange": "GeoIP ASN {value} は {min}～{max} の範囲で指定してください",
+    "geoipAsnCountryConflict": "各側で GeoIP ASN と国コードの両方を同時に使用することはできません",
+    "weekdayInvalid": "不明な曜日 {value} です",
+    "setConnectionMarkRange": "設定する接続マークは {min}～{max} の範囲で指定してください",
+    "setDscpRange": "設定する DSCP は {min}～{max} の範囲で指定してください",
+    "setMarkRange": "設定するマークは {min}～{max} の範囲で指定してください",
+    "setTableRange": "テーブルは main または {min}～{max} の数値で指定してください",
+    "setTcpMssRange": "設定する TCP MSS は {min}～{max} の範囲で指定してください",
+    "setVrfTableConflict": "ルーティングテーブルと VRF はどちらか一方のみ設定してください"
+  },
+  "tabs": {
+    "basic": "基本",
+    "match": "一致条件",
+    "advanced": "高度な一致",
+    "set": "設定アクション"
+  },
+  "basic": {
+    "ruleNumber": "ルール番号 *",
+    "descriptionPlaceholder": "ルールの説明",
+    "action": "アクション",
+    "disable": "このルールを無効にする",
+    "log": "このルールのログを有効にする"
+  },
+  "invertMatch": "一致条件を反転",
+  "side": {
+    "source": "送信元",
+    "destination": "宛先"
+  },
+  "address": {
+    "address": "アドレス",
+    "mac": "MAC アドレス",
+    "port": "ポート"
+  },
+  "groups": {
+    "addressGroupKind": "アドレス、ネットワーク、またはドメイングループ",
+    "addressGroup": "アドレスグループ",
+    "networkGroup": "ネットワークグループ",
+    "domainGroup": "ドメイングループ",
+    "macGroup": "MAC グループ",
+    "portGroup": "ポートグループ"
+  },
+  "geoip": {
+    "countryCodes": "GeoIP 国コード",
+    "asn": "GeoIP ASN",
+    "inverse": "GeoIP 一致を反転"
+  },
+  "protocol": {
+    "title": "プロトコル",
+    "protocol": "プロトコル",
+    "tcpMss": "TCP MSS",
+    "tcpFlags": "TCP フラグ",
+    "tcpFlagsNot": "TCP フラグ（否定）",
+    "byNumber": "プロトコルを数値で入力する"
+  },
+  "icmp": {
+    "title": "ICMP の一致条件",
+    "type": "ICMP タイプ",
+    "code": "ICMP コード",
+    "typeName": "ICMP タイプ名",
+    "v6Title": "ICMPv6 の一致条件",
+    "v6Type": "ICMPv6 タイプ",
+    "v6ByNumber": "タイプを数値で入力する"
+  },
+  "compare": {
+    "ttlTitle": "TTL",
+    "hopLimitTitle": "ホップリミット",
+    "eq": "等しい (eq)",
+    "gt": "より大きい (gt)",
+    "lt": "より小さい (lt)"
+  },
+  "packet": {
+    "title": "パケット特性",
+    "type": "パケットタイプ",
+    "fragment": "フラグメント",
+    "length": "パケット長",
+    "lengthExclude": "パケット長（除外）",
+    "dscp": "DSCP",
+    "dscpExclude": "DSCP（除外）"
+  },
+  "state": {
+    "title": "接続状態とマーク",
+    "connectionState": "接続状態",
+    "ipsec": "IPsec",
+    "mark": "マーク",
+    "connectionMark": "接続マーク"
+  },
+  "time": {
+    "title": "時間に基づく一致",
+    "monthDays": "月内の日",
+    "startDate": "開始日",
+    "stopDate": "終了日",
+    "startTime": "開始時刻",
+    "stopTime": "終了時刻",
+    "weekdays": "曜日",
+    "days": {
+      "mon": "月",
+      "tue": "火",
+      "wed": "水",
+      "thu": "木",
+      "fri": "金",
+      "sat": "土",
+      "sun": "日"
+    },
+    "utc": "UTC時刻を使用する"
+  },
+  "limit": {
+    "title": "レート制限",
+    "burst": "レート制限バースト",
+    "rate": "レート制限速度",
+    "unit": "単位",
+    "rateReadOnly": "レート制限速度: {rate}（このデバイスでは変更できません）",
+    "removeRate": "レート制限速度を削除",
+    "recent": "recent: 回数 {count}、時間 {time}",
+    "removeRecent": "recent 一致を削除"
+  },
+  "actions": {
+    "connectionMark": "接続マーク",
+    "mark": "マーク",
+    "dscp": "DSCP",
+    "tcpMss": "TCP MSS",
+    "routingTable": "ルーティングテーブル",
+    "mainTable": "メインテーブル",
+    "customTable": "カスタムテーブル",
+    "vrf": "VRF"
+  },
+  "buttons": {
+    "createRule": "ルールを作成"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "delete": {
+    "failed": "ダミーインターフェースを削除できませんでした",
+    "title": "インターフェースを削除: {name}",
+    "confirm": "このダミーインターフェースを削除してもよろしいですか？この操作は元に戻せません。",
+    "addressCount": "{count} 個のアドレス"
+  },
+  "modal": {
+    "editTitle": "ダミーインターフェースを編集",
+    "createTitle": "ダミーインターフェースを作成",
+    "editingInterface": "インターフェース <code>{name}</code> を編集中",
+    "createDescription": "ソフトウェアのみで動作する新しいダミーインターフェースを作成します。",
+    "tabs": {
+      "basic": "基本",
+      "addresses": "アドレス",
+      "advanced": "詳細"
+    },
+    "interfaceName": "インターフェース名",
+    "nameImmutable": "インターフェース名は変更できません。",
+    "namePatternHint": "次のパターンに一致する必要があります: dum0、dum1、dum2、…",
+    "mtuHint": "有効な範囲: 68～16000",
+    "disableInterface": "インターフェースを無効化",
+    "ipAddresses": "IPアドレス",
+    "addressesHint": "1行に1つのアドレスをIPv4またはIPv6のCIDR表記で入力してください",
+    "eui64Prefixes": "IPv6 EUI-64プレフィックス",
+    "eui64Hint": "1行に1つの/64プレフィックスを入力してください",
+    "noDefaultLinkLocal": "デフォルトのリンクローカルアドレスを設定しない",
+    "ipSettings": "IP設定",
+    "disableIpv4Forwarding": "IPv4転送を無効化",
+    "sourceValidation": "送信元検証",
+    "sourceValidationStrict": "厳密",
+    "sourceValidationLoose": "緩やか",
+    "sourceValidationDisable": "無効",
+    "ipv6Settings": "IPv6設定",
+    "disableIpv6Forwarding": "IPv6転送を無効化",
+    "trafficMirroring": "トラフィックミラーリング",
+    "mirrorIngress": "受信トラフィックのミラー先 →",
+    "mirrorEgress": "送信トラフィックのミラー先 →",
+    "redirectTo": "リダイレクト先",
+    "hardware": "ハードウェア",
+    "macAddress": "MACアドレス",
+    "networkNamespace": "ネットワーク名前空間",
+    "namespacePlaceholder": "名前空間名",
+    "createInterface": "インターフェースを作成",
+    "errors": {
+      "mtuRange": "MTUは68～16000の範囲で指定してください",
+      "namePattern": "名前はdum0、dum1などの形式で指定してください。",
+      "nameExists": "インターフェース {name} はすでに存在します",
+      "updateFailed": "ダミーインターフェースを更新できませんでした",
+      "createFailed": "ダミーインターフェースを作成できませんでした"
+    }
+  }
+}

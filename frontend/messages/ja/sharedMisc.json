@@ -1,0 +1,38 @@
+{
+  "error": {
+    "title": "問題が発生しました",
+    "description": "この部分で予期しないエラーが発生しました。報告（エラーの詳細は自動的に添付されます）するか、再読み込みをお試しください。",
+    "report": "バグを報告",
+    "tryAgain": "再試行"
+  },
+  "noInstance": {
+    "title": "VyOS インスタンスに接続されていません",
+    "message": "このページにアクセスする前に、VyOS インスタンスへ接続している必要があります。Site Manager からインスタンスを選択してください。",
+    "unreachable": "このルーターには到達できません。API を確認して再試行してください。",
+    "connect": "インスタンスに接続"
+  },
+  "interfaceForm": {
+    "createTitle": "新しいインターフェースを作成",
+    "editTitle": "インターフェースを編集: {name}",
+    "createDescription": "VyOS ルーターの新しいネットワークインターフェースを設定します。",
+    "editDescription": "このネットワークインターフェースの設定を更新します。",
+    "name": "インターフェース名 *",
+    "type": "タイプ *",
+    "types": {
+      "ethernet": "Ethernet",
+      "dummy": "ダミー",
+      "loopback": "ループバック"
+    },
+    "descriptionPlaceholder": "例: LAN インターフェース",
+    "addresses": "IPアドレス",
+    "example": "例: {value}",
+    "hwId": "ハードウェア ID（MAC アドレス）",
+    "sourceInterface": "送信元インターフェース",
+    "create": "インターフェースを作成",
+    "update": "インターフェースを更新"
+  },
+  "deleteInterface": {
+    "description": "インターフェース <iface>{name}</iface> を削除してもよろしいですか？この操作は元に戻せず、ネットワーク接続に支障をきたす可能性があります。"
+  },
+  "appDescription": "プロフェッショナルな VyOS 管理インターフェース"
+}

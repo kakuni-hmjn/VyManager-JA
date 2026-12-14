@@ -1,0 +1,156 @@
+{
+  "example": "例: {value}",
+  "versionOption": "v{value}",
+  "header": {
+    "title": "RIP プロトコル",
+    "subtitle": "Routing Information Protocol — 距離ベクトル型ルーティング",
+    "deleteRip": "RIP を削除"
+  },
+  "errors": {
+    "loadFailed": "RIP 設定を読み込めませんでした",
+    "saveSettingsFailed": "設定を保存できませんでした",
+    "addNetworkFailed": "ネットワークを追加できませんでした",
+    "addNeighborFailed": "ネイバーを追加できませんでした",
+    "addRouteFailed": "ルートを追加できませんでした",
+    "addPassiveIfaceFailed": "パッシブインターフェースを追加できませんでした",
+    "saveFiltersFailed": "フィルターを保存できませんでした"
+  },
+  "stats": {
+    "version": "バージョン",
+    "networks": "ネットワーク",
+    "interfaces": "インターフェース",
+    "redistribute": "再配布"
+  },
+  "tabs": {
+    "overview": "概要",
+    "networks": "ネットワーク",
+    "interfaces": "インターフェース",
+    "redistribute": "再配布",
+    "filters": "フィルター"
+  },
+  "overview": {
+    "description": "RIP のグローバル設定とタイマー",
+    "globalSettings": "グローバル設定",
+    "version": "バージョン",
+    "defaultDistance": "デフォルト距離",
+    "defaultMetric": "デフォルトメトリック",
+    "routeMap": "ルートマップ",
+    "originate": "デフォルト情報の生成（originate）",
+    "timers": "タイマー",
+    "updateInterval": "更新間隔（秒）",
+    "timeoutInterval": "タイムアウト間隔（秒）",
+    "garbageCollection": "ガベージコレクション（秒）"
+  },
+  "networks": {
+    "description": "RIP のネットワーク、ネイバー、スタティックルート、パッシブインターフェースを設定します",
+    "ripNetworks": "RIP ネットワーク",
+    "neighbors": "ネイバー",
+    "staticRoutes": "スタティックルート",
+    "passiveInterfaces": "パッシブインターフェース",
+    "noneConfigured": "設定されていません"
+  },
+  "interfaces": {
+    "description": "インターフェースごとの認証、バージョン、スプリットホライズンの設定",
+    "empty": "インターフェース設定がありません",
+    "emptyHint": "追加して認証またはスプリットホライズンを設定します。",
+    "interface": "インターフェース",
+    "authType": "認証タイプ",
+    "sendVersion": "送信バージョン",
+    "recvVersion": "受信バージョン",
+    "splitHorizon": "スプリットホライズン",
+    "default": "デフォルト"
+  },
+  "redistribute": {
+    "description": "他のプロトコルのルートを RIP に再配布します",
+    "empty": "再配布は設定されていません",
+    "protocol": "プロトコル",
+    "metric": "メトリック",
+    "routeMap": "ルートマップ"
+  },
+  "filters": {
+    "distributeLists": "配布リスト（distribute list）",
+    "globalFilters": "グローバルフィルター",
+    "accessListIn": "アクセスリスト（受信）",
+    "accessListOut": "アクセスリスト（送信）",
+    "prefixListIn": "プレフィックスリスト（受信）",
+    "prefixListOut": "プレフィックスリスト（送信）",
+    "perInterfaceFilters": "インターフェース別フィルター",
+    "perInterfaceEmpty": "インターフェースごとのフィルターは設定されていません",
+    "aclIn": "ACL（受信）",
+    "aclOut": "ACL（送信）",
+    "plIn": "PL（受信）",
+    "plOut": "PL（送信）",
+    "networkDistance": "ネットワーク距離",
+    "networkDistanceEmpty": "ネットワーク距離のエントリは設定されていません",
+    "networkPrefix": "ネットワークプレフィックス",
+    "distance": "距離",
+    "accessList": "アクセスリスト"
+  },
+  "deleteModal": {
+    "title": "RIP {type, select, interface {インターフェース} redistribution {再配布} networkDistance {ネットワーク距離} network {ネットワーク} neighbor {ネイバー} route {スタティックルート} passiveInterface {パッシブインターフェース} rip {設定} other {インターフェースフィルター}} を削除",
+    "description": "RIP の {type, select, interface {インターフェース} redistribution {再配布} networkDistance {ネットワーク距離} network {ネットワーク} neighbor {ネイバー} route {スタティックルート} passiveInterface {パッシブインターフェース} other {インターフェースフィルター}} <mono>{name}</mono> を削除してもよろしいですか？この操作は元に戻せません。",
+    "ripDescription": "このルーターから RIP 設定全体を削除してもよろしいですか？この操作は元に戻せません。",
+    "confirm": "{type, select, interface {インターフェース} redistribution {再配布} networkDistance {ネットワーク距離} network {ネットワーク} neighbor {ネイバー} route {スタティックルート} passiveInterface {パッシブインターフェース} rip {RIP} other {インターフェースフィルター}} を削除"
+  },
+  "modal": {
+    "adding": "追加中...",
+    "optionalHint": "（任意）"
+  },
+  "validation": {
+    "selectInterface": "インターフェースを選択してください",
+    "selectList": "アクセスリストまたはプレフィックスリストを少なくとも1つ選択してください",
+    "md5KeyRequired": "MD5 キーを少なくとも1つ追加してください",
+    "md5KeyIdRequired": "すべての MD5 キーにはキー ID が必須です",
+    "md5KeyIdRange": "MD5 キー ID は {min} から {max} の間で指定してください",
+    "md5KeyIdDuplicate": "各 MD5 キー ID は1度だけ使用できます",
+    "md5PasswordRequired": "すべての MD5 キーにはパスワードが必須です",
+    "md5PasswordInvalid": "MD5 キーのパスワードは空白なしで {max} 文字以内で入力してください",
+    "plaintextRequired": "平文パスワードを入力してください",
+    "plaintextInvalid": "平文パスワードは空白なしで {max} 文字以内で入力してください",
+    "prefixRequired": "ネットワークプレフィックスは必須です",
+    "prefixInvalid": "ホストビットが設定されていない IPv4 プレフィックス（例: 10.0.0.0/8）を入力してください",
+    "neighborInvalid": "先頭にゼロのない IPv4 アドレス（例: 192.168.1.1）を入力してください",
+    "prefixExists": "このプレフィックスはすでに設定されています",
+    "distanceRequired": "距離は必須です",
+    "distanceRange": "距離は {min} から {max} の間で指定してください",
+    "selectProtocol": "プロトコルを選択してください",
+    "metricRange": "メトリックは {min} から {max} の間で指定してください",
+    "timerRange": "タイマーは {min} ～ {max} 秒の間で指定してください"
+  },
+  "interfaceModal": {
+    "editTitle": "RIP インターフェースを編集",
+    "addTitle": "RIP インターフェースを追加",
+    "editDescription": "{name} の RIP 設定を変更します。",
+    "addDescription": "インターフェースごとの RIP 認証、バージョン、スプリットホライズンを設定します。",
+    "authentication": "認証",
+    "md5": "MD5",
+    "plaintext": "平文",
+    "keyId": "キー ID",
+    "password": "パスワード",
+    "addKey": "キーを追加",
+    "plaintextPlaceholder": "パスワード（最大 {max} 文字）",
+    "sendVersion": "送信バージョン",
+    "receiveVersion": "受信バージョン",
+    "disable": "無効",
+    "poisonReverse": "ポイズンリバース"
+  },
+  "dlModal": {
+    "editTitle": "インターフェースフィルターを編集",
+    "addTitle": "インターフェースフィルターを追加",
+    "description": "特定のインターフェースの distribute list フィルターを設定します。",
+    "addFilter": "フィルターを追加"
+  },
+  "ndModal": {
+    "editTitle": "ネットワーク距離を編集",
+    "addTitle": "ネットワーク距離を追加",
+    "description": "特定のネットワークからのルートに対する管理距離を設定します。"
+  },
+  "redistModal": {
+    "editTitle": "再配布を編集",
+    "addTitle": "再配布を追加",
+    "editDescription": "{protocol} の再配布設定を変更します。",
+    "addDescription": "RIP に再配布する新しいプロトコルを設定します。",
+    "selectProtocol": "プロトコルを選択",
+    "metricHint": "（任意、{min}-{max}）"
+  }
+}

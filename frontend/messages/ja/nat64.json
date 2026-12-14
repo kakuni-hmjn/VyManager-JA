@@ -1,0 +1,73 @@
+{
+  "page": {
+    "loadFailed": "NAT64 設定の読み込みに失敗しました",
+    "accessDenied": "アクセスが拒否されました",
+    "accessDeniedMessage": "NAT64設定を表示する権限がありません。アクセスについては管理者にお問い合わせください。",
+    "ruleCount": "{count, plural, one {# 件のルール} other {# 件のルール}}",
+    "addRule": "ルールを追加",
+    "noRulesSidebar": "NAT64 ルールが設定されていません。ルールを追加して開始してください。",
+    "ruleTitle": "ルール {number}",
+    "disabledBadge": "無効",
+    "enabledBadge": "有効",
+    "poolCount": "{count, plural, one {# 件のプール} other {# 件のプール}}",
+    "toggleFailed": "切り替えに失敗しました",
+    "enable": "有効化",
+    "disable": "無効にする",
+    "sourcePrefix": "送信元プレフィックス",
+    "notSet": "未設定",
+    "matchMark": "マッチマーク",
+    "none": "なし",
+    "translationPools": "変換プール",
+    "addPool": "プールを追加",
+    "poolNumber": "プール番号",
+    "address": "アドレス",
+    "port": "ポート",
+    "protocol": "プロトコル",
+    "protocolAll": "すべて",
+    "noPools": "変換プールが設定されていません",
+    "emptyTitle": "NAT64 変換",
+    "emptyNoRules": "ルールが設定されていません。IPv6トラフィックをIPv4宛先へ変換するには、NAT64送信元ルールを追加してください。",
+    "emptySelect": "サイドバーからルールを選択すると、詳細と変換プールを表示できます。"
+  },
+  "ruleDialog": {
+    "editTitle": "ルール {number} を編集",
+    "createTitle": "NAT64 ルールを作成",
+    "description": "IPv6 から IPv4 への送信元 NAT64 変換ルールを設定します。",
+    "ruleNumber": "ルール番号",
+    "autoAssigned": "（自動割り当て）",
+    "descriptionPlaceholder": "IPv6 から IPv4 への変換",
+    "sourcePrefix": "送信元プレフィックス",
+    "matchMark": "マッチマーク",
+    "matchMarkPlaceholder": "任意のファイアウォールマーク",
+    "disableRule": "ルールを無効化",
+    "sourcePrefixRequired": "送信元プレフィックスは必須です",
+    "matchMarkRange": "マッチマークは {min} から {max} までの数値を指定してください"
+  },
+  "poolDialog": {
+    "editTitle": "プール {pool} を編集（ルール {rule}）",
+    "addTitle": "ルール {rule} にプールを追加",
+    "description": "NAT64 のアドレスマッピング用の IPv4 変換プールを設定します。",
+    "poolNumber": "プール番号",
+    "autoAssigned": "（自動割り当て）",
+    "address": "アドレス",
+    "descriptionPlaceholder": "変換プールの説明",
+    "port": "ポート",
+    "protocol": "プロトコル",
+    "disablePool": "プールを無効化",
+    "addressRequired": "アドレスは必須です",
+    "portRequired": "ポートは必須です"
+  },
+  "deleteDialog": {
+    "deleteFailed": "削除に失敗しました",
+    "ruleTitle": "ルール{number}を削除",
+    "poolTitle": "プール{number}を削除",
+    "ruleMessage": "ルール{rule}{pools, plural, =0 {} one {とその変換プール#個} other {とその変換プール#個}}を完全に削除します。残りのルールは100から順に再番号付けされます。",
+    "poolMessage": "ルール{rule}からプール{pool}を完全に削除します。この操作は元に戻せません。"
+  },
+  "toggleDialog": {
+    "enableTitle": "ルール {number} を有効化",
+    "disableTitle": "ルール {number} を無効化",
+    "enableMessage": "ルール {number} はトラフィックの変換を開始します。",
+    "disableMessage": "ルール {number} は、再度有効になるまでトラフィックを変換しなくなります。"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "example": "例: {value}",
+  "addRoute": "ルートを追加",
+  "errors": {
+    "loadFailed": "フェイルオーバー設定を読み込めませんでした"
+  },
+  "header": {
+    "title": "フェイルオーバールート",
+    "subtitle": "ヘルスチェックと自動経路切り替えに対応したフェイルオーバールート"
+  },
+  "stats": {
+    "routes": "ルート",
+    "nextHops": "ネクストホップ",
+    "checkTargets": "チェック対象",
+    "dhcpInterfaces": "DHCPインターフェース"
+  },
+  "content": {
+    "searchPlaceholder": "宛先、ネクストホップで検索...",
+    "empty": "フェイルオーバールートが設定されていません",
+    "emptyHint": "ヘルスチェックに基づく経路切り替えを有効にするには、フェイルオーバールートを追加してください",
+    "noMatch": "「{query}」に一致するルートはありません"
+  },
+  "table": {
+    "destination": "宛先",
+    "nextHops": "ネクストホップ",
+    "healthCheck": "ヘルスチェック",
+    "metrics": "メトリック",
+    "dhcpInterfaces": "DHCPインターフェース",
+    "more": "ほか{count}件",
+    "targetCount": "（{count, plural, one {#件の対象} other {#件の対象}}）"
+  },
+  "deleteModal": {
+    "title": "フェイルオーバールートを削除",
+    "description": "<mono>{destination}</mono>のフェイルオーバールートを削除してもよろしいですか？このルートに関連付けられているすべてのネクストホップ、DHCPインターフェース、ヘルスチェックも削除されます。",
+    "deleteRoute": "ルートを削除",
+    "failed": "フェイルオーバールートを削除できませんでした"
+  },
+  "validation": {
+    "destinationRequired": "宛先は必須です",
+    "destinationInvalid": "宛先{destination}はIPv4プレフィックスである必要があります（例: 10.0.0.0/24）",
+    "destinationExists": "{destination}のフェイルオーバールートはすでに存在します",
+    "nextHopRequired": "ルート{destination}には、ネクストホップを少なくとも1つ指定する必要があります",
+    "nextHopOrDhcpRequired": "ルート{destination}には、ネクストホップまたはDHCPインターフェースを少なくとも1つ指定する必要があります",
+    "nextHopAddressMissing": "ネクストホップ #{n}: アドレスは必須です",
+    "nextHopAddressInvalid": "ネクストホップ{address}: アドレスはIPv4アドレスである必要があります",
+    "nextHopDuplicate": "ネクストホップ{address}が複数回指定されています",
+    "nextHopInterfaceRequired": "ネクストホップ{address}: インターフェースは必須です",
+    "dhcpNameMissing": "DHCPインターフェース #{n}: 名前は必須です",
+    "dhcpDuplicate": "DHCPインターフェース{name}が複数回指定されています",
+    "metricRange": "{name}: メトリックは{min}から{max}までの範囲で指定してください",
+    "portRange": "{name}: ポートは{min}から{max}までの範囲で指定してください",
+    "timeoutRange": "{name}: タイムアウトは {min} から {max} の間でなければなりません",
+    "tcpPortRequired": "{name}: TCP チェックタイプにはポートが必要です",
+    "targetRequired": "{name}: 少なくとも1つのチェックターゲットを指定してください",
+    "targetAddressMissing": "{name}, target #{n}: アドレスを指定してください",
+    "targetAddressInvalid": "{name}, target {address}: アドレスはIPv4アドレスでなければなりません",
+    "targetDuplicate": "{name}: target {address} が複数回リストされています",
+    "tcpTargetInterface": "{name}, ターゲット {address}: TCP チェックタイプではターゲットインターフェースは許可されていません",
+    "arpTargetVrf": "{name}、対象{address}: arpチェックタイプでは対象VRFを指定できません"
+  },
+  "healthCheck": {
+    "title": "ヘルスチェック",
+    "type": "種類",
+    "policy": "ポリシー",
+    "port": "ポート",
+    "timeout": "タイムアウト",
+    "checkTargets": "チェック対象",
+    "addTarget": "対象を追加",
+    "targetIp": "対象IP"
+  },
+  "modal": {
+    "editTitle": "フェイルオーバールートを編集",
+    "addTitle": "フェイルオーバールートを追加",
+    "editDescription": "{destination}のフェイルオーバールート設定を変更します。",
+    "addDescription": "ヘルスチェック対象のネクストホップを使用する新しいフェイルオーバールートを設定します。",
+    "destination": "宛先",
+    "nextHops": "ネクストホップ",
+    "addNextHop": "ネクストホップを追加",
+    "nextHopN": "ネクストホップ #{n}",
+    "addressRequired": "アドレス *",
+    "metric": "メトリック",
+    "interface": "インターフェース",
+    "interfaceRequired": "インターフェース *",
+    "onlink": "オンリンク（onlink）",
+    "vrf": "VRF",
+    "defaultValue": "デフォルト（{value}）",
+    "rangePlaceholder": "{min}-{max}",
+    "createFailed": "フェイルオーバールートを作成できませんでした",
+    "updateFailed": "フェイルオーバールートを更新できませんでした",
+    "dhcpInterfaces": "DHCPインターフェース",
+    "addDhcpInterface": "DHCPインターフェースを追加",
+    "dhcpInterfaceN": "DHCPインターフェース #{n}",
+    "nameRequired": "名前 *"
+  }
+}

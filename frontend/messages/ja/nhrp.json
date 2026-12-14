@@ -1,0 +1,110 @@
+{
+  "adding": "追加中...",
+  "tunnelIpRequired": "トンネル IP は必須です",
+  "errors": {
+    "loadConfig": "NHRP 設定の読み込みに失敗しました",
+    "deleteTunnel": "トンネルの削除に失敗しました",
+    "deleteMap": "マップの削除に失敗しました",
+    "deleteNhs": "NHS エントリの削除に失敗しました",
+    "deleteDynamicMap": "動的マップの削除に失敗しました",
+    "deleteShortcutTarget": "ショートカットターゲットの削除に失敗しました",
+    "addMulticast": "マルチキャストの追加に失敗しました",
+    "deleteMulticast": "マルチキャストの削除に失敗しました"
+  },
+  "header": {
+    "subtitle": "ネクストホップ解決プロトコル（NHRP）",
+    "addTunnel": "トンネルを追加"
+  },
+  "stats": {
+    "tunnels": "トンネル",
+    "staticMaps": "静的マップ",
+    "nhsEntries": "NHS エントリ",
+    "dynamicMaps": "動的マップ",
+    "multicast": "マルチキャスト"
+  },
+  "empty": {
+    "title": "NHRP トンネルが設定されていません",
+    "hint": "開始するにはトンネルを追加してください"
+  },
+  "tunnel": {
+    "mapCount": "{count, plural, one {# 件} other {# 件}}",
+    "generalSettings": "一般設定",
+    "authentication": "認証",
+    "holdingTime": "ホルディングタイム",
+    "networkId": "ネットワーク ID",
+    "shortcutTargets": "ショートカットターゲット",
+    "noStaticMaps": "静的マップが設定されていません",
+    "tunnelIp": "トンネル IP",
+    "nbmaAddress": "NBMA アドレス",
+    "register": "登録",
+    "yes": "はい",
+    "no": "いいえ",
+    "noNhsEntries": "NHS エントリが設定されていません",
+    "nbmaAddresses": "NBMA アドレス",
+    "noDynamicMaps": "動的マップが設定されていません",
+    "network": "ネットワーク",
+    "nbmaDomainName": "NBMA ドメイン名",
+    "noShortcutTargets": "ショートカットターゲットが設定されていません",
+    "target": "ターゲット",
+    "noneConfigured": "設定なし",
+    "multicastPlaceholder": "例: dynamic または NBMA アドレス"
+  },
+  "placeholders": {
+    "tunnelIp": "例: 10.0.0.1",
+    "nbma": "例: 192.168.1.1"
+  },
+  "tunnelModal": {
+    "nameRequired": "トンネル名は必須です",
+    "nameInvalid": "トンネル名は tunN 形式で指定してください(例: tun0、tun1)",
+    "authTooLong": "認証用パスフレーズは 8 文字以内で入力してください",
+    "editTitle": "トンネル設定を編集",
+    "addTitle": "NHRP トンネルを追加",
+    "tunnelName": "トンネル名",
+    "authPlaceholder": "パスフレーズ(最大 8 文字)",
+    "holdingTimeSeconds": "ホルディングタイム(秒)",
+    "redirect": "リダイレクト",
+    "redirectHelp": "Cisco 形式の NHRP トラフィックインジケーションパケットを有効にします",
+    "shortcut": "ショートカット",
+    "shortcutHelp": "NHRP によるショートカットルートの作成を有効にします",
+    "nonCaching": "非キャッシュ",
+    "nonCachingHelp": "大きな NBMA サブネットでのメモリ使用量を削減します",
+    "shortcutDestination": "ショートカットの宛先",
+    "shortcutDestinationHelp": "解決リクエストに対して権威ある応答を返します",
+    "registrationNoUnique": "登録 No-Unique",
+    "registrationNoUniqueHelp": "NHRP 登録でユニークフラグを設定しません",
+    "createTunnel": "トンネルを作成"
+  },
+  "mapModal": {
+    "editTitle": "静的マップを編集",
+    "addTitle": "静的マップを追加",
+    "ciscoHelp": "Cisco IOS ピアとの互換性",
+    "registerHelp": "起動時に NHRP 登録リクエストを送信する",
+    "addMap": "マップを追加"
+  },
+  "nhsModal": {
+    "editTitle": "NHS エントリを編集",
+    "addTitle": "NHS エントリを追加",
+    "tunnelIpPlaceholder": "例: 10.0.0.1 または dynamic",
+    "addNhs": "NHS を追加"
+  },
+  "dynamicMapModal": {
+    "networkRequired": "ネットワークは必須です",
+    "editTitle": "動的マップを編集",
+    "addTitle": "動的マップを追加",
+    "networkPlaceholder": "例: 10.0.0.0/24",
+    "domainPlaceholder": "例: nhrp.example.com"
+  },
+  "shortcutTargetModal": {
+    "prefixRequired": "ターゲットプレフィックスは必須です",
+    "editTitle": "ショートカットターゲットを編集",
+    "addTitle": "ショートカットターゲットを追加",
+    "targetPrefix": "ターゲットプレフィックス",
+    "prefixPlaceholder": "例: 10.0.0.0/8",
+    "addTarget": "ターゲットを追加"
+  },
+  "deleteTunnel": {
+    "title": "NHRP トンネルを削除",
+    "description": "トンネル <mono>{name}</mono> を削除してもよろしいですか? この操作では、マップ、NHS エントリ、マルチキャスト設定を含むこのトンネルのすべての NHRP 設定が削除されます。",
+    "confirm": "トンネルを削除"
+  }
+}

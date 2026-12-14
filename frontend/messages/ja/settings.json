@@ -1,0 +1,11 @@
+{
+  "title": "設定",
+  "description": "システムの電源と構成を管理します",
+  "powerManagement": "電源管理",
+  "rebootTitle": "システム再起動",
+  "rebootDescription": "VyOS を再起動して変更を適用、または問題を解決します",
+  "scheduleReboot": "再起動を予約",
+  "poweroffTitle": "システムの電源を切る",
+  "poweroffDescription": "VyOS を完全に停止します（手動での電源投入が必要です）",
+  "schedulePoweroff": "電源停止を予約"
+}

@@ -1,0 +1,60 @@
+{
+  "content": {
+    "loadFailed": "DHCPリレー設定を読み込めませんでした",
+    "statusFailed": "サービスの状態を更新できませんでした",
+    "deleteFailed": "DHCPリレーサービスを削除できませんでした",
+    "unconfigured": "未設定",
+    "active": "稼働中",
+    "title": "DHCPリレー",
+    "subtitle": "クライアントからのDHCP要求を一元管理されたDHCPサーバーへ転送します",
+    "enableService": "サービスを有効化",
+    "disableService": "サービスを無効化",
+    "editConfiguration": "設定を編集",
+    "configure": "設定",
+    "disabledBanner": "DHCPリレーは無効です。クライアントの要求は転送されません。",
+    "reenable": "再度有効化",
+    "emptyTitle": "DHCPリレーが設定されていません",
+    "emptyDescription": "別のサブネットにある一元管理されたDHCPサーバーへクライアントのブロードキャスト要求を転送するよう、DHCPリレーエージェントを設定します。",
+    "configureRelay": "DHCPリレーを設定",
+    "serviceStatus": "サービスの状態",
+    "dhcpServers": "DHCPサーバー",
+    "listenInterfaces": "待受インターフェース",
+    "upstreamInterfaces": "上流インターフェース",
+    "broadcastInterfaces": "ブロードキャストインターフェース",
+    "noServers": "サーバーが設定されていません",
+    "relayOptions": "リレーオプション",
+    "hopCount": "ホップ数",
+    "maxPacketSize": "最大パケットサイズ",
+    "bytes": "{value}バイト",
+    "relayAgentsPolicy": "リレーエージェントポリシー",
+    "usingDefaults": "VyOSのデフォルト値を使用"
+  },
+  "confirm": {
+    "disableTitle": "DHCPリレーを無効にしますか？",
+    "disableDescription": "クライアントのDHCP要求は転送されなくなります。設定は保持されます。",
+    "enableTitle": "DHCPリレーを有効にしますか？",
+    "enableDescription": "保存されている設定を使用して、リレーがクライアントのDHCP要求の転送を開始します。",
+    "deleteTitle": "DHCPリレーを削除しますか？",
+    "deleteDescription": "DHCPサーバー、インターフェース、リレーオプションを含むDHCPリレーサービス全体が削除されます。"
+  },
+  "modal": {
+    "errors": {
+      "serverInvalid": "「{addr}」は有効なIPv4アドレスではありません",
+      "serverDuplicate": "{addr}はすでにサーバーリストに登録されています",
+      "serverRequired": "DHCPサーバーのアドレスを1つ以上指定してください",
+      "listenUpstreamPair": "待受インターフェースと上流インターフェースは両方を設定する必要があります",
+      "broadcastExclusive": "ブロードキャストインターフェースを待受インターフェースまたは上流インターフェースと併用することはできません",
+      "hopCountRange": "ホップ数には{min}から{max}までの整数を指定してください",
+      "maxSizeRange": "最大パケットサイズには{min}から{max}までの整数を指定してください",
+      "updateFailed": "DHCPリレー設定を保存できませんでした"
+    },
+    "editTitle": "DHCPリレー設定を編集",
+    "editDescription": "DHCPリレーサービスの設定を変更します。",
+    "createDescription": "クライアントの要求を一元管理されたサーバーへ転送するよう、DHCPリレーエージェントを設定します。",
+    "disableService": "DHCPリレーサービスを無効化",
+    "examplePlaceholder": "例：{example}",
+    "defaultValue": "{value}（デフォルト）",
+    "saveConfiguration": "設定を保存",
+    "selectInterface": "追加するインターフェースを選択"
+  }
+}

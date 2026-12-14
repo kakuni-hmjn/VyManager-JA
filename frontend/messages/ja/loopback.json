@@ -1,0 +1,36 @@
+{
+  "delete": {
+    "failed": "ループバックインターフェースを削除できませんでした",
+    "title": "インターフェースを削除: {name}",
+    "confirm": "ループバックインターフェースの設定を削除してもよろしいですか？この操作は元に戻せません。",
+    "addressCount": "{count, plural, one {# 件のアドレス} other {# 件のアドレス}}"
+  },
+  "modal": {
+    "editTitle": "ループバックインターフェースを編集",
+    "configureTitle": "ループバックインターフェースを設定",
+    "editingInterface": "インターフェース <code>{name}</code> を編集中",
+    "configureDescription": "ループバックインターフェース (lo) を設定します。",
+    "tabs": {
+      "general": "一般",
+      "advanced": "詳細設定"
+    },
+    "interfaceName": "インターフェース名",
+    "ipAddresses": "IP アドレス",
+    "addressesHint": "1 行に 1 つのアドレスを入力します。IPv4 または IPv6 の CIDR 表記",
+    "ipSettings": "IP 設定",
+    "sourceValidation": "送信元検証",
+    "sourceValidationStrict": "ストリクト（Strict）",
+    "sourceValidationLoose": "ルース（Loose）",
+    "sourceValidationDisable": "無効",
+    "trafficMirroring": "トラフィックミラーリング",
+    "mirrorIngress": "ミラーリング（受信側）",
+    "mirrorEgress": "ミラーリング（送信側）",
+    "redirectTo": "リダイレクト先",
+    "configuring": "設定中...",
+    "configureLoopback": "ループバックを設定",
+    "errors": {
+      "updateFailed": "ループバックインターフェースの更新に失敗しました",
+      "configureFailed": "ループバックインターフェースの設定に失敗しました"
+    }
+  }
+}

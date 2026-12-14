@@ -1,0 +1,88 @@
+{
+  "content": {
+    "loadFailed": "LLDP 設定の読み込みに失敗しました",
+    "subtitle": "Link Layer Discovery Protocol — ネットワークの隣接デバイスを通知し、検出する",
+    "editSettings": "設定を編集",
+    "service": "サービス",
+    "managementAddresses": "管理アドレス",
+    "legacyProtocols": "レガシープロトコル",
+    "globalSettings": "グローバル設定",
+    "noneConfigured": "設定されていません",
+    "legacyDiscoveryProtocols": "レガシー検出プロトコル",
+    "noneActive": "有効なものはありません",
+    "interfaceOverrides": "インターフェースのオーバーライド",
+    "addOverride": "インターフェースのオーバーライドを追加",
+    "colInterface": "インターフェース",
+    "colMode": "モード",
+    "colLocation": "位置情報",
+    "editInterface": "{name} を編集",
+    "removeInterface": "{name} を削除",
+    "emptyTitle": "インターフェースのオーバーライドはありません",
+    "emptyHint": "すべてのインターフェースでデフォルトの LLDP の挙動が使用されます"
+  },
+  "mode": {
+    "rxTx": "送信と受信",
+    "rx": "受信のみ",
+    "tx": "送信のみ",
+    "disable": "オフ"
+  },
+  "location": {
+    "elin": "ELIN: {value}",
+    "coord": "座標: {value}",
+    "coordinate": "座標"
+  },
+  "service": {
+    "enable": "LLDP を有効にする",
+    "remove": "LLDP を削除",
+    "enableTitle": "LLDP サービスを有効にしますか？",
+    "enableDescription": "すべてのインターフェースで、デフォルト設定により LLDP サービスを開始します。",
+    "removeTitle": "LLDP サービスを削除しますか？",
+    "removeDescription": "LLDP サービス全体を設定およびインターフェースのオーバーライドごと削除します。",
+    "enableFailed": "LLDP の有効化に失敗しました",
+    "removeFailed": "LLDP の削除に失敗しました"
+  },
+  "delete": {
+    "title": "インターフェースのオーバーライドを削除",
+    "description": "<mono>{name}</mono> の LLDP 設定オーバーライドを削除しますか？ このインターフェースはデフォルトの LLDP の挙動に戻ります。",
+    "failed": "インターフェースのオーバーライドの削除に失敗しました"
+  },
+  "settings": {
+    "title": "LLDP 設定を編集",
+    "description": "LLDP サービスのグローバル設定を行います",
+    "addressPlaceholder": "例: 192.168.1.1 または 2001:db8::1",
+    "snmp": "LLDP データベースへの SNMP クエリを許可する",
+    "legacyProtocolNames": {
+      "cdp": "Cisco Discovery Protocol",
+      "edp": "Extreme Discovery Protocol",
+      "fdp": "Foundry Discovery Protocol",
+      "sonmp": "Nortel SONMP"
+    },
+    "addressInvalid": "「{address}」は有効な IPv4 または IPv6 アドレスではありません",
+    "addressDuplicate": "「{address}」が 2 回登録されています",
+    "saveFailed": "LLDP 設定の保存に失敗しました"
+  },
+  "modal": {
+    "nameRequired": "インターフェースを選択してください",
+    "latitudeInvalid": "緯度は数値の後に N または S を付けた形式で指定してください（例: 37.524449N）",
+    "longitudeInvalid": "経度は数値の後に E または W を付けた形式で指定してください（例: 122.267255W）",
+    "altitudeInvalid": "高度はメートル単位の整数で指定してください",
+    "latitudeRequired": "座標には緯度が必要です",
+    "elinInvalid": "ELIN は 10～25 桁で指定してください",
+    "interfacesLoadFailed": "インターフェースの読み込みに失敗しました",
+    "saveFailed": "インターフェースのオーバーライドの保存に失敗しました",
+    "allInterfaces": "すべてのインターフェースに適用",
+    "editTitle": "インターフェースのオーバーライドを編集",
+    "description": "インターフェースごとの LLDP の挙動を設定します",
+    "defaultValue": "デフォルト（{value}）",
+    "disableFlag": "このインターフェースで LLDP を無効にする",
+    "coordinateBased": "座標ベース",
+    "elin": "ELIN（緊急位置情報）",
+    "latitude": "緯度",
+    "latitudePlaceholder": "例: 37.524449N",
+    "longitude": "経度",
+    "longitudePlaceholder": "例: 122.267255W",
+    "altitude": "高度",
+    "datum": "測地系",
+    "emergencyNumberPlaceholder": "10～25 桁の緊急番号"
+  }
+}

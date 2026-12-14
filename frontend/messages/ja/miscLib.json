@@ -1,0 +1,25 @@
+{
+  "twoFactor": {
+    "loginFailed": "ログインに失敗しました"
+  },
+  "session": {
+    "connectRouterFailed": "このルーターに接続できませんでした",
+    "loadFailed": "セッションの読み込みに失敗しました",
+    "connectInstanceFailed": "インスタンスに接続できませんでした",
+    "disconnectFailed": "切断に失敗しました"
+  },
+  "monitoring": {
+    "unknownError": "不明なエラー",
+    "sessionEnded": "セッションが終了しました",
+    "connectionError": "WebSocket 接続エラー"
+  },
+  "console": {
+    "connectionFailed": "WebSocket 接続に失敗しました"
+  },
+  "siteUpdates": {
+    "checkFailed": "アップデートの確認に失敗しました"
+  },
+  "permissions": {
+    "fetchFailed": "権限の取得に失敗しました"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "delete": {
+    "title": "インターフェースの削除: {name}",
+    "confirm": "この PPPoE インターフェースを削除してもよろしいですか？セッションが切断され、元に戻すことはできません。",
+    "source": "送信元:",
+    "ac": "AC:",
+    "service": "サービス:",
+    "user": "ユーザー:",
+    "failed": "PPPoE インターフェースの削除に失敗しました"
+  },
+  "modal": {
+    "editTitle": "PPPoE インターフェースを編集",
+    "createTitle": "PPPoE インターフェースを作成",
+    "editing": "インターフェースを編集中",
+    "createDescription": "Ethernet の送信元インターフェースを介して上流のアクセス Concentrator にダイヤルアップします。",
+    "createInterface": "インターフェースを作成",
+    "updateFailed": "PPPoE インターフェースの更新に失敗しました",
+    "createFailed": "PPPoE インターフェースの作成に失敗しました"
+  },
+  "tabs": {
+    "basic": "基本",
+    "routing": "ルーティング",
+    "mirror": "ミラー"
+  },
+  "validation": {
+    "mtuRange": "MTU は 68 ～ 1500 の整数で指定してください。",
+    "mruRange": "MRU は 128 ～ 16384 の整数で指定してください。",
+    "defaultRouteDistanceRange": "デフォルトルートの距離は 1 ～ 255 の範囲で指定してください。",
+    "pdInstanceRequired": "各 PD インスタンスには識別子が必要です。",
+    "pdLengthRange": "PD 長は 32 ～ 64 の範囲で指定してください。",
+    "delegatedNameRequired": "各委譲インターフェースには名前が必要です。",
+    "nameRequired": "インターフェース名は必須です。",
+    "namePattern": "インターフェース名はパターン 'pppoeN'（例: pppoe0）に一致する必要があります。",
+    "nameExists": "インターフェース ''{name}'' は既に存在します。"
+  },
+  "basic": {
+    "interfaceName": "インターフェース名",
+    "nameLocked": "インターフェース名は変更できません。",
+    "namePatternHint": "パターン pppoeN に一致する必要があります。",
+    "descriptionPlaceholder": "ISP アップリンク",
+    "sourceInterface": "送信元インターフェース",
+    "sourcePlaceholder": "Ethernet または VLAN を選択",
+    "sourceHint": "セッション確立に使用する下位インターフェース。",
+    "accessConcentrator": "アクセスコンセントレータ",
+    "accessConcentratorPlaceholder": "AC 名（任意）",
+    "serviceName": "サービス名",
+    "serviceNamePlaceholder": "このサービスを提供する AC のみに接続します",
+    "redirectInterface": "リダイレクト先インターフェース",
+    "disableInterface": "このインターフェースを管理上無効にする"
+  },
+  "ppp": {
+    "username": "PAP/CHAP ユーザー名",
+    "password": "PAP/CHAP パスワード",
+    "localAddress": "ローカルアドレス（IPv4）",
+    "remoteAddress": "リモートアドレス（IPv4）",
+    "examplePlaceholder": "例: {value}",
+    "holdoff": "ホールドオフ（秒）",
+    "holdoffPlaceholder": "再ダイヤルまでの遅延",
+    "idleTimeout": "アイドルタイムアウト（秒）",
+    "hostUniq": "Host-Uniq（16 進数）"
+  },
+  "routing": {
+    "connectOnDemand": "オンデマンド接続（トラフィック送信時のみダイヤル）",
+    "noDefaultRoute": "デフォルトルートをインストールしない",
+    "defaultRouteDistance": "デフォルトルートの距離",
+    "noPeerDns": "ピアから提供された DNS サーバーを使用しない"
+  },
+  "ip": {
+    "adjustMss": "MSS を調整",
+    "adjustMssIpv6": "MSS を調整（IPv6）",
+    "mssPlaceholder": "MSS 値（バイト）",
+    "clampToPmtu": "PMTU にクランプ",
+    "disableIpv4Forwarding": "このインターフェースで IPv4 転送を無効にする",
+    "sourceValidation": "送信元検証",
+    "sourceValidationOptions": {
+      "strict": "ストリクト",
+      "loose": "ルース",
+      "disable": "無効"
+    }
+  },
+  "ipv6": {
+    "addressAutoconf": "アドレス自動設定（SLAAC）",
+    "requestDhcpv6Address": "ステートフルな DHCPv6 アドレスを要求する",
+    "disableIpv6Forwarding": "このインターフェースで IPv6 転送を無効にする",
+    "interfaceIdentifier": "インターフェース識別子",
+    "interfaceIdentifierPlaceholder": "手動の SLAAC 識別子"
+  },
+  "dhcpv6": {
+    "duidPlaceholder": "DHCP 固有識別子",
+    "noRelease": "リリースしない",
+    "rapidCommit": "ラピッドコミット",
+    "temporaryAddress": "一時アドレス",
+    "parametersOnly": "パラメータのみ",
+    "noRequestDns": "DNS を要求しない",
+    "noRequestDomainName": "ドメイン名を要求しない",
+    "prefixDelegation": "プレフィックス委譲",
+    "prefixDelegationHint": "IPv6 プレフィックスを要求し、下流のインターフェースへ委譲します。",
+    "addPdInstance": "PD インスタンスを追加",
+    "noPdInstances": "PD インスタンスは設定されていません。",
+    "instance": "インスタンス",
+    "instancePlaceholder": "インスタンス ID",
+    "prefixLength": "プレフィックス長",
+    "removePdInstance": "PD インスタンスを削除",
+    "delegatedInterfaces": "委譲インターフェース",
+    "noDelegatedInterfaces": "委譲インターフェースはありません。",
+    "interface": "インターフェース",
+    "address": "アドレス",
+    "optionalPlaceholder": "任意",
+    "removeDelegatedInterface": "委譲インターフェースを削除"
+  },
+  "mirror": {
+    "ingress": "受信ミラーインターフェース",
+    "egress": "送出ミラーインターフェース"
+  }
+}

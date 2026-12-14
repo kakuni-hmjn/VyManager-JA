@@ -1,0 +1,6 @@
+{
+  "title": "言語",
+  "description": "このブラウザーで使用する VyManager の表示言語を選択します。",
+  "browserDefault": "ブラウザーの既定値",
+  "browserDefaultHint": "ブラウザーの言語設定に従う"
+}

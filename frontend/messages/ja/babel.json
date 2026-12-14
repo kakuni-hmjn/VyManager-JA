@@ -1,0 +1,113 @@
+{
+  "fields": {
+    "interface": "インターフェース",
+    "type": "種類",
+    "channel": "チャネル",
+    "splitHorizon": "スプリットホライズン",
+    "editParameters": "パラメーターを編集"
+  },
+  "values": {
+    "default": "デフォルト",
+    "on": "オン",
+    "off": "オフ",
+    "active": "アクティブ"
+  },
+  "page": {
+    "title": "Babelプロトコル",
+    "subtitle": "メッシュネットワーク向けの距離ベクトル型ルーティングプロトコル",
+    "loadFailed": "Babel設定を読み込めませんでした",
+    "saveParametersFailed": "パラメーターを保存できませんでした",
+    "saveRedistributionFailed": "再配布設定を保存できませんでした",
+    "saveDistributeListFailed": "配布リストを保存できませんでした"
+  },
+  "stats": {
+    "interfaces": "インターフェース",
+    "diversity": "ダイバーシティ",
+    "redistributed": "再配布済み",
+    "filters": "フィルター"
+  },
+  "tabs": {
+    "interfaces": "インターフェース",
+    "parameters": "パラメーター",
+    "redistribute": "再配布",
+    "distributeList": "配布リスト"
+  },
+  "interfaces": {
+    "description": "ネットワークインターフェースでBabelを設定します",
+    "emptyTitle": "Babelインターフェースは設定されていません",
+    "helloInt": "Hello間隔",
+    "updateInt": "更新間隔",
+    "rxCost": "RXコスト",
+    "timestamps": "タイムスタンプ"
+  },
+  "parameters": {
+    "description": "Babelプロトコルのグローバルパラメーター",
+    "diversityRouting": "ダイバーシティルーティング",
+    "enableDiversity": "ダイバーシティ対応ルーティングを有効化",
+    "diversityFactor": "ダイバーシティ係数",
+    "timing": "タイミング",
+    "resendDelay": "再送遅延",
+    "smoothingHalfLife": "平滑化半減期"
+  },
+  "redistribute": {
+    "description": "Babelへ再配布するプロトコルを選択します",
+    "ipv4Protocols": "IPv4プロトコル",
+    "ipv6Protocols": "IPv6プロトコル"
+  },
+  "distributeList": {
+    "description": "アクセスリストとプレフィックスリストを使用してルートフィルタリングを設定します",
+    "ipv4Global": "IPv4グローバルフィルター",
+    "ipv6Global": "IPv6グローバルフィルター",
+    "accessListIn": "受信アクセスリスト",
+    "accessListOut": "送信アクセスリスト",
+    "prefixListIn": "受信プレフィックスリスト",
+    "prefixListOut": "送信プレフィックスリスト",
+    "perInterface": "インターフェース別フィルター",
+    "addressFamily": "アドレスファミリー",
+    "aclIn": "受信ACL",
+    "aclOut": "送信ACL",
+    "prefixIn": "受信プレフィックス",
+    "prefixOut": "送信プレフィックス",
+    "perInterfaceEmpty": "インターフェース別フィルターはありません"
+  },
+  "dlModal": {
+    "editTitle": "インターフェースフィルターを編集",
+    "addTitle": "インターフェースフィルターを追加",
+    "addFilter": "フィルターを追加",
+    "selectList": "リストを選択",
+    "ipv4": "IPv4",
+    "ipv6": "IPv6"
+  },
+  "delete": {
+    "title": "Babelインターフェースを削除",
+    "description": "Babelインターフェース <mono>{name}</mono> を削除してもよろしいですか？この操作は元に戻せません。",
+    "filterTitle": "インターフェースフィルターを削除",
+    "filterDescription": "<mono>{name}</mono> のフィルターを削除してもよろしいですか？この操作は元に戻せません。",
+    "filterConfirm": "フィルターを削除"
+  },
+  "interfaceModal": {
+    "titleEdit": "Babelインターフェースを編集",
+    "titleAdd": "Babelインターフェースを追加",
+    "descriptionEdit": "{name}のBabelプロトコル設定を変更します。",
+    "descriptionAdd": "Babelルーティングプロトコル用の新しいインターフェースを設定します。",
+    "channelPlaceholder": "1～254、interfering、またはnon-interfering",
+    "enableTimestamps": "タイムスタンプを有効化",
+    "timingCost": "タイミングとコスト",
+    "helloInterval": "Hello間隔（ms）",
+    "updateInterval": "更新間隔（ms）",
+    "rttSettings": "RTT設定",
+    "maxRttPenalty": "最大RTTペナルティ（ms）",
+    "rttDecay": "RTT減衰",
+    "rttMin": "最小RTT（ms）",
+    "rttMax": "最大RTT（ms）",
+    "selectInterface": "インターフェースを選択してください",
+    "channelInvalid": "チャネルには1～254、'interfering'、または'non-interfering'を指定してください",
+    "helloIntervalRange": "Hello間隔は20～655340 msの範囲で指定してください",
+    "updateIntervalRange": "更新間隔は20～655340 msの範囲で指定してください",
+    "rxCostRange": "RXコストは1～65534の範囲で指定してください",
+    "maxRttPenaltyRange": "最大RTTペナルティは0～65535 msの範囲で指定してください",
+    "rttDecayRange": "RTT減衰は1～256の範囲で指定してください",
+    "rttMinRange": "最小RTTは1～65535 msの範囲で指定してください",
+    "rttMaxRange": "最大RTTは1～65535 msの範囲で指定してください"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "createFlowtable": "フローテーブルを作成",
+  "interfaces": "インターフェース",
+  "offloadType": "オフロードの種類",
+  "page": {
+    "title": "フローテーブル",
+    "subtitle": "確立済み接続の高速パスによるパケットオフロードを管理します",
+    "searchPlaceholder": "フローテーブルを検索...",
+    "count": "{count, plural, one {# 件のフローテーブル} other {# 件のフローテーブル}}",
+    "hwOffload": "HWオフロード",
+    "loading": "フローテーブル設定を読み込んでいます...",
+    "loadFailed": "フローテーブル設定を読み込めませんでした",
+    "errorTitle": "設定の読み込みエラー",
+    "tryAgain": "再試行",
+    "noMatching": "一致するフローテーブルがありません",
+    "noConfigured": "フローテーブルが設定されていません",
+    "adjustSearch": "検索条件を変更してください",
+    "emptyDescription": "フローテーブルは、確立済みの接続をハードウェアまたはソフトウェアのアクセラレーションへオフロードし、パケットを高速パスで処理できるようにします。",
+    "createFirst": "最初のフローテーブルを作成",
+    "noDescription": "説明なし",
+    "noInterfaces": "インターフェースなし"
+  },
+  "modal": {
+    "nameRequired": "名前は必須です",
+    "nameInvalid": "名前は英字または数字で始め、英字、数字、ピリオド、ハイフン、アンダースコアのみを使用してください",
+    "nameExists": "この名前のフローテーブルはすでに存在します",
+    "interfaceRequired": "少なくとも1つのインターフェースが必要です",
+    "updateFailed": "フローテーブルを更新できませんでした",
+    "createFailed": "フローテーブルを作成できませんでした",
+    "editTitle": "フローテーブルを編集: {name}",
+    "editDescription": "フローテーブル設定を変更します。",
+    "createDescription": "パケットを高速パスでオフロードするための新しいフローテーブルを作成します。",
+    "namePlaceholder": "例: FT_LAN"
+  },
+  "delete": {
+    "title": "フローテーブルを削除",
+    "failed": "フローテーブルを削除できませんでした",
+    "confirm": "フローテーブル <b>{name}</b> を削除してもよろしいですか？この操作は元に戻せません。",
+    "willRemove": "次の項目が削除されます:",
+    "removeConfig": "{name} のフローテーブル設定",
+    "removeBindings": "インターフェースの関連付け: {interfaces}",
+    "removeOffload": "オフロードの種類: {offload}"
+  }
+}

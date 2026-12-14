@@ -1,0 +1,55 @@
+{
+  "content": {
+    "loadFailed": "イベントハンドラー設定を読み込めませんでした",
+    "title": "イベントハンドラー",
+    "configured": "設定済み",
+    "unconfigured": "未設定",
+    "subtitle": "systemd-journalイベントトリガー",
+    "addEvent": "イベントを追加",
+    "removeService": "イベントハンドラーを削除",
+    "emptyTitle": "イベントが設定されていません",
+    "emptyHint": "一致するログエントリを検出したときにスクリプトを実行するイベントを追加します。",
+    "colPattern": "フィルターパターン",
+    "colSyslogId": "Syslog識別子",
+    "colScriptPath": "スクリプトのパス",
+    "colEnvVars": "環境変数",
+    "varCount": "{count} 個の変数"
+  },
+  "delete": {
+    "title": "イベントを削除",
+    "description": "イベント <mono>{name}</mono> を削除しますか？この操作は元に戻せません。",
+    "failed": "イベントを削除できませんでした"
+  },
+  "remove": {
+    "title": "イベントハンドラーを削除",
+    "description": "サービスevent-handlerと、その配下にあるすべてのイベントを削除しますか？",
+    "apply": "適用",
+    "failed": "イベントハンドラーを削除できませんでした"
+  },
+  "modal": {
+    "envNameRequired": "環境変数名は必須です。",
+    "envNameInvalid": "環境変数「{name}」にスペースやカンマは使用できません。",
+    "envExists": "環境変数「{name}」はすでに存在します。",
+    "envPending": "保存する前に、入力中の環境変数を追加するか入力内容を消去してください。",
+    "nameRequired": "名前は必須です。",
+    "nameInvalid": "名前にスペースやカンマは使用できません。",
+    "nameExists": "イベント「{name}」はすでに存在します。",
+    "patternRequired": "フィルターパターンは必須です。",
+    "pathRequired": "スクリプトのパスは必須です。",
+    "editTitle": "イベントを編集",
+    "namePlaceholder": "例: ssh-login-alert",
+    "tabFilter": "フィルター",
+    "tabScript": "スクリプト",
+    "tabEnvironment": "環境変数",
+    "pattern": "パターン",
+    "patternPlaceholder": "例: error.*",
+    "syslogId": "Syslog識別子",
+    "syslogIdPlaceholder": "例: sshd",
+    "path": "パス",
+    "arguments": "引数",
+    "argumentsPlaceholder": "スクリプトに渡す省略可能な引数",
+    "addVariable": "変数を追加",
+    "valuePlaceholder": "値",
+    "adding": "追加中..."
+  }
+}

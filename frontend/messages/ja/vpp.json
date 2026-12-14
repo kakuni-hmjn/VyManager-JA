@@ -1,0 +1,94 @@
+{
+  "subTypes": {
+    "bonding": {
+      "label": "ボンディング",
+      "description": "リンクアグリゲーション用の Bond/LAG インターフェース"
+    },
+    "bridge": {
+      "label": "ブリッジ",
+      "description": "ブリッジドメインのインターフェース（vppbr0 は予約済み）"
+    },
+    "gre": {
+      "label": "GRE",
+      "description": "GRE トンネルインターフェース"
+    },
+    "ipip": {
+      "label": "IPIP",
+      "description": "IP-in-IP トンネルインターフェース"
+    },
+    "loopback": {
+      "label": "ループバック",
+      "description": "ループバックインターフェース"
+    },
+    "vxlan": {
+      "label": "VXLAN",
+      "description": "VXLAN トンネルインターフェース"
+    },
+    "xconnect": {
+      "label": "XConnect",
+      "description": "レイヤー 2 クロス接続インターフェース"
+    }
+  },
+  "delete": {
+    "title": "VPP {type} を削除: {name}",
+    "confirm": "この VPP インターフェースを削除してもよろしいですか？この操作は元に戻せません。",
+    "type": "タイプ：",
+    "name": "名前：",
+    "failed": "VPP インターフェースの削除に失敗しました"
+  },
+  "modal": {
+    "createTitle": "VPP インターフェースを作成",
+    "editTitle": "VPP {type} を編集:",
+    "selectTypeDescription": "作成する VPP インターフェースのタイプを選択してください。",
+    "editDescription": "VPP {type} インターフェースの設定を変更します。",
+    "createDescription": "新しい VPP {type} インターフェースを設定します。",
+    "updateFailed": "VPP インターフェースの更新に失敗しました",
+    "createFailed": "VPP インターフェースの作成に失敗しました",
+    "createSubType": "{type} を作成"
+  },
+  "validation": {
+    "selectType": "インターフェースのタイプを選択してください。",
+    "nameRequired": "インターフェース名は必須です。",
+    "namePattern": "インターフェース名はパターン {pattern} に一致する必要があります（例: {example}）。",
+    "nameExists": "インターフェース「{name}」は既に存在します。",
+    "mtuRange": "MTU は 68 から 16000 の範囲で指定してください。",
+    "vniRange": "VNI は 0 から 16777214 の範囲で指定してください。",
+    "vniRequired": "VXLAN では VNI が必須です。",
+    "remoteRequired": "{type} ではリモート IP が必須です。",
+    "sourceRequired": "{type} では送信元アドレスが必須です。"
+  },
+  "tabs": {
+    "basic": "基本",
+    "addresses": "アドレス",
+    "members": "メンバー",
+    "vif": "VIF サブIF"
+  },
+  "form": {
+    "interfaceName": "インターフェース名",
+    "nameLocked": "インターフェース名は変更できません。",
+    "mode": "モード",
+    "hashPolicy": "ハッシュポリシー",
+    "macAddress": "MAC アドレス",
+    "remoteIp": "リモート IP",
+    "sourceAddress": "送信元アドレス",
+    "tunnelType": "トンネルタイプ",
+    "key": "キー（0-4294967295）",
+    "ipAddresses": "IP アドレス",
+    "examplePlaceholder": "例: {value}"
+  },
+  "members": {
+    "bridgeMembers": "ブリッジメンバー",
+    "xconnectMembers": "XConnect メンバー",
+    "bondMembers": "Bond メンバー",
+    "selectToAdd": "追加するインターフェースを選択...",
+    "allAdded": "すべてのインターフェースを追加しました"
+  },
+  "vif": {
+    "title": "VIF サブインターフェース",
+    "add": "VIF を追加",
+    "edit": "VIF を編集",
+    "update": "VIF を更新",
+    "addresses": "アドレス",
+    "noAddresses": "アドレスなし"
+  }
+}

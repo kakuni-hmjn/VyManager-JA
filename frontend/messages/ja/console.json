@@ -1,0 +1,19 @@
+{
+  "loadFailed": "コンソールの状態を読み込めませんでした",
+  "title": "SSHコンソール",
+  "subtitle": "アクティブなVyOSデバイス上の対話型シェルセッション",
+  "status": {
+    "disconnected": "切断済み",
+    "connecting": "接続中...",
+    "connected": "接続済み",
+    "error": "エラー"
+  },
+  "connect": "接続",
+  "disconnect": "切断",
+  "sshNotConfigured": {
+    "title": "SSHが設定されていません",
+    "description": "このページから接続するには、事前にSSH鍵を生成してVyOSデバイスに追加する必要があります。",
+    "openSiteManager": "設定するには、<link>サイトマネージャーを開いてください</link>。",
+    "openSshSetup": "設定するには、<link>SSH設定を開いてください</link>。"
+  }
+}

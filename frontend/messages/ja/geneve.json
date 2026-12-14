@@ -1,0 +1,98 @@
+{
+  "delete": {
+    "title": "インターフェースの削除: {name}",
+    "confirm": "この GENEVE インターフェースを削除してもよろしいですか？この操作は元に戻せません。",
+    "addressCount": "{count, plural, one {# アドレス} other {# アドレス}}",
+    "remote": "リモート: {remote}",
+    "failed": "GENEVE インターフェースの削除に失敗しました"
+  },
+  "modal": {
+    "createTitle": "GENEVE インターフェースを作成",
+    "editTitle": "GENEVE インターフェースの編集",
+    "createDescription": "ネットワーク仮想化カプセル化用の新しい GENEVE トンネルインターフェースを作成します。",
+    "editDescription": "インターフェース <code>{name}</code> の編集中",
+    "createInterface": "インターフェースを作成",
+    "createFailed": "GENEVE インターフェースの作成に失敗しました",
+    "updateFailed": "GENEVE インターフェースの更新に失敗しました"
+  },
+  "tabs": {
+    "general": "一般",
+    "addresses": "アドレス",
+    "ipSettings": "IP 設定",
+    "ipv6Settings": "IPv6 設定",
+    "advanced": "詳細設定"
+  },
+  "validation": {
+    "remoteRequired": "リモートアドレスを指定する必要があります",
+    "mtuRange": "MTU は 1200 から 16000 の間である必要があります",
+    "vniRange": "VNI は 0 から 16777214 の範囲内である必要があります",
+    "portRange": "ポートは 1 から 65535 の範囲内である必要があります",
+    "nameFormat": "名前は gnv0、gnv1 などの形式である必要があります",
+    "nameExists": "インターフェース {name} は既に存在します"
+  },
+  "general": {
+    "interfaceName": "インターフェース名",
+    "nameLocked": "インターフェース名は変更できません。",
+    "nameHint": "gnv0, gnv1, gnv2, ... の形式に一致する必要があります",
+    "remoteAddress": "リモートアドレス",
+    "remoteAddressPlaceholder": "10.0.0.1 または 2001:db8::1",
+    "remoteAddressHint": "リモートトンネルエンドポイントの IPv4 または IPv6 アドレス",
+    "vniHint": "仮想ネットワーク識別子 (VNI)",
+    "port": "ポート",
+    "portHint": "デフォルト: 6081",
+    "mtuHint": "有効範囲：1200-16000",
+    "macAddress": "MAC アドレス",
+    "disableInterface": "インターフェースを無効にする"
+  },
+  "addresses": {
+    "ipAddresses": "IP アドレス",
+    "ipAddressesHint": "1 行に 1 つのアドレス、IPv4 または IPv6 CIDR 表記",
+    "eui64Prefixes": "IPv6 EUI-64 プレフィックス",
+    "eui64Hint": "1 行につき 1 つの /64 接頭辞",
+    "autoconf": "IPv6 SLAAC 自動設定",
+    "noDefaultLinkLocal": "デフォルトのリンクローカルアドレスを生成しない",
+    "interfaceIdentifier": "インターフェース識別子 (SLAAC)"
+  },
+  "ip": {
+    "adjustMss": "MSS を調整",
+    "adjustMssPlaceholder": "例：1360",
+    "arpCacheTimeout": "ARP キャッシュタイムアウト",
+    "sourceValidation": "送信元検証",
+    "strict": "厳格（Strict）",
+    "loose": "緩やか（Loose）",
+    "disable": "無効化",
+    "disableArpFilter": "ARP フィルタの無効化",
+    "disableIpv4Forwarding": "IPv4 転送を無効化",
+    "enableArpAccept": "ARP 受信用を有効化",
+    "enableArpAnnounce": "ARP アナウンス用を有効化",
+    "enableArpIgnore": "ARP イグノール用を有効化",
+    "enableDirectedBroadcast": "ダイレクテッドブロードキャストを有効にする",
+    "enableProxyArp": "プロキシARPを有効にする",
+    "proxyArpPvlan": "プライベートVLANプロキシARP"
+  },
+  "ipv6": {
+    "acceptDad": "重複アドレス検出（DAD）",
+    "acceptDad0": "0 - DAD を無効化",
+    "acceptDad1": "1 - DAD を有効にする",
+    "acceptDad2": "2 - DAD を有効にし、MAC ベースの重複リンクローカルアドレスを検出すると無効にする",
+    "adjustMssPlaceholder": "例：1340",
+    "baseReachableTime": "ベース到達可能時間",
+    "dadTransmitCount": "DAD 送信回数",
+    "dadTransmitCountPlaceholder": "NS メッセージの数",
+    "disableIpv6Forwarding": "IPv6 転送を無効化"
+  },
+  "advanced": {
+    "tunnelParameters": "トンネルパラメータ",
+    "dontFragment": "フラグメント化禁止（DF）",
+    "dfSet": "設定（Set）",
+    "dfUnset": "解除（Unset）",
+    "dfInherit": "継承（Inherit）",
+    "flowLabel": "フローラベル",
+    "flowLabelPlaceholder": "inherit または16進数の値",
+    "innerProto": "IPv4 を内部プロトコルとして使用",
+    "trafficMirroring": "トラフィックミラーリング",
+    "mirrorIngress": "インゲスミラーリング →",
+    "mirrorEgress": "エグレスミラーリング →",
+    "redirectTo": "リダイレクト先"
+  }
+}

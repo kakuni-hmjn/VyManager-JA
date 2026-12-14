@@ -1,0 +1,121 @@
+{
+  "header": {
+    "title": "RIPng プロトコル",
+    "subtitle": "Routing Information Protocol Next Generation — IPv6 の距離ベクトルルーティング",
+    "deleteRipng": "RIPng を削除"
+  },
+  "errors": {
+    "loadFailed": "RIPng 設定を読み込めませんでした",
+    "saveSettingsFailed": "設定を保存できませんでした",
+    "addNetworkFailed": "ネットワークを追加できませんでした",
+    "addAggregateFailed": "集約アドレスを追加できませんでした",
+    "addRouteFailed": "ルートを追加できませんでした",
+    "addPassiveIfaceFailed": "パッシブインターフェースを追加できませんでした",
+    "saveFiltersFailed": "フィルターを保存できませんでした",
+    "loadRouteMapsFailed": "ルートマップを読み込めませんでした",
+    "loadAccessListsFailed": "IPv6 アクセスリストを読み込めませんでした",
+    "loadPrefixListsFailed": "IPv6 プレフィックスリストを読み込めませんでした"
+  },
+  "stats": {
+    "networks": "ネットワーク",
+    "aggregateAddresses": "集約アドレス",
+    "interfaces": "インターフェース",
+    "redistribute": "再配布"
+  },
+  "tabs": {
+    "overview": "概要",
+    "networks": "ネットワーク",
+    "interfaces": "インターフェース",
+    "redistribute": "再配布",
+    "filters": "フィルター"
+  },
+  "overview": {
+    "description": "RIPng のグローバル設定とタイマー",
+    "globalSettings": "グローバル設定",
+    "defaultMetric": "デフォルトメトリック",
+    "routeMap": "ルートマップ",
+    "originate": "デフォルト情報の送出",
+    "timers": "タイマー",
+    "updateInterval": "更新間隔（秒）",
+    "timeoutInterval": "タイムアウト間隔（秒）",
+    "garbageCollection": "ガベージコレクション（秒）"
+  },
+  "networks": {
+    "description": "RIPng のネットワーク、集約アドレス、スタティックルート、パッシブインターフェースを設定します",
+    "ripngNetworks": "RIPng ネットワーク",
+    "aggregateAddresses": "集約アドレス",
+    "staticRoutes": "静的ルート",
+    "passiveInterfaces": "パッシブインターフェース",
+    "noneConfigured": "設定されていません"
+  },
+  "interfaces": {
+    "description": "インターフェースごとの split horizon（水平分割）設定",
+    "empty": "インターフェースの設定がありません",
+    "emptyHint": "1 つ追加して split horizon を設定できます。",
+    "interface": "インターフェース",
+    "splitHorizon": "水平分割（Split Horizon）"
+  },
+  "redistribute": {
+    "description": "他のプロトコルのルートを RIPng に再配布します",
+    "empty": "再配布は設定されていません",
+    "protocol": "プロトコル",
+    "metric": "メトリック",
+    "routeMap": "ルートマップ"
+  },
+  "filters": {
+    "distributeLists": "配信リスト（distribute list）",
+    "globalFilters": "グローバルフィルター",
+    "accessListIn": "アクセスリスト（受信）",
+    "accessListOut": "アクセスリスト（送信）",
+    "prefixListIn": "プレフィックスリスト（受信）",
+    "prefixListOut": "プレフィックスリスト（送信）",
+    "perInterfaceFilters": "インターフェースごとのフィルター",
+    "perInterfaceEmpty": "インターフェースごとのフィルターは設定されていません",
+    "aclIn": "ACL（受信）",
+    "aclOut": "ACL（送信）",
+    "plIn": "PL（受信）",
+    "plOut": "PL（送信）"
+  },
+  "deleteModal": {
+    "title": "RIPng {type, select, interface {インターフェース} redistribution {再配布} network {ネットワーク} aggregateAddress {集約アドレス} route {スタティックルート} passiveInterface {パッシブインターフェース} ripng {設定} other {インターフェースフィルター}} を削除",
+    "description": "RIPng の {type, select, interface {インターフェース} redistribution {再配布} network {ネットワーク} aggregateAddress {集約アドレス} route {スタティックルート} passiveInterface {パッシブインターフェース} other {インターフェースフィルター}} <mono>{name}</mono> を削除してもよろしいですか？ この操作は元に戻せません。",
+    "ripngDescription": "このルーターから RIPng の設定全体を削除してもよろしいですか？ この操作は元に戻せません。",
+    "confirm": "{type, select, interface {インターフェース} redistribution {再配布} network {ネットワーク} aggregateAddress {集約アドレス} route {スタティックルート} passiveInterface {パッシブインターフェース} ripng {RIPng} other {インターフェースフィルター}} を削除"
+  },
+  "modal": {
+    "adding": "追加中...",
+    "optionalHint": "（任意）"
+  },
+  "validation": {
+    "selectInterface": "インターフェースを選択してください",
+    "selectProtocol": "プロトコルを選択してください",
+    "selectList": "アクセスリストまたはプレフィックスリストを少なくとも 1 つ選択してください",
+    "metricRange": "メトリックは {min} から {max} の間で指定してください",
+    "timerRange": "タイマーは {min} ～ {max} 秒の間で指定してください",
+    "prefixInvalid": "ホストビットが立っていない IPv6 プレフィックス（例: 2001:db8::/32）を入力してください",
+    "prefixExists": "このプレフィックスは既に設定されています",
+    "interfaceExists": "このインターフェースは既に設定されています"
+  },
+  "interfaceModal": {
+    "editTitle": "RIPng インターフェースを編集",
+    "addTitle": "RIPng インターフェースを追加",
+    "editDescription": "{name} の RIPng 設定を変更します。",
+    "addDescription": "インターフェースごとの RIPng split horizon（水平分割）を設定します。",
+    "disable": "無効",
+    "poisonReverse": "ポイズンリバース"
+  },
+  "dlModal": {
+    "editTitle": "インターフェースフィルターを編集",
+    "addTitle": "インターフェースフィルターを追加",
+    "description": "特定のインターフェースの配信リスト（distribute list）フィルターを設定します。",
+    "addFilter": "フィルターを追加"
+  },
+  "redistModal": {
+    "editTitle": "再配布の編集",
+    "addTitle": "再配布の追加",
+    "editDescription": "{protocol} の再配布設定を変更します。",
+    "addDescription": "RIPng に再配布する新しいプロトコルを設定します。",
+    "selectProtocol": "プロトコルを選択",
+    "metricHint": "（任意、{min}–{max}）"
+  }
+}

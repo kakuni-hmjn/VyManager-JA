@@ -1,0 +1,60 @@
+{
+  "delete": {
+    "title": "インターフェースの削除: {name}",
+    "confirm": "この SSTPC インターフェースを削除しますか？ SSTP セッションが切断され、元に戻すことはできません。",
+    "server": "サーバー:",
+    "user": "ユーザー:",
+    "failed": "SSTPC インターフェースの削除に失敗しました"
+  },
+  "modal": {
+    "editTitle": "SSTPC インターフェースを編集: {name}",
+    "createTitle": "SSTPC インターフェースを作成",
+    "editDescription": "この SSTP クライアントインターフェースの設定を更新します。",
+    "createDescription": "新しい Secure Socket Tunneling Protocol クライアントインターフェースを設定します。",
+    "updateFailed": "インターフェースの更新に失敗しました",
+    "createFailed": "インターフェースの作成に失敗しました",
+    "createInterface": "インターフェースを作成"
+  },
+  "validation": {
+    "serverRequired": "サーバーアドレスは必須です。",
+    "portRange": "ポートは1～65535の整数で指定してください。",
+    "defaultRouteDistanceRange": "デフォルトルートの距離は1～255の範囲で指定してください。",
+    "mtuRange": "MTUは68～1500の範囲で指定してください。",
+    "nameRequired": "インターフェース名は必須です。",
+    "nameFormat": "インターフェース名は 'sstpcN' の形式で指定してください（例: sstpc0）。",
+    "nameExists": "インターフェース ''{name}'' は既に存在します。"
+  },
+  "tabs": {
+    "basic": "基本設定",
+    "auth": "認証とSSL",
+    "routing": "ルーティングとネットワーク"
+  },
+  "basic": {
+    "interfaceName": "インターフェース名",
+    "nameLocked": "インターフェース名は変更できません。",
+    "server": "サーバー",
+    "serverPlaceholder": "vpn.example.com または 192.0.2.1",
+    "serverHint": "リモートの SSTP サーバーのホスト名または IPv4 アドレス",
+    "port": "ポート",
+    "disableInterface": "このインターフェースを管理上無効にする"
+  },
+  "auth": {
+    "username": "ユーザー名",
+    "usernamePlaceholder": "VPN ユーザー名",
+    "password": "パスワード",
+    "passwordKeepPlaceholder": "既存のパスワードを維持する場合は空のままにしてください",
+    "passwordPlaceholder": "VPN パスワード",
+    "caCertificate": "CA 証明書",
+    "selectCa": "CA 証明書を選択",
+    "noCaInPki": "PKI に CA 証明書がありません",
+    "noCaAvailable": "利用可能な CA 証明書がありません",
+    "caHint": "サーバーの SSL 証明書を検証するために使用する、PKI の CA 証明書"
+  },
+  "routing": {
+    "defaultRouteDistance": "デフォルトルートの距離",
+    "defaultRouteDistanceHint": "デフォルトルートの管理距離（1～255）",
+    "noDefaultRoute": "デフォルトルートをシステムにインストールしない",
+    "noPeerDns": "ピアが提供するDNSサーバーを使用しない",
+    "mtuHint": "最大転送単位（バイト単位、68～1500）"
+  }
+}

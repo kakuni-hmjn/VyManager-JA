@@ -1,0 +1,60 @@
+{
+  "banner": {
+    "executingNow": "実行中...",
+    "countdownHours": "{hours}時間{minutes}分{seconds}秒",
+    "countdownMinutes": "{minutes}分{seconds}秒",
+    "countdownSeconds": "{seconds}秒",
+    "rebootCancelled": "再起動は取り消されました",
+    "poweroffCancelled": "電源オフは取り消されました",
+    "cancelledBy": "{name} により取り消されました",
+    "unknown": "不明",
+    "rebootScheduled": "システム再起動がスケジュールされました",
+    "poweroffScheduled": "システム電源オフがスケジュールされました",
+    "inCountdown": "残り {countdown} • ",
+    "scheduledBy": "{name} によりスケジュールされました",
+    "cancelling": "取り消し中...",
+    "cancelReboot": "再起動をキャンセル",
+    "cancelPoweroff": "電源オフをキャンセル",
+    "cancelRebootTitle": "スケジュールされた再起動を取り消しますか？",
+    "cancelPoweroffTitle": "スケジュールされた電源オフを取り消しますか？",
+    "cancelFailed": "スケジュールされたアクションの取り消しに失敗しました"
+  },
+  "modal": {
+    "enterTime": "時刻を入力してください (HH:MM)",
+    "invalidTime": "時刻を HH:MM 形式で入力してください (00:00～23:59)",
+    "enterMinutes": "分数を入力してください",
+    "invalidMinutes": "1～9999999 の整数の分を入力してください",
+    "timeLabel": "時刻 (HH:MM)",
+    "timeHint": "24時間表記です。時: 00-23 (例: 19:30、深夜0時は 00:00)",
+    "minutesLabel": "分",
+    "scheduling": "スケジュール中..."
+  },
+  "reboot": {
+    "failed": "再起動の実行に失敗しました",
+    "title": "システムの再起動",
+    "description": "VyOS システムの再起動をスケジュールまたは即時実行します。システムは再起動し、設定を再読み込みします。",
+    "options": "再起動のオプション",
+    "now": "今すぐ再起動 (確認なしで即時実行)",
+    "at": "指定時刻に再起動",
+    "in": "X分後に再起動",
+    "warning": "警告",
+    "warningNow": "システムは直ちに再起動します。すべてのアクティブな接続が失われます。",
+    "warningScheduled": "システムはスケジュールされた時刻に再起動します。再起動中、すべてのアクティブな接続が失われます。",
+    "submitNow": "今すぐ再起動",
+    "submitSchedule": "再起動をスケジュール"
+  },
+  "poweroff": {
+    "failed": "電源オフの実行に失敗しました",
+    "title": "システムの電源オフ",
+    "description": "VyOS システムの電源オフをスケジュールまたは即時実行します。システムは完全にシャットダウンし、再起動には手動での電源投入が必要です。",
+    "options": "電源オフのオプション",
+    "now": "今すぐ電源オフ (確認なしで即時実行)",
+    "at": "指定時刻に電源オフ",
+    "in": "X分後に電源オフ",
+    "warning": "重大な警告",
+    "warningNow": "システムは直ちに電源オフされます。すべての接続が失われ、再起動には手動での電源投入が必要です。",
+    "warningScheduled": "システムはスケジュールされた時刻に電源オフされます。すべての接続が失われ、再起動には手動での電源投入が必要です。",
+    "submitNow": "今すぐ電源オフ",
+    "submitSchedule": "電源オフをスケジュール"
+  }
+}

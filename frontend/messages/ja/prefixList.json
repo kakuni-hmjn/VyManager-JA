@@ -1,0 +1,121 @@
+{
+  "ruleCount": "{count} 件",
+  "page": {
+    "title": "プレフィックスリスト",
+    "totals": "{ipv4} IPv4 · {ipv6} IPv6",
+    "errorLoading": "プレフィックスリストの読み込みエラー",
+    "loadFailed": "prefix-list 設定の読み込みに失敗しました",
+    "reorderFailed": "並べ替えたルールの保存に失敗しました",
+    "searchLists": "リストを検索...",
+    "createList": "プレフィックスリストを作成",
+    "noListsMatch": "検索に一致するリストがありません",
+    "noListsConfigured": "プレフィックスリストが設定されていません",
+    "createFirst": "最初のプレフィックスリストを作成しましょう",
+    "addRule": "ルールを追加",
+    "searchRules": "ルールを検索...",
+    "noRulesMatch": "検索に一致するルールがありません",
+    "noRulesConfigured": "ルールが設定されていません",
+    "adjustSearch": "検索条件を変更してお試しください",
+    "addRulesHint": "このプレフィックスリストにルールを追加して、ルートフィルタリングを制御します",
+    "addFirstRule": "最初のルールを追加",
+    "noSelection": "プレフィックスリストが選択されていません",
+    "createToStart": "プレフィックスリストを作成して開始してください",
+    "selectFromSidebar": "サイドバーからプレフィックスリストを選択すると、そのルールを表示できます",
+    "colRule": "ルール",
+    "colAction": "アクション",
+    "colPrefix": "プレフィックス",
+    "colGe": "GE",
+    "colLe": "LE",
+    "editList": "プレフィックスリスト {name} を編集",
+    "deleteList": "プレフィックスリスト {name} を削除",
+    "dragRule": "ルール {number} をドラッグ"
+  },
+  "form": {
+    "ruleNumber": "ルール番号",
+    "action": "アクション",
+    "permit": "許可 (Permit)",
+    "deny": "拒否 (Deny)",
+    "ruleDescription": "ルールの説明",
+    "ruleDescriptionPlaceholder": "ルールの説明を入力してください（任意）",
+    "prefixCidr": "プレフィックス（CIDR）",
+    "example": "例: {value}",
+    "geLabel": "GE（以上）",
+    "leLabel": "LE（以下）"
+  },
+  "listErrors": {
+    "nameRequired": "プレフィックスリストの名前を入力してください",
+    "nameInvalid": "名前に使用できるのは英数字、ハイフン、アンダースコアのみです",
+    "nameTaken": "この名前のプレフィックスリストは既に存在します",
+    "descriptionTooLong": "説明は {max} 文字以内で入力してください"
+  },
+  "ruleErrors": {
+    "ruleNumberRequired": "ルール番号を入力してください",
+    "ruleNumberRange": "ルール番号は {min} から {max} までの整数を指定してください",
+    "ruleNumberTaken": "このルール番号は既に使用されています",
+    "actionRequired": "アクションを選択してください",
+    "actionInvalid": "アクションは permit または deny を指定してください",
+    "descriptionTooLong": "説明は {max} 文字以内で入力してください",
+    "prefixRequired": "プレフィックスを入力してください",
+    "prefixInvalidIpv4": "プレフィックスは、ホストビットが設定されていない IPv4 ネットワークである必要があります（例: 192.168.1.0/24）",
+    "prefixInvalidIpv6": "プレフィックスは、ホストビットが設定されていない IPv6 ネットワークである必要があります（例: 2001:db8::/32）",
+    "geRange": "GE は {min} から {max} までの整数を指定してください",
+    "leRange": "LE は {min} から {max} までの整数を指定してください",
+    "geBelowLength": "GE をプレフィックス長 {length} 未満にすることはできません",
+    "leBelowLength": "LE をプレフィックス長 {length} 未満にすることはできません",
+    "geAboveLe": "GE は LE 以下である必要があります",
+    "ruleDuplicate": "ルール {rule} は既に同じアクション、説明、プレフィックス、GE、LE が設定されています"
+  },
+  "ruleModal": {
+    "editTitle": "ルール #{number} を編集",
+    "addTitle": "{list} にルールを追加",
+    "editDescription": "このプレフィックスリストのルールを更新します",
+    "addDescription": "このプレフィックスリストの新しいルールを作成します",
+    "updateFailed": "ルールを更新できませんでした",
+    "addFailed": "ルールを追加できませんでした",
+    "adding": "追加中...",
+    "addRule": "ルールを追加"
+  },
+  "banner": {
+    "title": "並べ替え中",
+    "renumbered": "{count, plural, one {# 件のルールを再番号付けします} other {# 件のルールを再番号付けします}}",
+    "saveOrder": "順序を保存"
+  },
+  "create": {
+    "title": "{type}プレフィックスリストを作成",
+    "description": "最初のルールを含む新しいプレフィックスリストを作成します",
+    "basic": "基本",
+    "firstRule": "最初のルール",
+    "listName": "プレフィックスリスト名",
+    "descriptionPlaceholder": "プレフィックスリストの説明を入力してください（任意）",
+    "failed": "プレフィックスリストの作成に失敗しました",
+    "submit": "プレフィックスリストを作成"
+  },
+  "edit": {
+    "title": "プレフィックスリストを編集",
+    "description": "このプレフィックスリストの説明を更新します",
+    "leaveEmpty": "空のままにすると説明が削除されます",
+    "failed": "プレフィックスリストを更新できませんでした",
+    "updating": "更新中...",
+    "submit": "プレフィックスリストを更新"
+  },
+  "delete": {
+    "title": "プレフィックスリストを削除",
+    "description": "このプレフィックスリストを削除してもよろしいですか？この操作は取り消せません。",
+    "warning": "このプレフィックスリストとそのすべてのルールが完全に削除されます",
+    "warningDetail": "このプレフィックスリストを使用したルートフィルタリングが影響を受けます。",
+    "failed": "プレフィックスリストの削除に失敗しました",
+    "submit": "プレフィックスリストを削除"
+  },
+  "deleteRule": {
+    "title": "プレフィックスリストのルールを削除",
+    "description": "このルールを削除してもよろしいですか？この操作は取り消せません。",
+    "ruleBadge": "ルール {number}",
+    "prefixLabel": "プレフィックス：",
+    "geLabel": "GE:",
+    "leLabel": "以下（LE）:",
+    "warning": "このルールは完全に削除されます",
+    "warningDetail": "このルールで設定されたルートフィルタリングは削除されます。",
+    "failed": "ルールの削除に失敗しました",
+    "submit": "ルールを削除"
+  }
+}

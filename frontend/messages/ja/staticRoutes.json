@@ -1,0 +1,175 @@
+{
+  "layout": {
+    "title": "静的ルートとフェイルオーバー",
+    "subtitle": "静的ルートとフェイルオーバー",
+    "routes": {
+      "static": {
+        "name": "静的ルート",
+        "description": "手動で設定されたルート"
+      },
+      "failover": {
+        "name": "フェイルオーバー / トラッキング",
+        "description": "ルートのフェイルオーバーとヘルス追跡"
+      }
+    }
+  },
+  "errors": {
+    "loadFailed": "静的ルーティングの設定を読み込めませんでした"
+  },
+  "page": {
+    "errorTitle": "静的ルートの読み込みエラー",
+    "title": "静的ルート",
+    "subtitle": "静的ルート、ARP エントリ、マルチキャストルート、近隣プロキシを管理します"
+  },
+  "stats": {
+    "totalRoutes": "合計ルート数",
+    "ipv4Routes": "IPv4 ルート",
+    "ipv6Routes": "IPv6 ルート",
+    "arpEntries": "ARP エントリ",
+    "multicast": "マルチキャスト",
+    "neighborProxy": "近隣プロキシ"
+  },
+  "tabs": {
+    "routes": "静的ルート",
+    "arp": "静的 ARP",
+    "mroute": "マルチキャストルート",
+    "neighborProxy": "近隣プロキシ",
+    "tables": "ルーティングテーブル"
+  },
+  "routes": {
+    "searchPlaceholder": "ルートを検索...",
+    "createRoute": "{type} ルートを作成",
+    "emptyTitle": "ルートが見つかりません",
+    "noMatch": "検索条件に一致するルートがありません",
+    "emptyType": "{type} 静的ルートが設定されていません",
+    "destination": "宛先",
+    "nextHops": "ネクストホップ",
+    "interfaces": "インターフェース",
+    "distance": "距離",
+    "type": "タイプ",
+    "disabledSuffix": " (無効)",
+    "active": "アクティブ",
+    "partial": "部分的"
+  },
+  "arp": {
+    "searchPlaceholder": "ARPエントリを検索...",
+    "create": "ARPエントリを作成",
+    "emptyTitle": "静的ARPエントリがありません",
+    "emptyDescription": "静的ARPエントリは設定されていません",
+    "interface": "インターフェース",
+    "ipAddress": "IPアドレス",
+    "macAddress": "MACアドレス",
+    "noMatch": "検索条件に一致するARPエントリはありません"
+  },
+  "mroute": {
+    "searchPlaceholder": "マルチキャストルートを検索...",
+    "create": "マルチキャストルートを作成",
+    "emptyTitle": "マルチキャストルートがありません",
+    "emptyDescription": "静的マルチキャストルートが設定されていません",
+    "prefix": "プレフィックス",
+    "distanceSuffix": " (距離:{distance})",
+    "noMatch": "検索条件に一致するマルチキャストルートがありません"
+  },
+  "neighborProxy": {
+    "searchPlaceholder": "近隣プロキシエントリを検索...",
+    "create": "近隣プロキシを作成",
+    "emptyTitle": "近隣プロキシエントリがありません",
+    "emptyDescription": "近隣プロキシエントリが設定されていません（ARP または ND）",
+    "arpType": "ARP (IPv4)",
+    "ndType": "ND (IPv6)",
+    "noMatch": "検索条件に一致する近隣プロキシエントリがありません"
+  },
+  "tables": {
+    "create": "ルーティングテーブルを作成"
+  },
+  "validation": {
+    "destinationRequired": "宛先は必須です",
+    "destinationInvalid": "宛先は CIDR 表記のネットワークである必要があります",
+    "destinationExists": "{name} へのルートは既に存在します",
+    "nextHopAddressInvalid": "ネクストホップ {name} は有効なアドレスではありません",
+    "sourceInvalid": "ネクストホップ {name} のマルチホップ送信元は有効なアドレスではありません",
+    "interfaceRequired": "インターフェースルートにはインターフェースが必要です",
+    "blackholeAndReject": "blackhole と reject を 1 つのルートで同時に指定することはできません",
+    "rangeTag": "タグは {min} から {max} の範囲で指定してください",
+    "sourceRequired": "ネクストホップ {name} のマルチホップ送信元にはそれぞれアドレスが必要です",
+    "sourceDuplicate": "ネクストホップ {name} のマルチホップ送信元が重複して指定されています"
+  },
+  "modal": {
+    "updateFailed": "ルートの更新に失敗しました",
+    "createFailed": "ルートを作成できませんでした",
+    "editTitle": "静的ルートを編集",
+    "createTitle": "{type} 静的ルートを作成",
+    "editDescription": "{destination} の設定を変更します",
+    "createDescription": "{family} トラフィック用の新しい静的ルートを設定します",
+    "tabs": {
+      "basic": "基本",
+      "routing": "ルーティング"
+    },
+    "destinationNetwork": "宛先ネットワーク",
+    "example": "例: {value}",
+    "descriptionPlaceholder": "このルートの説明（任意）",
+    "nextHops": "ネクストホップ",
+    "addNextHop": "ネクストホップを追加",
+    "nextHopN": "ネクストホップ #{n}",
+    "address": "アドレス",
+    "distanceMetric": "距離（メトリック）",
+    "defaultOne": "デフォルト: 1",
+    "enableBfd": "BFDモニタリングを有効にする",
+    "bfdProfile": "BFDプロファイル",
+    "disableNextHop": "このネクストホップを無効にする",
+    "noNextHops": "ネクストホップが設定されていません。「ネクストホップを追加」をクリックして追加してください。",
+    "interfaceRoutes": "インターフェースルート",
+    "interfaceN": "インターフェース #{n}",
+    "interface": "インターフェース",
+    "disableInterface": "このインターフェースルートを無効にする",
+    "noInterfaces": "インターフェースルートが設定されていません。「インターフェースを追加」をクリックして追加してください。",
+    "blackholeRoute": "ブラックホールルート（応答を返さずに破棄）",
+    "tag": "タグ",
+    "rejectRoute": "拒否ルート（ICMP unreachable）",
+    "updating": "更新中...",
+    "updateRoute": "ルートを更新",
+    "createRoute": "ルートを作成",
+    "createTitleTable": "テーブル {id} に {type} ルートを作成",
+    "editTitleTable": "テーブル {id} のルートを編集",
+    "createTitleVrf": "VRF {vrf} に {type} ルートを作成",
+    "editTitleVrf": "VRF {vrf} のルートを編集",
+    "dhcpInterfaces": "DHCPインターフェース",
+    "nextHopInterface": "送出インターフェース",
+    "vrf": "VRF",
+    "segments": "SRv6セグメント",
+    "multiHop": "マルチホップ",
+    "multiHopSource": "マルチホップの送信元アドレス",
+    "multiHopSourceProfile": "送信元BFDプロファイル",
+    "multiHopSources": "マルチホップの送信元",
+    "addSource": "送信元を追加"
+  },
+  "deleteModal": {
+    "failed": "ルートを削除できませんでした",
+    "title": "静的ルートを削除",
+    "description": "このルートを削除してもよろしいですか？この操作は元に戻せません。",
+    "blackholeRoute": "ブラックホールルート",
+    "distance": "距離: {distance}",
+    "nextHops": "ネクストホップ:",
+    "interfaces": "インターフェース:",
+    "distSuffix": " (距離: {distance})",
+    "dhcpInterfaces": "DHCPインターフェース:",
+    "warningTitle": "このルートは完全に削除されます",
+    "warningBody": "宛先 {destination} へのトラフィックはこのルートを使用できなくなります。必要に応じて代替のルーティングを設定してください。",
+    "deleteRoute": "ルートを削除",
+    "tableContainsRoutes": "{count, plural, one {このテーブルには # 件のルートが含まれています。テーブルを削除すると、テーブル内のすべてのルートも削除されます。} other {このテーブルには # 件のルートが含まれています。テーブルを削除すると、テーブル内のすべてのルートも削除されます。}}",
+    "titleTable": "テーブル {id} からルートを削除",
+    "rejectRoute": "拒否ルート",
+    "titleVrf": "VRF {vrf} からルートを削除"
+  },
+  "routeMap": {
+    "buttonSet": "Route-map: {name}",
+    "title": "静的 Route-map",
+    "description": "カーネルにインストールされた静的ルートに適用される Route-map",
+    "label": "Route-map",
+    "saveFailed": "Route-map の保存に失敗しました"
+  },
+  "family": {
+    "ipv4": "IPv4",
+    "ipv6": "IPv6"
+  }
+}

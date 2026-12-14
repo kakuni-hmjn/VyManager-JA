@@ -1,0 +1,75 @@
+{
+  "content": {
+    "loadFailed": "NDP プロキシ設定の読み込みに失敗しました",
+    "title": "NDP プロキシ",
+    "configured": "設定済み",
+    "unconfigured": "未設定",
+    "subtitle": "Neighbor Discovery Protocol プロキシ — インターフェース間で NDP を転送します",
+    "editSettings": "設定を編集",
+    "removeService": "NDP プロキシを削除",
+    "totalInterfaces": "インターフェース合計",
+    "totalPrefixes": "プレフィックス合計",
+    "disabledInterfaces": "無効なインターフェース",
+    "globalSettings": "グローバル設定",
+    "routeRefresh": "ルート更新間隔",
+    "interfaces": "インターフェース",
+    "colInterface": "インターフェース",
+    "colTimeout": "タイムアウト",
+    "colTtl": "TTL",
+    "colPrefixes": "プレフィックス",
+    "routerBitBadge": "R",
+    "msValue": "{value} ms",
+    "defaultValue": "{value}（デフォルト）",
+    "colPrefix": "プレフィックス",
+    "colMode": "モード",
+    "colFwdInterface": "転送インターフェース",
+    "noPrefixes": "このインターフェースにはプレフィックスが設定されていません",
+    "emptyTitle": "インターフェースが設定されていません",
+    "emptyHint": "NDP プロキシを開始するには、リスナーインターフェースを追加してください"
+  },
+  "remove": {
+    "title": "NDP プロキシを削除",
+    "description": "サービス ndp-proxy、そのグローバル設定、および配下のすべてのインターフェースを削除しますか？",
+    "apply": "適用",
+    "failed": "NDP プロキシの削除に失敗しました"
+  },
+  "delete": {
+    "title": "NDP プロキシインターフェースを削除",
+    "description": "<mono>{name}</mono> の NDP プロキシ設定を削除しますか？",
+    "alsoRemove": "{count, plural, one {この操作により <b>#</b> 件のプレフィックスも削除されます。} other {この操作により <b>#</b> 件のプレフィックスも削除されます。}}",
+    "remove": "削除"
+  },
+  "global": {
+    "outOfRange": "ルート更新は {min} ～ {max} ms の整数で指定してください",
+    "title": "グローバル設定を編集",
+    "description": "NDP プロキシサービスのグローバル設定を行います",
+    "routeRefresh": "ルート更新間隔 (ms)"
+  },
+  "validation": {
+    "prefixRequired": "プレフィックスは必須です",
+    "prefixInvalid": "有効な IPv6 プレフィックスまたはアドレスを入力してください（例: 2001:db8::/64）",
+    "prefixDuplicate": "プレフィックス {prefix} はすでにリストに存在します",
+    "fwdInterfaceRequired": "プレフィックス {prefix} には、インターフェースモードで転送先インターフェースが必要です",
+    "interfaceExists": "インターフェース \"{name}\" はすでに設定されています",
+    "timeoutRange": "タイムアウトは {min} ～ {max} ms の整数で指定してください",
+    "ttlRange": "TTL は {min} ～ {max} ms の整数で指定してください",
+    "prefixFormOpen": "送信する前に、開いているプレフィックスフォームを保存またはキャンセルしてください"
+  },
+  "modal": {
+    "editTitle": "インターフェースを編集",
+    "description": "NDP プロキシのリスナーインターフェースとそのプレフィックスを設定します",
+    "interfaceName": "インターフェース名",
+    "disableInterface": "このインターフェースを無効にする",
+    "routerBit": "Neighbor Advertisement のルータービットを有効にする",
+    "timeout": "タイムアウト (ms)",
+    "ttl": "TTL (ms)",
+    "prefixes": "プレフィックス",
+    "addPrefix": "プレフィックスを追加",
+    "noPrefixes": "プレフィックスが設定されていません。このインターフェースでプロキシするプレフィックスを少なくとも 1 つ追加してください。",
+    "ipv6Prefix": "IPv6 プレフィックス",
+    "ipv6PrefixPlaceholder": "例: 2001:db8::/64",
+    "disablePrefix": "このプレフィックスを無効にする",
+    "mode": "モード",
+    "fwdInterface": "転送先インターフェース"
+  }
+}

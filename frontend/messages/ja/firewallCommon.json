@@ -1,0 +1,48 @@
+{
+  "reorderBanner": {
+    "title": "並び順の変更が保留中",
+    "count": "{count} 件のルールの並び順が変更されます",
+    "saveOrder": "並び順を保存"
+  },
+  "separatorBar": {
+    "drag": "区切りをドラッグ",
+    "edit": "区切りを編集",
+    "delete": "区切りを削除"
+  },
+  "separatorInsert": {
+    "ariaLabel": "ここに区切りを挿入",
+    "button": "区切り"
+  },
+  "separatorModal": {
+    "editTitle": "区切りを編集",
+    "addTitle": "区切りを追加",
+    "description": "区切りは <highlight>{chain} </highlight> チェーン内の表示用見出しです。VyManager に保存され、ルーターの設定は変更されません。",
+    "dragHint": "バーをドラッグするとルール間を移動できます。",
+    "label": "ラベル",
+    "labelPlaceholder": "例：受信、管理、VPN",
+    "colour": "色",
+    "labelRequired": "ラベルを入力してください",
+    "saveFailed": "区切りの保存に失敗しました",
+    "add": "区切りを追加",
+    "colors": {
+      "red": "赤",
+      "orange": "オレンジ",
+      "amber": "琥珀色",
+      "green": "緑",
+      "teal": "青緑",
+      "blue": "青",
+      "indigo": "藍色",
+      "purple": "紫",
+      "pink": "ピンク",
+      "slate": "スレートグレー"
+    }
+  },
+  "countrySelect": {
+    "placeholder": "国・地域を選択...",
+    "placeholderOne": "国・地域を選択...",
+    "selected": "{count} 件の国・地域を選択済み",
+    "searchPlaceholder": "国・地域を検索...",
+    "noResults": "該当する国・地域がありません",
+    "remove": "{country} を削除"
+  }
+}

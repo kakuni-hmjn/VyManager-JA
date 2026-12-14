@@ -1,0 +1,21 @@
+{
+  "subtitle": "VyOS 管理インターフェース",
+  "email": "メールアドレス",
+  "password": "パスワード",
+  "signIn": "ログイン",
+  "signingIn": "ログイン中…",
+  "connectingTo": "<strong>{host}</strong> に接続中",
+  "orContinueWith": "または以下で続行",
+  "twoFactorRequired": "管理者により二要素認証が必須になっています。",
+  "twoFactorPrompt": "二要素認証コードを入力してログインしてください。",
+  "backToPassword": "パスワード入力に戻る",
+  "errors": {
+    "ssoDenied": "シングルサインオンが拒否されました。アカウントが VyManager へのアクセスが許可されたグループのメンバーではない可能性があります。管理者にお問い合わせください。",
+    "generic": "エラーが発生しました",
+    "oauthFailed": "OAuth ログインに失敗しました",
+    "revokeFailed": "他のセッションの解除に失敗しました",
+    "loginCancelledRetry": "ログインが取り消されました。もう一方のデバイスから再度ログインするか、続行を選択してください。",
+    "loginCancelled": "ログインをキャンセルしました"
+  },
+  "logoAlt": "VyManager ロゴ"
+}

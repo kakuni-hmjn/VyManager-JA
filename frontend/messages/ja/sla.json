@@ -1,0 +1,36 @@
+{
+  "content": {
+    "title": "SLA",
+    "configured": "設定済み",
+    "unconfigured": "未設定",
+    "portCustom": "{port}（カスタム）",
+    "portDefault": "{port}（デフォルト）",
+    "port": "ポート",
+    "loadFailed": "SLA 設定を読み込めませんでした",
+    "subtitle": "サービスレベル契約 — OWAMP と TWAMP の計測サーバー",
+    "editSettings": "設定を編集",
+    "removeService": "SLA を削除",
+    "enabledCount": "{count, plural, =0 {計測サーバーは有効になっていません} one {# 台の計測サーバーが有効} other {# 台の計測サーバーが有効}}",
+    "owampServer": "OWAMP サーバー",
+    "owampDescription": "エンドポイント間の片方向のネットワーク遅延、ジッター、パケット損失を計測します。非対称経路の解析や SLA の検証に使用します。",
+    "twampServer": "TWAMP サーバー",
+    "twampDescription": "エンドポイント間の往復のネットワーク遅延、ジッター、パケット損失を計測します。OWAMP を双方向計測可能な機能に拡張したものです。",
+    "owampFullName": "一方向アクティブ測定プロトコル（OWAMP）",
+    "twampFullName": "双方向アクティブ測定プロトコル（TWAMP）"
+  },
+  "remove": {
+    "title": "SLA を削除",
+    "description": "サービス sla とその下の両方の計測サーバーを削除しますか？",
+    "apply": "適用",
+    "failed": "SLA サービスを削除できませんでした"
+  },
+  "settings": {
+    "portRange": "ポートは {min} から {max} までの整数で指定してください",
+    "title": "SLA 設定",
+    "description": "OWAMP と TWAMP の計測サーバー設定を行います",
+    "enableOwamp": "OWAMP サーバーを有効にする",
+    "port": "ポート",
+    "portPlaceholder": "{port}（デフォルト）",
+    "enableTwamp": "TWAMP サーバーを有効にする"
+  }
+}

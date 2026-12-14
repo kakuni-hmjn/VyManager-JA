@@ -1,0 +1,103 @@
+{
+  "delete": {
+    "title": "インターフェースを削除: {name}",
+    "confirm": "この VTI インターフェースを削除してもよろしいですか？この操作は元に戻せません。",
+    "addressCount": "{count, plural, one {# 件} other {# 件}}",
+    "failed": "VTI インターフェースの削除に失敗しました"
+  },
+  "modal": {
+    "createTitle": "VTI インターフェースを作成",
+    "editTitle": "編集: {name}",
+    "createDescription": "IPsec で使用する新しい仮想トンネルインターフェースを作成します。",
+    "editDescription": "仮想トンネルインターフェースの設定を変更します。",
+    "createInterface": "インターフェースを作成",
+    "createFailed": "VTI インターフェースの作成に失敗しました",
+    "updateFailed": "VTI インターフェースの更新に失敗しました"
+  },
+  "tabs": {
+    "basic": "基本設定",
+    "addresses": "アドレス",
+    "ipSettings": "IP 設定",
+    "advanced": "詳細設定"
+  },
+  "validation": {
+    "nameFormat": "名前は vti0、vti1、vti2、… の形式で指定してください",
+    "nameExists": "インターフェース {name} は既に存在します",
+    "mtuRange": "MTU は 68～16000 の範囲で指定してください",
+    "tcpMssRange": "TCP MSS は 536～65535 の範囲で指定してください",
+    "arpCacheTimeoutRange": "ARP キャッシュのタイムアウトは 1～86400 の範囲で指定してください",
+    "ipv6TcpMssRange": "IPv6 TCP MSS は 536～65535 の範囲で指定してください",
+    "baseReachableTimeRange": "ベース到達可能時間は 1～86400 の範囲で指定してください",
+    "dadTransmitsInvalid": "DAD 送信回数は 0 以上の整数で指定してください"
+  },
+  "basic": {
+    "interfaceName": "インターフェース名",
+    "nameLocked": "インターフェース名は変更できません。",
+    "nameHint": "次のパターンに一致する必要があります: vti0、vti1、vti2、…",
+    "mtuDefault": "デフォルト (1500)",
+    "mtu1280": "1280 — IPv6 の最小値",
+    "mtu1400": "1400 — IPsec/VPN で一般的",
+    "mtu1500": "1500 — 標準の Ethernet",
+    "mtu9000": "9000 — ジャンボフレーム",
+    "mtuCustom": "カスタム値 (68–16000)",
+    "mtuPlaceholder": "MTU を入力 (68–16000)",
+    "disableInterface": "インターフェースを無効化"
+  },
+  "addresses": {
+    "ipAddresses": "IP アドレス",
+    "ipAddressesHint": "1 行に 1 つのアドレス（IPv4 または IPv6 の CIDR 表記）",
+    "eui64Prefixes": "IPv6 EUI-64 プレフィックス",
+    "eui64Hint": "1 行に 1 つの /64 プレフィックス",
+    "autoconf": "IPv6 アドレス自動設定 (SLAAC)",
+    "noDefaultLinkLocal": "デフォルトのリンクローカルを無効化"
+  },
+  "ip": {
+    "adjustTcpMss": "TCP MSS を調整",
+    "mssNone": "なし（デフォルト）",
+    "mssClamp": "PMTU にクランプ — パス MTU に自動で合わせる",
+    "mssCustom": "カスタム値 (536–65535)",
+    "mssPlaceholder": "値を入力 (536–65535)",
+    "arpCacheTimeout": "ARP キャッシュタイムアウト",
+    "timeoutDefault": "デフォルト (30 秒)",
+    "seconds30": "30 秒",
+    "minute1": "1 分",
+    "minutes5": "5 分",
+    "minutes10": "10 分",
+    "hour1": "1 時間",
+    "timeoutCustom": "カスタム (1–86400 秒)",
+    "secondsPlaceholder": "秒を入力 (1–86400)",
+    "sourceValidation": "送信元検証",
+    "strict": "ストリクト",
+    "loose": "ルース",
+    "disable": "無効化",
+    "disableArpFilter": "ARP フィルターを無効化",
+    "disableForwarding": "転送を無効化",
+    "enableArpAccept": "ARP Accept を有効化",
+    "enableArpAnnounce": "ARP Announce を有効化",
+    "enableArpIgnore": "ARP Ignore を有効化",
+    "enableDirectedBroadcast": "ディレクテッドブロードキャストを有効化",
+    "enableProxyArp": "プロキシ ARP を有効化",
+    "proxyArpPvlan": "プライベート VLAN のプロキシ ARP",
+    "acceptDad": "重複アドレス検出（DAD）",
+    "acceptDad0": "0 — 無効",
+    "acceptDad1": "1 — 有効（デフォルト）",
+    "acceptDad2": "2 — 有効、MAC ベースの重複が見つかった場合は IPv6 を無効化",
+    "adjustTcpMssIpv6": "TCP MSS を調整 (IPv6)",
+    "baseReachableTime": "ベース到達可能時間",
+    "dadTransmits": "重複アドレス検出の送信回数",
+    "dadTransmits0": "0 — 無効（DAD をスキップ）",
+    "dadTransmits1": "1 — 1 回送信（デフォルトの動作）",
+    "dadTransmits2": "2 — 2 回送信",
+    "dadTransmits3": "3 — 3 回送信",
+    "dadTransmitsCustom": "カスタム回数",
+    "dadTransmitsPlaceholder": "回数を入力 (0 以上)",
+    "sourceValidationIpv6": "送信元検証 (IPv6)",
+    "disableIpv6Forwarding": "IPv6 転送を無効化"
+  },
+  "advanced": {
+    "mirroringRedirect": "トラフィックミラーリングとリダイレクト",
+    "mirrorIngress": "イングレスをミラーリング",
+    "mirrorEgress": "エグレスをミラーリング",
+    "redirectTo": "リダイレクト先"
+  }
+}

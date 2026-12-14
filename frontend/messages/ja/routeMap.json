@@ -1,0 +1,95 @@
+{
+  "ruleCount": "{count, plural, one {ルール # 件} other {ルール # 件}}",
+  "page": {
+    "loadFailed": "route-map 設定の読み込みに失敗しました",
+    "reorderFailed": "並べ替えたルールの保存に失敗しました",
+    "loadAsPathListsFailed": "AS パスリストの読み込みに失敗しました",
+    "loadCommunityListsFailed": "コミュニティリストの読み込みに失敗しました",
+    "loadExtcommunityListsFailed": "拡張コミュニティリストの読み込みに失敗しました",
+    "loadLargeCommunityListsFailed": "large community リストの読み込みに失敗しました",
+    "loadAccessListsFailed": "アクセスリストの読み込みに失敗しました",
+    "loadPrefixListsFailed": "prefix リストの読み込みに失敗しました",
+    "loadBgpPeersFailed": "BGP ネイバーとピアグループの読み込みに失敗しました",
+    "loadVrfBgpPeersFailed": "VRF BGP ネイバーと peer-group の読み込みに失敗しました",
+    "errorTitle": "route-map の読み込みエラー",
+    "title": "ルートマップ",
+    "summary": "{mapCount, plural, one {route-map # 件} other {route-map # 件}} · {ruleCount, plural, one {ルール # 件} other {ルール # 件}}",
+    "searchPlaceholder": "route-map を検索...",
+    "createRouteMap": "route-map を作成",
+    "noMatch": "検索に一致する route-map がありません",
+    "noneConfigured": "route-map が設定されていません",
+    "createFirst": "最初の route-map を作成",
+    "addRule": "ルールを追加",
+    "searchRules": "ルールを検索...",
+    "noRulesMatch": "検索に一致するルールがありません",
+    "noRules": "ルールが設定されていません",
+    "adjustSearch": "検索条件を変更してお試しください",
+    "addRulesHint": "ルートの一致条件と変更を制御するには、この route-map にルールを追加します",
+    "addFirstRule": "最初のルールを追加",
+    "colRule": "ルール",
+    "colAction": "アクション",
+    "colMatch": "一致条件",
+    "colSet": "set アクション",
+    "noSelection": "route-map が選択されていません",
+    "createToStart": "開始するには route-map を作成してください",
+    "selectFromSidebar": "サイドバーから route-map を選択すると、そのルールを表示できます",
+    "editRouteMap": "route-map {name} を編集",
+    "deleteRouteMap": "route-map {name} を削除",
+    "dragRule": "ルール {number} をドラッグ"
+  },
+  "create": {
+    "description": "route-map とその最初のルールを作成します",
+    "routeMapStep": "ルートマップ",
+    "firstRuleStep": "最初のルール",
+    "failed": "route-map の作成に失敗しました",
+    "ruleFailed": "route-map は作成されましたが、最初のルールを追加できませんでした"
+  },
+  "edit": {
+    "title": "route-map の編集",
+    "description": "route-map の説明を変更します",
+    "failed": "route-map の更新に失敗しました"
+  },
+  "delete": {
+    "title": "route-map の削除",
+    "description": "この route-map とそのすべてのルールを削除しますか？この操作は元に戻せません。",
+    "willDelete": "これにより {count} 件のルールが削除されます",
+    "failed": "route-map の削除に失敗しました"
+  },
+  "deleteRule": {
+    "title": "ルールの削除",
+    "description": "route-map {name} からこのルールを削除しますか？他のルールの番号はそのまま維持されます。",
+    "ruleBadge": "ルール {number}",
+    "failed": "ルールの削除に失敗しました"
+  },
+  "mapErrors": {
+    "nameRequired": "route-map 名を入力してください",
+    "nameInvalid": "名前は英字、数字、ハイフン、アンダースコアのいずれかで始まり、英字、数字、ハイフン、アンダースコア、ピリオド、プラス記号のみを使用できます",
+    "nameTaken": "この名前の route-map は既に存在します",
+    "descriptionTooLong": "説明は最大 {max} 文字の 1 行で入力してください"
+  },
+  "row": {
+    "conditions": "{count, plural, one {条件 # 件} other {条件 # 件}}",
+    "actions": "{count, plural, one {アクション # 件} other {アクション # 件}}",
+    "badge": "{label}: {value}"
+  },
+  "overview": {
+    "asPath": "AS パス",
+    "community": "コミュニティ",
+    "ipPrefix": "IP プレフィックス",
+    "ipv6Prefix": "IPv6 プレフィックス"
+  },
+  "reorder": {
+    "title": "並べ替え中",
+    "renumber": "{count, plural, one {ルール # 件} other {ルール # 件}} を再番号付けします",
+    "saveOrder": "並び順を保存"
+  },
+  "dnd": {
+    "instructions": "ルールを移動するには、Space または Enter キーを押し、矢印キーで移動先を選び、再度 Space または Enter キーを押して配置するか、Escape キーでキャンセルします。",
+    "start": "ルール {number} を選択しました。",
+    "over": "ルール {number} はルール {target} の上にあります。",
+    "overNone": "ルール {number} はルールの上にありません。",
+    "end": "ルール {number} をルール {target} の位置に配置しました。",
+    "endNone": "ルール {number} を配置しました。",
+    "cancel": "ルール {number} の移動をキャンセルしました。"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "vrfSelect": {
+    "placeholder": "VRF を選択",
+    "loading": "VRF を読み込んでいます...",
+    "empty": "利用可能な VRF がありません"
+  },
+  "interfaceSelect": {
+    "placeholder": "インターフェースを選択",
+    "loading": "インターフェースを読み込んでいます...",
+    "empty": "利用可能なインターフェースがありません"
+  },
+  "theme": {
+    "title": "テーマ",
+    "createCustom": "カスタムテーマを作成",
+    "names": {
+      "dark": "ダーク",
+      "light": "ライト",
+      "midnight": "ミッドナイト",
+      "slate": "スレート",
+      "emerald": "エメラルド"
+    }
+  },
+  "themeEditor": {
+    "defaultName": "マイテーマ",
+    "editTitle": "テーマを編集",
+    "variant": "バリアント",
+    "dark": "ダーク",
+    "light": "ライト",
+    "primaryHue": "プライマリーの色相 — {hue}°",
+    "preview": "プレビュー",
+    "saveTheme": "テーマを保存"
+  },
+  "clickable": {
+    "unknownNetwork": "不明なネットワーク",
+    "unknownInterface": "不明なインターフェース"
+  },
+  "unifiedView": {
+    "noInformation": "利用可能な情報はありません",
+    "noItems": "表示する項目がありません",
+    "notSet": "未設定",
+    "enabled": "有効",
+    "disabled": "無効",
+    "subnet": {
+      "title": "サブネットの概要",
+      "headerTitle": "サブネット: {subnet}",
+      "headerDescription": "共有ネットワーク \"{name}\" 内の DHCP サブネット",
+      "defaultRouter": "デフォルト ルーター",
+      "leaseTime": "リース時間",
+      "dnsServers": "DNS サーバー",
+      "clientsTab": "クライアント",
+      "activeLeases": "アクティブなリース",
+      "activeLeasesDescription": "このサブネットで現在有効な DHCP リース",
+      "noActiveLeases": "このサブネットにアクティブなリースはありません",
+      "staticMappings": "静的マッピング",
+      "staticMappingsDescription": "設定済みの静的 DHCP マッピング",
+      "noStaticMappings": "このサブネットに静的マッピングはありません",
+      "mappingSubtitle": "IP: {ip} | MAC: {mac}"
+    },
+    "client": {
+      "title": "クライアントの概要",
+      "headerTitle": "WireGuard ピア: {name}",
+      "headerDescription": "インターフェース {name} のピア",
+      "publicKey": "公開鍵",
+      "endpoint": "エンドポイント",
+      "allowedIps": "許可された IP",
+      "description": "説明"
+    }
+  },
+  "inProgress": {
+    "title": "準備中",
+    "subtitle": "便利な機能を準備しています",
+    "comingSoon": "近日公開",
+    "inDevelopment": "開発中"
+  },
+  "appLayout": {
+    "redirecting": "Site Manager にリダイレクトしています..."
+  },
+  "vrfMultiSelect": {
+    "placeholder": "VRF を追加"
+  }
+}

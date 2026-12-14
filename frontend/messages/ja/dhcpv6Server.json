@@ -1,0 +1,197 @@
+{
+  "subnet": "サブネット",
+  "selectSubnet": "サブネットを選択",
+  "networkLine": "ネットワーク: {network}",
+  "subnetSuffix": " / サブネット: {subnet}",
+  "optionalExample": "{example}（任意）",
+  "range": {
+    "errors": {
+      "selectSubnet": "サブネットを選択してください",
+      "startStopRequired": "開始アドレスと終了アドレスは必須です",
+      "prefixRequired": "プレフィックスは必須です"
+    },
+    "editTitle": "アドレス範囲を編集",
+    "addTitle": "アドレス範囲を追加",
+    "startAddress": "開始アドレス",
+    "stopAddress": "終了アドレス",
+    "prefix": "プレフィックス",
+    "modeStartStop": "開始 / 終了",
+    "temporary": "一時アドレス",
+    "addRange": "範囲を追加"
+  },
+  "global": {
+    "title": "DHCPv6サーバーのグローバル設定",
+    "disableServer": "DHCPv6サーバーを無効化",
+    "preference": "サーバー優先度（0～255）",
+    "preferencePlaceholder": "任意（デフォルト: 0）",
+    "nameServers": "グローバルネームサーバー",
+    "listenInterfaces": "待ち受けインターフェース",
+    "disableRouteAutoinstall": "ルートの自動インストールを無効化",
+    "disableRouteAutoinstallHint": "（委任されたプレフィックスへのルートをインストールしません）"
+  },
+  "pd": {
+    "errors": {
+      "delegatedLengthRequired": "委任するプレフィックス長は必須です"
+    },
+    "editTitle": "プレフィックス委任を編集",
+    "addTitle": "プレフィックス委任を追加",
+    "delegatedLength": "委任するプレフィックス長",
+    "delegatedLengthPlaceholder": "例: 64",
+    "prefixLengthOptional": "プレフィックス長（任意）",
+    "excludedPrefix": "除外プレフィックス（任意）",
+    "excludedPrefixLength": "除外プレフィックス長（任意）",
+    "start": "開始",
+    "stop": "終了",
+    "prefixLength14": "プレフィックス長（32～64）",
+    "addDelegation": "委任を追加"
+  },
+  "mapping": {
+    "clientIdentifier": "クライアント識別子",
+    "errors": {
+      "nameRequired": "マッピング名は必須です"
+    },
+    "editTitle": "静的マッピングを編集",
+    "addTitle": "静的マッピングを追加",
+    "name": "マッピング名",
+    "disable": "このマッピングを無効化",
+    "macAddress": "MACアドレス",
+    "ipv6Address": "IPv6アドレス",
+    "ipv6Prefix": "IPv6プレフィックス",
+    "addMapping": "マッピングを追加"
+  },
+  "sharedNetwork": "共有ネットワーク",
+  "subnetModal": {
+    "errors": {
+      "selectNetwork": "ネットワークを選択してください",
+      "cidrRequired": "サブネットCIDRは必須です"
+    },
+    "editTitle": "サブネットを編集",
+    "addTitle": "サブネットを追加",
+    "tabs": {
+      "basic": "基本",
+      "options": "オプション"
+    },
+    "selectNetwork": "ネットワークを選択",
+    "subnetCidr": "サブネットCIDR",
+    "interfaces": "インターフェース",
+    "leaseDefault": "デフォルトリース時間（秒）",
+    "leaseMin": "最小リース時間（秒）",
+    "leaseMax": "最大リース時間（秒）",
+    "nameServers": "ネームサーバー",
+    "domainSearch": "ドメイン検索",
+    "infoRefreshTime": "情報更新時間（秒）",
+    "capwapController": "CAPWAPコントローラー",
+    "nisDomain": "NISドメイン",
+    "nisplusDomain": "NIS+ドメイン",
+    "nisServers": "NISサーバー",
+    "nisplusServers": "NIS+サーバー",
+    "sipServers": "SIPサーバー",
+    "sipPlaceholder": "2001:db8::1 または sip.example.com",
+    "sntpServers": "SNTPサーバー",
+    "ciscoTftpServers": "Cisco TFTPサーバー",
+    "addSubnet": "サブネットを追加"
+  },
+  "networkModal": {
+    "errors": {
+      "nameRequired": "ネットワーク名は必須です",
+      "saveFailed": "ネットワークを保存できませんでした",
+      "createFailed": "ネットワークを作成できませんでした"
+    },
+    "tabs": {
+      "network": "ネットワーク",
+      "dhcpOptions": "DHCPオプション",
+      "ranges": "範囲"
+    },
+    "editTitle": "共有ネットワークを編集",
+    "addTitle": "共有ネットワークを追加",
+    "name": "ネットワーク名",
+    "disable": "このネットワークを無効化",
+    "firstSubnet": "最初のサブネット",
+    "subnetInterfaces": "サブネットのインターフェース",
+    "sipPlaceholder": "2001:db8::1 またはホスト名",
+    "rangesHint": "任意 — ネットワークの作成後にアドレス範囲を追加できます。",
+    "create": "ネットワークを作成"
+  },
+  "content": {
+    "loadFailed": "DHCPv6サーバー設定を読み込めませんでした",
+    "loading": "DHCPv6サーバー設定を読み込んでいます...",
+    "errorTitle": "DHCPv6サーバーの読み込みエラー",
+    "title": "DHCPv6サーバー",
+    "globalSettings": "グローバル設定",
+    "newServer": "新規サーバー",
+    "noServersShort": "サーバーが設定されていません",
+    "noServersHint": "「新規サーバー」をクリックして作成してください",
+    "enableNetwork": "ネットワークを有効化",
+    "disableNetwork": "ネットワークを無効化",
+    "deleteNetwork": "ネットワークを削除",
+    "stats": {
+      "networks": "ネットワーク",
+      "subnets": "サブネット",
+      "static": "静的"
+    },
+    "globallyDisabled": "DHCPv6サーバーはグローバルに無効化されているため、リクエストを処理しているネットワークはありません。",
+    "nameServersLine": "ネームサーバー: {servers}",
+    "refreshLine": "更新間隔: {seconds}秒",
+    "editNetwork": "ネットワークを編集",
+    "enableDhcpv6": "DHCPv6を有効化",
+    "disableDhcpv6": "DHCPv6を無効化",
+    "tabs": {
+      "subnets": "サブネット",
+      "ranges": "アドレス範囲",
+      "delegation": "プレフィックス委任",
+      "static": "静的マッピング"
+    },
+    "subnetCount": "{count, plural, one {#件のサブネット} other {#件のサブネット}}",
+    "noSubnets": "サブネットがありません",
+    "noSubnetsHint": "このネットワークにサブネットを追加してください",
+    "columns": {
+      "leaseDefault": "デフォルトのリース期間",
+      "mappings": "マッピング",
+      "rangeId": "範囲ID",
+      "temporary": "一時",
+      "delegatedLen": "委任プレフィックス長",
+      "prefixLen": "プレフィックス長",
+      "excludedPrefix": "除外プレフィックス",
+      "excludedLen": "除外プレフィックス長",
+      "prefixLength": "プレフィックス長",
+      "clientId": "クライアントID"
+    },
+    "seconds": "{value}秒",
+    "subnetLabel": "サブネット:",
+    "allSubnets": "すべてのサブネット",
+    "rangeCount": "{count, plural, one {#件の範囲} other {#件の範囲}}",
+    "noRanges": "アドレス範囲がありません",
+    "noRangesHint": "アドレス範囲が設定されていません",
+    "yes": "はい",
+    "delegationCount": "{count, plural, one {#件の委任} other {#件の委任}}",
+    "noDelegations": "プレフィックス委任がありません",
+    "noDelegationsHint": "プレフィックス委任が設定されていません",
+    "mappingCount": "{count, plural, one {#件のマッピング} other {#件のマッピング}}",
+    "noMappings": "静的マッピングがありません",
+    "noMappingsHint": "静的IPv6マッピングが設定されていません",
+    "active": "アクティブ",
+    "noServers": "DHCPv6サーバーがありません",
+    "noServersDescription": "最初のDHCPv6サーバーを作成して、IPv6アドレスの割り当て管理を開始します。"
+  },
+  "deleteDialog": {
+    "network": "ネットワーク「{name}」を削除しますか？",
+    "subnet": "サブネット「{subnet}」を削除しますか？",
+    "range": "アドレス範囲を削除しますか？",
+    "pd": "プレフィックス委任を削除しますか？",
+    "mapping": "マッピング「{name}」を削除しますか？",
+    "description": "この操作は元に戻せません。設定はVyOSから削除されます。"
+  },
+  "toggle": {
+    "enableServerTitle": "DHCPv6サーバーを有効化",
+    "disableServerTitle": "DHCPv6サーバーを無効化",
+    "enableNetworkTitle": "ネットワーク「{name}」を有効化",
+    "disableNetworkTitle": "ネットワーク「{name}」を無効化",
+    "enableServerDescription": "DHCPv6サーバーを全体で有効にします。",
+    "disableServerDescription": "DHCPv6サーバーを全体で無効にします。再度有効にするまで、どのネットワークも要求に応答しなくなります。",
+    "enableNetworkDescription": "ネットワーク「{name}」を有効にしますか？DHCPv6要求への応答を再開します。",
+    "disableNetworkDescription": "ネットワーク「{name}」を無効にしますか？DHCPv6要求への応答を停止します。",
+    "processing": "処理中...",
+    "enable": "有効化",
+    "disable": "無効化"
+  }
+}

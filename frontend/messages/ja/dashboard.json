@@ -1,0 +1,273 @@
+{
+  "routerUnreachable": "ルーターに接続できません。API の設定を確認して再試行してください。",
+  "upCount": "{total} 件中 {up} 件が稼働中",
+  "page": {
+    "title": "ダッシュボード",
+    "subtitle": "VyManager — VyOS 管理インターフェース",
+    "saveLayout": "レイアウトを保存",
+    "addCard": "カードを追加",
+    "exitEdit": "編集を終了",
+    "editDashboard": "ダッシュボードを編集",
+    "openBeta": "公開ベータ版",
+    "updateAvailable": "v{version} が利用可能",
+    "developmentBy": "開発元",
+    "website": "Web サイト",
+    "joinOur": "コミュニティに参加",
+    "emptyEditable": "ダッシュボードは空です。「ダッシュボードを編集」からカードを追加してください。",
+    "empty": "ダッシュボードは空です。",
+    "column": "列 {number}",
+    "dropHere": "ここにドロップ"
+  },
+  "addCardModal": {
+    "title": "ダッシュボードカードを追加",
+    "description": "ダッシュボードに追加するカードを選択してください",
+    "requiresPermission": "{permission} の読み取り権限が必要です",
+    "requiresAnyFirewall": "ファイアウォールポリシー、ゾーン、ブリッジのいずれかの読み取り権限が必要です",
+    "noAccess": "アクセス権限なし",
+    "addCard": "カードを追加",
+    "cards": {
+      "interfaceStatistics": {
+        "name": "インターフェース統計",
+        "description": "リアルタイムのインターフェースカウンターと統計を表示"
+      },
+      "systemInfo": {
+        "name": "システム情報",
+        "description": "メモリ使用率、ディスクパーティション、VyOS バージョンを監視"
+      },
+      "hardwareSensors": {
+        "name": "ハードウェアセンサー",
+        "description": "CPU、NIC、システムの温度と状態を監視"
+      },
+      "transceiverHealth": {
+        "name": "光モジュール診断（DDM）",
+        "description": "SFP/SFP+ の装着状態、DDM 測定値と警告を表示"
+      },
+      "wireguardPeers": {
+        "name": "WireGuard ピア",
+        "description": "ハンドシェイク時刻、転送統計、接続状態を表示"
+      },
+      "networkSpeed": {
+        "name": "通信速度",
+        "description": "選択したインターフェースの直近2分間の送受信速度"
+      },
+      "pppoeStatistics": {
+        "name": "PPPoE 統計",
+        "description": "PPPoE の送受信速度、パケットレート、総通信量"
+      },
+      "qosStatistics": {
+        "name": "QoS 統計",
+        "description": "クラス別の帯域、破棄数、ポリシーの動作を監視"
+      },
+      "openvpnStatus": {
+        "name": "OpenVPN",
+        "description": "サーバー、クライアント、拠点間トンネルの状態"
+      },
+      "vrrpStatus": {
+        "name": "VRRP / 高可用性",
+        "description": "VRRP グループの状態、インターフェース、VRID、優先度、最終状態遷移"
+      },
+      "bgpStatus": {
+        "name": "BGP セッション",
+        "description": "アドレスファミリー別のネイバー状態、対向AS、稼働時間、プレフィックス数"
+      },
+      "ipsecStatus": {
+        "name": "IPsec トンネル",
+        "description": "拠点間トンネル状態、トラフィックセレクター、バイト数、ESP プロポーザル"
+      },
+      "firewallHits": {
+        "name": "ファイアウォールのヒット数",
+        "description": "パケット数の多いルールとバイトカウンター"
+      }
+    }
+  },
+  "sizeMenu": {
+    "cardWidth": "カードの幅",
+    "cardHeight": "カードの高さ",
+    "small": "小（1列）",
+    "medium": "中（2列）",
+    "large": "大（3列）",
+    "compact": "コンパクト",
+    "standard": "標準",
+    "tall": "縦長"
+  },
+  "stream": {
+    "live": "リアルタイム",
+    "paused": "一時停止中",
+    "liveVia": "ダッシュボードから受信中（{status}）",
+    "streaming": "受信中（{status}）",
+    "loading": "読み込み中…",
+    "connecting": "接続中…",
+    "noData": "データなし"
+  },
+  "severity": {
+    "critical": "重大",
+    "warning": "警告",
+    "absent": "未装着",
+    "na": "該当なし",
+    "error": "エラー",
+    "ok": "正常"
+  },
+  "traffic": {
+    "received": "受信",
+    "sent": "送信"
+  },
+  "bgp": {
+    "title": "BGP セッション",
+    "remoteAs": "対向AS",
+    "prefixes": "受信／送信プレフィックス",
+    "uptime": "稼働時間",
+    "localAs": "ローカル AS{as}",
+    "routerId": "ルーターID {id}",
+    "peers": "{count} ピア",
+    "noNeighbors": "BGP ネイバーなし。"
+  },
+  "hardwareSensors": {
+    "title": "ハードウェアセンサー",
+    "high": "上限 {value}",
+    "criticalThreshold": "臨界値 {value}",
+    "reading": "センサー情報を取得中…",
+    "noSensors": "利用可能なハードウェアセンサーがありません（仮想環境の可能性があります）。",
+    "sensorsLoaded": "センサー取得済み",
+    "perCoreTemps": "コア別温度",
+    "coreTemps": "CPU コア温度",
+    "avgCpuTemp": "平均CPU温度",
+    "clickLive": "「リアルタイム」を選択してセンサーデータを読み込む"
+  },
+  "interfaceStatistics": {
+    "title": "インターフェース統計",
+    "filterPlaceholder": "絞り込み…",
+    "sort": "並び順：",
+    "count": "{count} 件のインターフェース",
+    "noMatch": "「{filter}」に一致するインターフェースはありません",
+    "noInterfaces": "インターフェースなし",
+    "prev": "前へ",
+    "next": "次へ",
+    "page": "{total} ページ中 {current} ページ",
+    "trafficTooltip": "RX：{rx} / {rxPackets, plural, one {# パケット} other {# パケット}}\nTX：{tx} / {txPackets, plural, one {# パケット} other {# パケット}}",
+    "droppedErrors": "破棄：{dropped} · エラー：{errors}",
+    "types": {
+      "physicalEthernet": "物理（Ethernet）",
+      "wireless": "無線",
+      "loopback": "ループバック",
+      "vpnWireguard": "VPN（WireGuard方式）",
+      "vpnVti": "VPN（仮想トンネル）",
+      "vpnTunnel": "VPN（トンネル）",
+      "vlan": "VLAN（仮想）",
+      "vlanSub": "VLAN（サブインターフェース）",
+      "bridge": "ブリッジ",
+      "pppoe": "PPPoE",
+      "bonding": "ボンディング",
+      "dummy": "ダミー",
+      "gre": "GREトンネル",
+      "ipip": "IPIPトンネル",
+      "sit": "SITトンネル",
+      "other": "その他"
+    }
+  },
+  "ipsec": {
+    "up": "稼働中",
+    "down": "停止",
+    "total": "合計",
+    "proposal": "ネゴシエート済みの ESP プロポーザル",
+    "noTunnels": "アクティブな IPSec トンネルはありません。"
+  },
+  "networkSpeed": {
+    "title": "通信速度",
+    "selectShort": "選択…",
+    "noInterfacesAvailable": "利用できるインターフェースがありません",
+    "now": "現在",
+    "download": "↓ ダウンロード",
+    "upload": "↑ アップロード",
+    "noInterfaceSelected": "インターフェース未選択",
+    "useDropdown": "上のメニューからインターフェースを選択してください",
+    "enterEditMode": "編集モードでインターフェースを選択してください",
+    "down": "受信",
+    "up": "送信",
+    "legendDownload": "ダウンロード（RX）",
+    "legendUpload": "アップロード（TX）"
+  },
+  "openVpn": {
+    "clients": "{count} クライアント",
+    "noTunnels": "OpenVPN トンネルは設定されていません。",
+    "groupServers": "サーバー",
+    "groupClients": "クライアント",
+    "groupSiteToSite": "拠点間"
+  },
+  "pppoe": {
+    "title": "PPPoE 統計",
+    "activeSessions": "{count} 件のアクティブセッション",
+    "resume": "再開",
+    "pause": "一時停止",
+    "removeCard": "カードを削除"
+  },
+  "qos": {
+    "title": "QoS 統計",
+    "streamDisconnected": "ダッシュボードのデータ接続が切断されました",
+    "notApplied": "どのインターフェースにも QoS が適用されていません。ポリシーを適用すると通信量を表示できます。",
+    "stale": "「{name}」に QoS が適用されていないため、全インターフェースを表示しています。",
+    "drops": "{count} 件の破棄",
+    "noDrops": "破棄なし",
+    "classTooltip": "{bytes}・{packets, plural, one {# パケット} other {# パケット}}",
+    "classTooltipDrops": "{bytes}・{packets, plural, one {# パケット} other {# パケット}}・{drops, plural, one {# ドロップ} other {# ドロップ}}"
+  },
+  "systemInfo": {
+    "title": "システム情報",
+    "built": "ビルド日時：{date}",
+    "loadAverage": "ロードアベレージ",
+    "uptime": "稼働時間：{value}",
+    "minutes": "{count} 分",
+    "memory": "メモリ",
+    "used": "使用済み：",
+    "free": "空き：{value}",
+    "total": "合計：{value}",
+    "diskUsage": "ディスク使用量"
+  },
+  "transceiver": {
+    "title": "光モジュール診断（DDM）",
+    "reading": "光モジュールの状態を取得中…",
+    "noDiagnostics": "Ethernet光モジュールの診断情報がありません。",
+    "scanned": "{count} 件のインターフェースを確認済み",
+    "okCount": "{count} 件正常",
+    "noPart": "型番なし",
+    "readFailed": "読み取り失敗",
+    "noOptic": "光モジュールなし",
+    "alarms": "アラーム {count} 件",
+    "warnings": "警告 {count} 件",
+    "noTransceiver": "トランシーバーなし"
+  },
+  "vrrp": {
+    "title": "VRRP / 高可用性",
+    "priority": "優先度",
+    "prio": "優先度 {priority}",
+    "lastTransition": "最終状態遷移",
+    "noGroups": "アクティブな VRRP グループはありません。"
+  },
+  "firewallHits": {
+    "title": "ファイアウォールのヒット数",
+    "ofTotal": "{total} 件中 {shown} 件",
+    "none": "ファイアウォールのヒットはまだありません。",
+    "rule": "ルール",
+    "packets": "パケット数",
+    "packetsTitle": "パケット"
+  },
+  "wireGuard": {
+    "title": "WireGuard ピア",
+    "never": "なし",
+    "justNow": "たった今",
+    "connected": "接続済み",
+    "idle": "アイドル",
+    "neverConnected": "未接続",
+    "endpoint": "エンドポイント：{value}",
+    "key": "鍵：{value}",
+    "disabled": "無効",
+    "noPeers": "ピアが設定されていません",
+    "noDataPaused": "データなし（停止中または未受信）",
+    "noInterfaces": "WireGuard インターフェースが設定されていません。"
+  },
+  "connectFirstInstance": {
+    "title": "最初のVyOSインスタンスに接続",
+    "description": "VyManagerは稼働していますが、ルーターがまだ追加されていません。Site ManagerでVyOSインスタンスを追加して接続すると、ネットワークの管理を開始できます。ルーターのアドレスとHTTP APIキーが必要です。",
+    "openSiteManager": "Site Managerを開く"
+  },
+  "vrrpVrid": "vrid {vrid}"
+}

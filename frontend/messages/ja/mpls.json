@@ -1,0 +1,179 @@
+{
+  "interface": "インターフェース",
+  "errors": {
+    "loadConfig": "MPLS 設定の読み込みに失敗しました",
+    "loadInterfaces": "インターフェース一覧の読み込みに失敗しました",
+    "loadAccessLists": "アクセスリストの読み込みに失敗しました",
+    "addInterface": "インターフェースの追加に失敗しました",
+    "removeInterface": "インターフェースの削除に失敗しました",
+    "saveParameters": "パラメーターの保存に失敗しました",
+    "setupLdp": "LDP のセットアップに失敗しました",
+    "saveLdpGeneral": "LDP 一般設定の保存に失敗しました",
+    "saveLdpInterface": "LDP インターフェースの保存に失敗しました",
+    "deleteLdpInterface": "LDP インターフェースの削除に失敗しました",
+    "saveLdpNeighbor": "LDP ネイバーの保存に失敗しました",
+    "deleteLdpNeighbor": "LDP ネイバーの削除に失敗しました",
+    "saveLdpFilters": "LDP フィルターの保存に失敗しました",
+    "saveLdpTargeted": "ターゲット付きネイバーの保存に失敗しました",
+    "removeLdp": "LDP の削除に失敗しました",
+    "deleteMpls": "MPLS の削除に失敗しました"
+  },
+  "problems": {
+    "maximumTtlRange": "最大TTLは{min}から{max}の間で指定してください",
+    "routerIdRequired": "ルーターIDは必須です",
+    "routerIdInvalid": "ルーターIDはIPv4アドレスである必要があります",
+    "transportRequired": "トランスポートIPv4またはIPv6アドレスを設定してください",
+    "transportIpv4Invalid": "トランスポートIPv4アドレスはIPv4アドレスである必要があります",
+    "transportIpv6Invalid": "トランスポートIPv6アドレスはIPv6アドレスである必要があります",
+    "helloIpv4HoldtimeRange": "Hello IPv4のホールドタイムは{min}から{max}の間で指定してください",
+    "helloIpv4IntervalRange": "Hello IPv4のインターバルは{min}から{max}の間で指定してください",
+    "helloIpv6HoldtimeRange": "Hello IPv6のホールドタイムは{min}から{max}の間で指定してください",
+    "helloIpv6IntervalRange": "Hello IPv6のインターバルは{min}から{max}の間で指定してください",
+    "sessionIpv4HoldtimeRange": "セッションIPv4のホールドタイムは{min}から{max}の間で指定してください",
+    "sessionIpv6HoldtimeRange": "セッションIPv6のホールドタイムは{min}から{max}の間で指定してください",
+    "allocationIpv4Range": "割り当てIPv4アクセスリストは{min}から{max}の間で指定してください",
+    "allocationIpv6Range": "割り当てIPv6アクセスリストは{min}から{max}の間で指定してください",
+    "exportIpv4FilterRange": "エクスポートIPv4フィルターのアクセスリストは{min}から{max}の間で指定してください",
+    "exportIpv4NeighborRange": "エクスポートIPv4ネイバーのアクセスリストは{min}から{max}の間で指定してください",
+    "exportIpv6FilterRange": "エクスポートIPv6フィルターのアクセスリストは{min}から{max}の間で指定してください",
+    "exportIpv6NeighborRange": "エクスポートIPv6ネイバーのアクセスリストは{min}から{max}の間で指定してください",
+    "importIpv4FilterRange": "インポートIPv4フィルターのアクセスリストは{min}から{max}の間で指定してください",
+    "importIpv4NeighborRange": "インポートIPv4ネイバーのアクセスリストは{min}から{max}の間で指定してください",
+    "importIpv6FilterRange": "インポートIPv6フィルターのアクセスリストは{min}から{max}の間で指定してください",
+    "importIpv6NeighborRange": "インポートIPv6ネイバーのアクセスリストは{min}から{max}の間で指定してください",
+    "targetedAddressInvalid": "{address}は有効な{family}アドレスではありません",
+    "targetedAddressDuplicate": "{family}アドレス{address}が2回リストされています",
+    "targetedHoldtimeRange": "{family}のHelloホールドタイムは{min}から{max}の間で指定してください",
+    "targetedIntervalRange": "{family}のHelloインターバルは{min}から{max}の間で指定してください",
+    "neighborAddressRequired": "ピアアドレスは必須です",
+    "neighborAddressInvalid": "{address}は有効なIPv4アドレスではありません",
+    "neighborExists": "ネイバー{address}はすでに設定されています",
+    "neighborPasswordWhitespace": "{address}のパスワードに空白を含めることはできません",
+    "neighborPasswordMasked": "{address}のパスワードを「***」にすることはできません",
+    "neighborHoldtimeRange": "{address}のセッションホールドタイムは{min}から{max}の間で指定してください",
+    "neighborTtlSecurityRange": "{address}のTTLセキュリティホップ数は{min}から{max}の間で指定してください",
+    "ldpInterfaceLast": "{name}は最後のLDPインターフェースです。LDPには1つ必要なので、代わりに「LDPを削除」を使用してください。",
+    "setupInterfaceRequired": "インターフェースを1つ以上選択してください"
+  },
+  "header": {
+    "subtitle": "マルチプロトコルラベルスイッチングおよびラベル配布プロトコル",
+    "setupLdp": "LDP をセットアップ",
+    "removeLdp": "LDP を削除",
+    "deleteMpls": "MPLS を削除"
+  },
+  "stats": {
+    "mplsInterfaces": "MPLSインターフェース",
+    "ldpInterfaces": "LDPインターフェース",
+    "ldpNeighbors": "LDPネイバー",
+    "targetedSessions": "ターゲティングセッション"
+  },
+  "tabs": {
+    "overview": "概要",
+    "neighbors": "ネイバー",
+    "ldpGeneral": "LDP一般設定",
+    "filters": "フィルター",
+    "targeted": "ターゲティング"
+  },
+  "overview": {
+    "enabledInterfaces": "MPLSが有効なインターフェース",
+    "noInterfaces": "MPLSインターフェースが設定されていません",
+    "parameters": "MPLSパラメータ",
+    "maximumTtl": "最大TTL",
+    "noPropagateTtl": "TTL伝播なし",
+    "ldpSummary": "LDPの概要",
+    "configureLdp": "LDPを設定",
+    "transportIpv4": "トランスポートIPv4",
+    "transportIpv6": "トランスポートIPv6",
+    "on": "オン",
+    "off": "オフ",
+    "ldpNotConfigured": "LDPは設定されていません。"
+  },
+  "general": {
+    "routerId": "ルーター ID",
+    "ipv4Placeholder": "例: 10.0.0.1",
+    "ipv6Placeholder": "例: 2001:db8::1",
+    "discoveryTitle": "ディスカバリタイマーとトランスポートアドレス",
+    "timers": {
+      "hello_ipv4_holdtime": "Hello IPv4 ホールドタイム（秒）",
+      "hello_ipv4_interval": "Hello IPv4 間隔（秒）",
+      "hello_ipv6_holdtime": "Hello IPv6 ホールドタイム（秒）",
+      "hello_ipv6_interval": "Hello IPv6 間隔（秒）",
+      "session_ipv4_holdtime": "セッション IPv4 ホールドタイム（秒）",
+      "session_ipv6_holdtime": "セッション IPv6 ホールドタイム（秒）"
+    },
+    "transportIpv4Address": "トランスポート IPv4 アドレス",
+    "transportIpv6Address": "トランスポート IPv6 アドレス",
+    "ldpParameters": "LDP パラメーター",
+    "flags": {
+      "cisco_interop_tlv": "Cisco 相互運用 TLV",
+      "ordered_control": "順序制御",
+      "transport_prefer_ipv4": "トランスポートで IPv4 を優先"
+    }
+  },
+  "ldpInterfaces": {
+    "empty": "LDP インターフェースが設定されていません",
+    "disableHello": "Hello を無効化"
+  },
+  "neighbors": {
+    "add": "ネイバーの追加",
+    "empty": "LDP ネイバーが設定されていません",
+    "peerAddress": "ピアアドレス",
+    "sessionHoldtime": "セッションホールドタイム",
+    "ttlSecurity": "TTLセキュリティ",
+    "password": "パスワード",
+    "passwordSet": "設定済み"
+  },
+  "filters": {
+    "allocation": "割り当て",
+    "ipv4AccessList": "IPv4 アクセスリスト",
+    "ipv6AccessList": "IPv6 アクセスリスト",
+    "export": "エクスポート",
+    "import": "インポート",
+    "explicitNull": "{family} 明示的ヌル",
+    "filterAccessList": "{family} フィルターアクセスリスト",
+    "neighborAccessList": "{family} ネイバーアクセスリスト"
+  },
+  "targeted": {
+    "configure": "設定",
+    "title": "{family}ターゲティングネイバー",
+    "noAddresses": "{family}のターゲティングネイバーアドレスがありません",
+    "helloHoldtime": "Helloホールドタイム（秒）",
+    "helloInterval": "Helloインターバル（秒）"
+  },
+  "interfaceModal": {
+    "title": "MPLS インターフェースの追加",
+    "allInterfacesEnabled": "利用可能なすべてのインターフェースは既に有効です"
+  },
+  "ldpInterfaceModal": {
+    "editTitle": "LDP インターフェースの編集",
+    "addTitle": "LDP インターフェースの追加",
+    "disableHello": "Establish Hello を無効化",
+    "allInterfacesAdded": "利用可能なすべてのインターフェースは既に LDP に追加されています"
+  },
+  "neighborModal": {
+    "editTitle": "LDP ネイバーの編集",
+    "addTitle": "LDP ネイバーの追加",
+    "peerIpv4Address": "ピア IPv4 アドレス",
+    "sessionHoldtimeSeconds": "セッションホールドタイム（秒）",
+    "ttlSecurityHops": "TTL セキュリティホップ"
+  },
+  "targetedModal": {
+    "title": "ターゲティングネイバーセッション",
+    "enable": "{family}ターゲティングネイバーを有効にする",
+    "addresses": "{family}アドレス"
+  },
+  "delete": {
+    "interfaceTitle": "MPLS インターフェースの削除",
+    "ldpInterfaceTitle": "LDP インターフェースの削除",
+    "neighborTitle": "LDP ネイバーの削除",
+    "confirm": "<item>{name}</item> を削除しますか？",
+    "removeFromMpls": "<item>{name}</item> を MPLS から削除しますか？",
+    "removeFromLdp": "<item>{name}</item> を LDP から削除しますか？",
+    "ldpConfirm": "LDP 設定全体を削除しますか？",
+    "mplsConfirm": "MPLS 設定全体（LDP を含む）を削除しますか？"
+  },
+  "rowActions": {
+    "edit": "{name}を編集",
+    "delete": "{name}を削除"
+  }
+}

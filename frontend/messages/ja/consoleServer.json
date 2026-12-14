@@ -1,0 +1,57 @@
+{
+  "content": {
+    "loadFailed": "コンソールサーバー設定を読み込めませんでした",
+    "deleteDeviceFailed": "デバイスを削除できませんでした。",
+    "removeAllFailed": "設定を削除できませんでした。",
+    "title": "コンソールサーバー",
+    "subtitle": "デバイスにリモートで帯域外アクセスするためのシリアルコンソールサーバー",
+    "addDevice": "デバイスを追加",
+    "removeAll": "すべて削除",
+    "empty": "シリアルコンソールデバイスが設定されていません",
+    "colDevice": "デバイス",
+    "colAlias": "エイリアス",
+    "colSpeed": "速度",
+    "colConfig": "設定",
+    "colSshPort": "SSHポート"
+  },
+  "deleteDevice": {
+    "title": "コンソールデバイスを削除",
+    "description": "コンソールデバイス<mono>{name}</mono>を削除し、関連するすべてのSSHアクセスを停止します。この操作は元に戻せません。",
+    "remove": "削除"
+  },
+  "deleteAll": {
+    "title": "コンソールサーバー設定をすべて削除",
+    "description": "すべてのコンソールサーバーデバイスとその設定が削除されます。すべてのシリアルコンソールアクセスが直ちに停止します。この操作は元に戻せません。"
+  },
+  "modal": {
+    "nameRequired": "デバイス名は必須です。",
+    "deviceExists": "この名前のデバイスはすでに存在します。",
+    "aliasTooLong": "エイリアスは128文字以内で指定してください。",
+    "aliasInvalid": "エイリアスに使用できるのは、英字、数字、ピリオド、アンダースコア、ハイフンのみです。",
+    "aliasInUse": "別のデバイスがすでにこのエイリアスを使用しています。",
+    "descriptionTooLong": "説明は255文字以内で指定してください。",
+    "speedRequired": "速度は必須です。",
+    "sshPortRange": "SSHポートには1から65535までの数値を指定してください。",
+    "sshPortInUse": "別のデバイスがすでにこのSSHポートを使用しています。",
+    "unexpectedError": "予期しないエラーが発生しました。",
+    "editTitle": "コンソールデバイスを編集",
+    "addTitle": "コンソールデバイスを追加",
+    "description": "リモートの帯域外アクセスに使用するシリアルコンソールデバイスを設定します。",
+    "deviceIdentity": "デバイス識別情報",
+    "deviceName": "デバイス名",
+    "deviceNamePlaceholder": "例: ttyS1",
+    "deviceNameInvalid": "デバイス名にはttySポートまたはUSBシリアルバスのパスを指定してください。",
+    "alias": "エイリアス",
+    "optionalSuffix": "（任意）",
+    "aliasPlaceholder": "例: Router-OOB",
+    "descriptionPlaceholder": "例: メインルーターの帯域外コンソール",
+    "serialParameters": "シリアル通信パラメーター",
+    "speed": "速度（ボー）",
+    "dataBits": "データビット",
+    "parity": "パリティ",
+    "stopBits": "ストップビット",
+    "remoteAccess": "リモートアクセス",
+    "sshPort": "SSHポート",
+    "sshPortPlaceholder": "例: 2300"
+  }
+}

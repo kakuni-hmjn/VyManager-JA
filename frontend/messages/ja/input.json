@@ -1,0 +1,27 @@
+{
+  "delete": {
+    "failed": "入力（Input）インターフェースの削除に失敗しました",
+    "title": "インターフェースの削除: {name}",
+    "confirm": "この入力（Input）インターフェースを削除してもよろしいですか？この操作は元に戻せません。",
+    "redirect": "リダイレクト先: {redirect}"
+  },
+  "modal": {
+    "editTitle": "入力インターフェースの編集",
+    "createTitle": "入力（Input）インターフェースを作成",
+    "editingInterface": "インターフェース <code>{name}</code> の編集",
+    "createDescription": "トラフィックのリダイレクトおよびシェイピング用の新しい入力機能ブロック (IFB) インターフェースを作成します。",
+    "interfaceName": "インターフェース名",
+    "nameImmutable": "インターフェース名は変更できません。",
+    "namePatternHint": "次のパターンに一致している必要があります: ifb0, ifb1, ifb2, ...",
+    "redirectTo": "リダイレクト先",
+    "redirectHint": "受信パケットを宛先インターフェースへリダイレクトします",
+    "disableInterface": "インターフェースを無効化",
+    "createInterface": "インターフェースの作成",
+    "errors": {
+      "namePattern": "名前は ifb0、ifb1 などの形式である必要があります",
+      "nameExists": "インターフェース {name} は既に存在します",
+      "updateFailed": "入力インターフェースの更新に失敗しました",
+      "createFailed": "入力インターフェースの作成に失敗しました"
+    }
+  }
+}

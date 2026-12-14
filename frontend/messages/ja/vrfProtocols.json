@@ -1,0 +1,1173 @@
+{
+  "tabs": {
+    "notConfigured": "未設定",
+    "editSettings": "設定を編集",
+    "viewRawConfig": "生設定を表示",
+    "routerId": "ルーター ID",
+    "auto": "自動",
+    "areas": "エリア",
+    "interfaces": "インターフェース",
+    "redistribute": "再配布",
+    "active": "アクティブ",
+    "sharedNetworks": "共有ネットワーク",
+    "subnets": "サブネット",
+    "staticMappings": "静的マッピング"
+  },
+  "bgp": {
+    "settingsTitle": "BGP 設定 — {vrf}",
+    "rawTitle": "BGP 生設定 — {vrf}",
+    "configure": "BGP を設定",
+    "systemAs": "システム AS",
+    "neighbors": "ネイバー",
+    "peerGroups": "ピアグループ",
+    "addressFamilies": "アドレスファミリ",
+    "networks": "ネットワーク"
+  },
+  "ospf": {
+    "settingsTitle": "OSPF 設定 — {vrf}",
+    "rawTitle": "OSPF 生設定 — {vrf}",
+    "configure": "OSPF を設定"
+  },
+  "ospfv3": {
+    "settingsTitle": "OSPFv3 設定 — {vrf}",
+    "rawTitle": "OSPFv3 生設定 — {vrf}",
+    "configure": "OSPFv3 を設定"
+  },
+  "isis": {
+    "rawTitle": "IS-IS 生設定 — {vrf}",
+    "overviewDescription": "VRF {vrf} の IS-IS プロトコル設定",
+    "settingsTitle": "設定",
+    "deleteDescription": "VRF {vrf} の IS-IS 設定をすべて削除しますか？"
+  },
+  "dhcp": {
+    "settingsTitle": "DHCP サーバー設定 — {vrf}",
+    "rawTitle": "DHCP サーバー生設定 — {vrf}",
+    "configure": "DHCP を設定",
+    "server": "DHCP サーバー"
+  },
+  "dhcpv6": {
+    "settingsTitle": "DHCPv6 サーバー設定 — {vrf}",
+    "rawTitle": "DHCPv6 サーバー生設定 — {vrf}",
+    "configure": "DHCPv6 を設定",
+    "server": "DHCPv6 サーバー"
+  },
+  "rpki": {
+    "caches": "キャッシュ",
+    "expireIntervalTitle": "有効期限間隔",
+    "pollingPeriodTitle": "ポーリング間隔",
+    "retryIntervalTitle": "再試行間隔",
+    "default": "default",
+    "noCaches": "RPKI キャッシュが設定されていません。",
+    "configure": "RPKI を設定",
+    "rawTitle": "RPKI 生設定 — {vrf}",
+    "intervals": "間隔",
+    "expireInterval": "有効期限間隔",
+    "pollingPeriod": "ポーリング間隔",
+    "retryInterval": "再試行間隔",
+    "addCache": "キャッシュを追加",
+    "none": "なし。",
+    "cacheNamePlaceholder": "キャッシュ名 / アドレス",
+    "port": "ポート",
+    "preference": "優先度",
+    "sourceAddress": "送信元アドレス",
+    "sshUsername": "SSH ユーザー名",
+    "sshKey": "SSH キー",
+    "modalTitle": "RPKI — {vrf}",
+    "cacheNameRequired": "各キャッシュには名前が必要です。",
+    "cacheNameDuplicate": "キャッシュ {name} が重複して記載されています。",
+    "cacheNameComma": "キャッシュ名 {name} にカンマは含められません。",
+    "portRequired": "キャッシュ {name} にはポートが必要です。",
+    "preferenceRequired": "キャッシュ {name} には優先度が必要です。",
+    "sshIncomplete": "キャッシュ {name} には SSH ユーザー名と SSH キーの両方が必要です。",
+    "range": "{label} は {min} から {max} の間で指定してください。",
+    "cacheRange": "キャッシュ {name}: {label} は {min} から {max} の間で指定してください。",
+    "enable": "RPKI を有効化",
+    "enableDescription": "VRF {vrf} に RPKI ノードを作成しますか？",
+    "remove": "RPKI を削除",
+    "removeDescription": "VRF {vrf} の RPKI 設定をすべて削除しますか？",
+    "apply": "適用"
+  },
+  "schemaEditor": {
+    "select": "選択…",
+    "addListItem": "{label} を追加…",
+    "secretIsMask": "{field}：マスクではなく、シークレット自体を入力してください。"
+  },
+  "entityList": {
+    "deleteFailed": "削除に失敗しました",
+    "createFailed": "作成に失敗しました",
+    "editTitle": "{label} {id} — {vrf}",
+    "childTitle": "{plural} — {label} {id}"
+  },
+  "schema": {
+    "fields": {
+      "addpathTxAll": {
+        "label": "Addpath の送信（all）"
+      },
+      "addpathTxPerAs": {
+        "label": "Addpath の送信（per-AS）"
+      },
+      "advertise": {
+        "label": "アドバタイズ"
+      },
+      "advertiseAllVni": {
+        "label": "すべての VNI をアドバタイズ"
+      },
+      "advertiseDefaultGw": {
+        "label": "デフォルトゲートウェイをアドバタイズ"
+      },
+      "advertisePip": {
+        "label": "PIP をアドバタイズ"
+      },
+      "advertiseSviIp": {
+        "label": "SVI IP をアドバタイズ"
+      },
+      "advertisementInterval": {
+        "label": "アドバタイズ間隔"
+      },
+      "aggregationTimer": {
+        "label": "アグリゲーションタイマー"
+      },
+      "allowasInNumber": {
+        "label": "Allowas-in 数"
+      },
+      "area": {
+        "label": "エリア"
+      },
+      "areaType": {
+        "label": "エリアタイプ"
+      },
+      "areaTypeNssa": {
+        "label": "NSSA"
+      },
+      "areaTypeNssaDefaultCost": {
+        "label": "NSSA デフォルトコスト"
+      },
+      "areaTypeNssaDefaultInformationOriginate": {
+        "label": "NSSA デフォルト情報の originate"
+      },
+      "areaTypeNssaNoSummary": {
+        "label": "NSSA no-summary（サマリーなし）"
+      },
+      "areaTypeNssaTranslate": {
+        "label": "NSSA translate（変換）"
+      },
+      "areaTypeStub": {
+        "label": "スタブ"
+      },
+      "areaTypeStubDefaultCost": {
+        "label": "スタブのデフォルトコスト"
+      },
+      "areaTypeStubNoSummary": {
+        "label": "スタブ no-summary（サマリーなし）"
+      },
+      "asOverride": {
+        "label": "AS override（上書き）"
+      },
+      "attributeUnchangedAsPath": {
+        "label": "属性非変更 as-path"
+      },
+      "attributeUnchangedMed": {
+        "label": "属性非変更 MED"
+      },
+      "attributeUnchangedNextHop": {
+        "label": "属性非変更 next-hop"
+      },
+      "authentication": {
+        "label": "認証"
+      },
+      "authenticationNull": {
+        "label": "Null 認証"
+      },
+      "authenticationPlaintextPassword": {
+        "label": "平文パスワード"
+      },
+      "authoritative": {
+        "label": "権威"
+      },
+      "autoCostReferenceBandwidth": {
+        "label": "Auto-cost 参照帯域幅"
+      },
+      "backdoor": {
+        "label": "バックドア"
+      },
+      "bandwidth": {
+        "label": "帯域幅"
+      },
+      "bfd": {
+        "label": "BFD"
+      },
+      "bfdCheckControlPlaneFailure": {
+        "label": "BFD 制御プレーン障害チェック"
+      },
+      "bfdProfile": {
+        "label": "BFD プロファイル"
+      },
+      "capabilityDynamic": {
+        "label": "ケイパビリティ dynamic"
+      },
+      "capabilityExtendedNexthop": {
+        "label": "ケイパビリティ extended-nexthop"
+      },
+      "capabilityOpaque": {
+        "label": "ケイパビリティ opaque"
+      },
+      "capabilityOrfPrefixListReceive": {
+        "label": "ケイパビリティ ORF プレフィックスリスト受信"
+      },
+      "capabilityOrfPrefixListSend": {
+        "label": "ケイパビリティ ORF プレフィックスリスト送信"
+      },
+      "capabilitySoftwareVersion": {
+        "label": "ケイパビリティ software-version"
+      },
+      "clientClass": {
+        "label": "クライアントクラス"
+      },
+      "conditionallyAdvertiseAdvertiseMap": {
+        "label": "条件付き advertise マップ"
+      },
+      "conditionallyAdvertiseExistMap": {
+        "label": "条件付き exist マップ"
+      },
+      "conditionallyAdvertiseNonExistMap": {
+        "label": "条件付き non-exist マップ"
+      },
+      "cost": {
+        "label": "コスト"
+      },
+      "deadInterval": {
+        "label": "デッドインターバル"
+      },
+      "defaultMetric": {
+        "label": "デフォルトメトリック"
+      },
+      "defaultOriginate": {
+        "label": "デフォルト originate"
+      },
+      "defaultOriginateRouteMap": {
+        "label": "デフォルト originate の route-map"
+      },
+      "delegatedLength": {
+        "label": "委任長"
+      },
+      "description": {
+        "label": "説明"
+      },
+      "disable": {
+        "label": "無効化"
+      },
+      "disableCapabilityNegotiation": {
+        "label": "ケイパビリティネゴシエーションの無効化"
+      },
+      "disableConnectedCheck": {
+        "label": "直接接続チェックの無効化"
+      },
+      "disableEadEviRx": {
+        "label": "EAD EVI 受信の無効化"
+      },
+      "disableEadEviTx": {
+        "label": "EAD EVI 送信の無効化"
+      },
+      "disableRouteAutoinstall": {
+        "label": "ルートの自動インストールの無効化"
+      },
+      "disableSendCommunityExtended": {
+        "label": "send-community extended の無効化"
+      },
+      "disableSendCommunityStandard": {
+        "label": "send-community standard の無効化"
+      },
+      "distanceExternal": {
+        "label": "外部管理距離"
+      },
+      "distanceInternal": {
+        "label": "内部管理距離"
+      },
+      "distanceLocal": {
+        "label": "ローカル管理距離"
+      },
+      "distributeListExport": {
+        "label": "distribute-list エクスポート"
+      },
+      "distributeListImport": {
+        "label": "distribute-list インポート"
+      },
+      "duid": {
+        "label": "DUID"
+      },
+      "dynamicDnsUpdateConflictResolution": {
+        "label": "conflict-resolution"
+      },
+      "dynamicDnsUpdateGeneratedPrefix": {
+        "label": "generated-prefix"
+      },
+      "dynamicDnsUpdateHostnameCharReplacement": {
+        "label": "hostname-char-replacement"
+      },
+      "dynamicDnsUpdateHostnameCharSet": {
+        "label": "hostname-char-set"
+      },
+      "dynamicDnsUpdateOverrideClientUpdate": {
+        "label": "override-client-update"
+      },
+      "dynamicDnsUpdateOverrideNoUpdate": {
+        "label": "override-no-update"
+      },
+      "dynamicDnsUpdateQualifyingSuffix": {
+        "label": "qualifying-suffix"
+      },
+      "dynamicDnsUpdateReplaceClientName": {
+        "label": "replace-client-name"
+      },
+      "dynamicDnsUpdateSendUpdates": {
+        "label": "send-updates"
+      },
+      "dynamicDnsUpdateTtlPercent": {
+        "label": "ttl-percent"
+      },
+      "dynamicDnsUpdateUpdateOnRenew": {
+        "label": "update-on-renew"
+      },
+      "ebgpMultihop": {
+        "label": "eBGP マルチホップ"
+      },
+      "enforceFirstAs": {
+        "label": "最初の AS を強制"
+      },
+      "excludedPrefix": {
+        "label": "除外プレフィックス"
+      },
+      "excludedPrefixLength": {
+        "label": "除外プレフィックス長"
+      },
+      "exportList": {
+        "label": "エクスポートリスト"
+      },
+      "exportVpn": {
+        "label": "VPN エクスポート"
+      },
+      "filterListExport": {
+        "label": "filter-list エクスポート"
+      },
+      "filterListImport": {
+        "label": "filter-list インポート"
+      },
+      "gracefulRestart": {
+        "label": "グレースフルリスタート"
+      },
+      "gracefulRestartGracePeriod": {
+        "label": "グレースピリオド"
+      },
+      "gracefulRestartHelperEnable": {
+        "label": "ヘルパー有効"
+      },
+      "gracefulRestartHelperLsaCheckDisable": {
+        "label": "ヘルパー lsa-check-disable"
+      },
+      "gracefulRestartHelperNoStrictLsaChecking": {
+        "label": "ヘルパー no-strict-lsa-check"
+      },
+      "gracefulRestartHelperPlannedOnly": {
+        "label": "ヘルパー planned-only"
+      },
+      "gracefulRestartHelperSupportedGraceTime": {
+        "label": "ヘルパーがサポートするグレース時間"
+      },
+      "helloInterval": {
+        "label": "Hello インターバル"
+      },
+      "helloMultiplier": {
+        "label": "Hello 乗数"
+      },
+      "highAvailabilityCaCertificate": {
+        "label": "CA 証明書"
+      },
+      "highAvailabilityCertificate": {
+        "label": "証明書"
+      },
+      "highAvailabilityMode": {
+        "label": "モード"
+      },
+      "highAvailabilityName": {
+        "label": "名前"
+      },
+      "highAvailabilityRemote": {
+        "label": "リモート"
+      },
+      "highAvailabilitySourceAddress": {
+        "label": "送信元アドレス"
+      },
+      "highAvailabilityStatus": {
+        "label": "ステータス"
+      },
+      "hostfileUpdate": {
+        "label": "hostfile 更新"
+      },
+      "ifmtu": {
+        "label": "インターフェース MTU"
+      },
+      "ignoreClientId": {
+        "label": "クライアント ID を無視"
+      },
+      "importList": {
+        "label": "インポートリスト"
+      },
+      "importVpn": {
+        "label": "VPN インポート"
+      },
+      "importVrf": {
+        "label": "VRF インポート"
+      },
+      "instanceId": {
+        "label": "インスタンス ID"
+      },
+      "interface": {
+        "label": "インターフェース"
+      },
+      "ipAddress": {
+        "label": "IP アドレス"
+      },
+      "ipv6Address": {
+        "label": "IPv6 アドレス"
+      },
+      "ipv6Prefix": {
+        "label": "IPv6 プレフィックス"
+      },
+      "labelVpnExport": {
+        "label": "Label VPN エクスポート"
+      },
+      "ldpSync": {
+        "label": "LDP 同期"
+      },
+      "ldpSyncDisable": {
+        "label": "LDP 同期の無効化"
+      },
+      "ldpSyncHolddown": {
+        "label": "LDP 同期ホールドダウン"
+      },
+      "lease": {
+        "label": "リース"
+      },
+      "leaseTimeDefault": {
+        "label": "デフォルト"
+      },
+      "leaseTimeMaximum": {
+        "label": "最大値"
+      },
+      "leaseTimeMinimum": {
+        "label": "最小値"
+      },
+      "localAs": {
+        "label": "ローカル AS"
+      },
+      "localRole": {
+        "label": "ローカルロール"
+      },
+      "logAdjacencyChanges": {
+        "label": "隣接の変更をログに記録"
+      },
+      "mac": {
+        "label": "MAC アドレス"
+      },
+      "maximumPaths": {
+        "label": "最大パス数"
+      },
+      "maximumPathsEbgp": {
+        "label": "最大パス数 eBGP"
+      },
+      "maximumPathsIbgp": {
+        "label": "最大パス数 iBGP"
+      },
+      "maximumPrefix": {
+        "label": "最大プレフィックス数"
+      },
+      "maximumPrefixOut": {
+        "label": "最大プレフィックス数（送信）"
+      },
+      "md5Key": {
+        "label": "MD5 キー"
+      },
+      "metric": {
+        "label": "メトリック"
+      },
+      "metricType": {
+        "label": "メトリックタイプ"
+      },
+      "mtuIgnore": {
+        "label": "MTU 無視"
+      },
+      "network": {
+        "label": "ネットワーク"
+      },
+      "nexthopLocalUnchanged": {
+        "label": "ネクストホップローカル未変更"
+      },
+      "nexthopSelf": {
+        "label": "ネクストホップセルフ"
+      },
+      "nexthopSelfForce": {
+        "label": "ネクストホップセルフ強制"
+      },
+      "noAdvertise": {
+        "label": "アドバタイズしない"
+      },
+      "notAdvertise": {
+        "label": "アドバタイズしない"
+      },
+      "optionBootfileName": {
+        "label": "bootfile-name"
+      },
+      "optionBootfileServer": {
+        "label": "bootfile-server"
+      },
+      "optionBootfileSize": {
+        "label": "bootfile-size"
+      },
+      "optionCaptivePortal": {
+        "label": "captive-portal"
+      },
+      "optionCapwapController": {
+        "label": "capwap-controller"
+      },
+      "optionClientPrefixLength": {
+        "label": "client-prefix-length"
+      },
+      "optionDefaultRouter": {
+        "label": "default-router"
+      },
+      "optionDomainName": {
+        "label": "domain-name"
+      },
+      "optionDomainSearch": {
+        "label": "domain-search"
+      },
+      "optionInfoRefreshTime": {
+        "label": "info-refresh-time"
+      },
+      "optionInterfaceMtu": {
+        "label": "interface-mtu"
+      },
+      "optionIpForwarding": {
+        "label": "IP 転送"
+      },
+      "optionIpv6OnlyPreferred": {
+        "label": "ipv6-only-preferred"
+      },
+      "optionNameServer": {
+        "label": "name-server"
+      },
+      "optionNisDomain": {
+        "label": "nis-domain"
+      },
+      "optionNisServer": {
+        "label": "nis-server"
+      },
+      "optionNisplusDomain": {
+        "label": "nisplus-domain"
+      },
+      "optionNisplusServer": {
+        "label": "nisplus-server"
+      },
+      "optionNtpServer": {
+        "label": "ntp-server"
+      },
+      "optionPopServer": {
+        "label": "pop-server"
+      },
+      "optionServerIdentifier": {
+        "label": "server-identifier"
+      },
+      "optionSipServer": {
+        "label": "sip-server"
+      },
+      "optionSmtpServer": {
+        "label": "smtp-server"
+      },
+      "optionSntpServer": {
+        "label": "sntp-server"
+      },
+      "optionTftpServerName": {
+        "label": "tftp-server-name"
+      },
+      "optionTimeOffset": {
+        "label": "time-offset"
+      },
+      "optionTimeServer": {
+        "label": "time-server"
+      },
+      "optionTimeZone": {
+        "label": "time-zone"
+      },
+      "optionVendorOptionCiscoTftpServer": {
+        "label": "ベンダー cisco tftp-server"
+      },
+      "optionWinsServer": {
+        "label": "wins-server"
+      },
+      "optionWpadUrl": {
+        "label": "wpad-url"
+      },
+      "overrideCapability": {
+        "label": "ケイパビリティのオーバーライド"
+      },
+      "parametersAbrType": {
+        "label": "ABR タイプ"
+      },
+      "parametersBestpathAsPathConfed": {
+        "label": "最適経路選択：ASパスのコンフェデレーションを考慮（as-path confed）"
+      },
+      "parametersBestpathAsPathIgnore": {
+        "label": "最適経路選択：ASパス長を無視（as-path ignore）"
+      },
+      "parametersBestpathAsPathMultipathRelax": {
+        "label": "最適経路選択：ASパスのマルチパス条件を緩和（as-path multipath-relax）"
+      },
+      "parametersBestpathCompareRouterid": {
+        "label": "最適経路選択：ルーターIDを比較（compare router-id）"
+      },
+      "parametersClusterId": {
+        "label": "クラスタ ID"
+      },
+      "parametersDefaultLocalPref": {
+        "label": "デフォルトのローカルプリファレンス"
+      },
+      "parametersDeterministicMed": {
+        "label": "決定論的 MED"
+      },
+      "parametersEbgpRequiresPolicy": {
+        "label": "eBGP にポリシーが必要"
+      },
+      "parametersFastConvergence": {
+        "label": "高速収束"
+      },
+      "parametersGracefulShutdown": {
+        "label": "グレースフルシャットダウン"
+      },
+      "parametersNetworkImportCheck": {
+        "label": "ネットワークのインポートチェック"
+      },
+      "parametersNoClientToClientReflection": {
+        "label": "クライアント間リフレクションなし"
+      },
+      "parametersNoFastExternalFailover": {
+        "label": "高速外部フェイルオーバーなし"
+      },
+      "parametersOpaqueLsa": {
+        "label": "Opaque LSA"
+      },
+      "parametersRfc1583Compatibility": {
+        "label": "RFC1583 互換性"
+      },
+      "parametersRouterId": {
+        "label": "ルーター ID"
+      },
+      "parametersShutdown": {
+        "label": "シャットダウン"
+      },
+      "parametersSuppressFibPending": {
+        "label": "FIB pending を抑制"
+      },
+      "passive": {
+        "label": "パッシブ"
+      },
+      "passiveInterface": {
+        "label": "デフォルトでパッシブ"
+      },
+      "password": {
+        "label": "パスワード"
+      },
+      "peerGroup": {
+        "label": "ピアグループ"
+      },
+      "pingCheck": {
+        "label": "Ping チェック"
+      },
+      "pollInterval": {
+        "label": "ポーリング間隔"
+      },
+      "port": {
+        "label": "ポート"
+      },
+      "preference": {
+        "label": "優先度"
+      },
+      "prefix": {
+        "label": "プレフィックス"
+      },
+      "prefixLength": {
+        "label": "プレフィックス長"
+      },
+      "prefixListExport": {
+        "label": "プレフィックスリストのエクスポート"
+      },
+      "prefixListImport": {
+        "label": "プレフィックスリストのインポート"
+      },
+      "priority": {
+        "label": "優先度"
+      },
+      "rdVpnExport": {
+        "label": "RD VPN エクスポート"
+      },
+      "relayAgentInformationCircuitId": {
+        "label": "リレー circuit-id"
+      },
+      "relayAgentInformationRemoteId": {
+        "label": "リレー remote-id"
+      },
+      "remoteAs": {
+        "label": "リモート AS"
+      },
+      "removePrivateAs": {
+        "label": "プライベート AS を削除"
+      },
+      "removePrivateAsAll": {
+        "label": "プライベート AS を削除（すべて）"
+      },
+      "retransmitInterval": {
+        "label": "再送間隔"
+      },
+      "retransmitWindow": {
+        "label": "再送ウィンドウ"
+      },
+      "routeMap": {
+        "label": "ルートマップ"
+      },
+      "routeMapExport": {
+        "label": "ルートマップのエクスポート"
+      },
+      "routeMapImport": {
+        "label": "ルートマップのインポート"
+      },
+      "routeMapVpnExport": {
+        "label": "ルートマップ VPN エクスポート"
+      },
+      "routeMapVpnImport": {
+        "label": "ルートマップ VPN インポート"
+      },
+      "routeReflectorClient": {
+        "label": "ルートリフレクタのクライアント"
+      },
+      "routeServerClient": {
+        "label": "ルートサーバーのクライアント"
+      },
+      "routeTargetVpnBoth": {
+        "label": "ルートターゲット VPN 両方"
+      },
+      "routeTargetVpnExport": {
+        "label": "ルートターゲット VPN エクスポート"
+      },
+      "routeTargetVpnImport": {
+        "label": "ルートターゲット VPN インポート"
+      },
+      "rtAutoDerive": {
+        "label": "RT 自動導出"
+      },
+      "segmentRoutingGlobalBlockHighLabelValue": {
+        "label": "グローバルブロックの上限値"
+      },
+      "segmentRoutingGlobalBlockLowLabelValue": {
+        "label": "グローバルブロックの下限値"
+      },
+      "segmentRoutingLocalBlockHighLabelValue": {
+        "label": "ローカルブロックの上限値"
+      },
+      "segmentRoutingLocalBlockLowLabelValue": {
+        "label": "ローカルブロックの下限値"
+      },
+      "shortcut": {
+        "label": "ショートカット"
+      },
+      "shutdown": {
+        "label": "シャットダウン"
+      },
+      "softReconfigurationInbound": {
+        "label": "ソフト再設定（受信）"
+      },
+      "solo": {
+        "label": "ソロ"
+      },
+      "start": {
+        "label": "開始"
+      },
+      "stop": {
+        "label": "停止"
+      },
+      "strictCapabilityMatch": {
+        "label": "厳格なケイパビリティ一致"
+      },
+      "subnetId": {
+        "label": "サブネット ID"
+      },
+      "substitute": {
+        "label": "置換"
+      },
+      "systemAs": {
+        "label": "システム AS"
+      },
+      "tag": {
+        "label": "タグ"
+      },
+      "timersConnect": {
+        "label": "接続タイマー"
+      },
+      "timersHoldtime": {
+        "label": "ホールドタイマー"
+      },
+      "timersKeepalive": {
+        "label": "キープアライブタイマー"
+      },
+      "transmitDelay": {
+        "label": "送信遅延"
+      },
+      "ttlSecurityHops": {
+        "label": "TTL セキュリティホップ数"
+      },
+      "unsuppressMap": {
+        "label": "抑圧解除マップ"
+      },
+      "updateSource": {
+        "label": "更新送信元"
+      },
+      "weight": {
+        "label": "重み"
+      }
+    },
+    "sections": {
+      "area": "エリア",
+      "authentication": "認証",
+      "behaviour": "動作",
+      "bestPathBehaviour": "最良経路と動作",
+      "capabilitiesFlags": "ケイパビリティとフラグ",
+      "clientClass": "クライアントクラス",
+      "dynamicDnsUpdate": "動的DNS更新",
+      "flagsBfd": "フラグとBFD",
+      "general": "一般",
+      "gracefulRestart": "グレースフルリスタート",
+      "gracefulRestartLdpSync": "グレースフルリスタートとLDP同期",
+      "highAvailability": "高可用性",
+      "l2vpnEvpn": "L2VPN EVPN",
+      "lease": "リース",
+      "leaseTime": "リース時間",
+      "mapping": "マッピング",
+      "md5Key": "MD5キー",
+      "neighbor": "ネイバー",
+      "network": "ネットワーク",
+      "nssa": "NSSA",
+      "nssaStub": "NSSA / スタブ",
+      "options": "オプション",
+      "parameters": "パラメーター",
+      "pathsDistance": "経路と距離",
+      "policy": "ポリシー",
+      "prefixDelegation": "プレフィックス委任",
+      "range": "範囲",
+      "redistribute": "再配布",
+      "redistributeTable": "再配布テーブル",
+      "segmentRouting": "セグメントルーティング",
+      "server": "サーバー",
+      "session": "セッション",
+      "settings": "設定",
+      "stub": "スタブ",
+      "subnet": "サブネット",
+      "summaryAddress": "サマリアドレス",
+      "timers": "タイマー",
+      "timersBfd": "タイマーと BFD",
+      "vpn": "VPN"
+    },
+    "options": {
+      "activeActive": "アクティブ-アクティブ",
+      "activePassive": "アクティブ-パッシブ",
+      "always": "常に",
+      "babel": "Babel",
+      "bgp": "BGP",
+      "broadcast": "ブロードキャスト",
+      "candidate": "候補",
+      "cisco": "Cisco",
+      "connected": "直接接続",
+      "customer": "カスタマー",
+      "default": "デフォルト",
+      "disable": "無効",
+      "enable": "有効",
+      "ibm": "IBM",
+      "ipv4Flowspec": "IPv4 flowspec",
+      "ipv4LabeledUnicast": "IPv4 labeled-unicast",
+      "ipv4Multicast": "IPv4 multicast",
+      "ipv4Unicast": "IPv4 unicast",
+      "ipv4Vpn": "IPv4 VPN",
+      "ipv6Flowspec": "IPv6 flowspec",
+      "ipv6LabeledUnicast": "IPv6 labeled-unicast",
+      "ipv6Multicast": "IPv6 multicast",
+      "ipv6Unicast": "IPv6 unicast",
+      "ipv6Vpn": "IPv6 VPN",
+      "isis": "IS-IS",
+      "kernel": "カーネル",
+      "l2vpnEvpn": "L2VPN EVPN",
+      "md5": "MD5",
+      "n1": "タイプ 1",
+      "n2": "タイプ 2",
+      "never": "しない",
+      "nhrp": "NHRP",
+      "nonBroadcast": "非ブロードキャスト",
+      "normal": "通常",
+      "nssa": "NSSA",
+      "ospf": "OSPF",
+      "peer": "ピア",
+      "plaintextPassword": "平文パスワード",
+      "pointToMultipoint": "ポイントツーマルチポイント",
+      "pointToPoint": "ポイントツーポイント",
+      "primary": "プライマリ",
+      "provider": "プロバイダー",
+      "restartHelper": "再起動ヘルパー",
+      "rip": "RIP",
+      "ripng": "RIPng",
+      "rsClient": "RSクライアント",
+      "rsServer": "RSサーバー",
+      "secondary": "セカンダリ",
+      "shortcut": "ショートカット",
+      "standard": "標準",
+      "static": "静的",
+      "stub": "スタブ"
+    },
+    "bgpAf": {
+      "group": {
+        "label": "アドレスファミリ",
+        "plural": "アドレスファミリ",
+        "empty": "アドレスファミリが設定されていません。",
+        "add": "アドレスファミリを追加…"
+      }
+    },
+    "bgpAfNetwork": {
+      "group": {
+        "label": "ネットワーク",
+        "plural": "ネットワーク",
+        "empty": "ネットワークが設定されていません。"
+      }
+    },
+    "bgpAfRedistribute": {
+      "group": {
+        "label": "リディストリビュート",
+        "plural": "リディストリビュート",
+        "empty": "リディストリビュートが設定されていません。",
+        "add": "リディストリビュートを追加…"
+      }
+    },
+    "bgpAfRedistributeTable": {
+      "group": {
+        "label": "リディストリビュートテーブル",
+        "plural": "リディストリビュートテーブル",
+        "empty": "リディストリビュートテーブルが設定されていません。"
+      }
+    },
+    "bgpNeighbor": {
+      "timersHoldtime": {
+        "label": "タイマーのホールドタイム"
+      },
+      "timersKeepalive": {
+        "label": "タイマーのキープアライブ"
+      },
+      "group": {
+        "label": "ネイバー",
+        "plural": "ネイバー",
+        "empty": "ネイバーが設定されていません。"
+      }
+    },
+    "bgpNeighborAf": {
+      "group": {
+        "label": "アドレスファミリー",
+        "plural": "アドレスファミリー",
+        "empty": "アドレスファミリーが設定されていません。",
+        "add": "アドレスファミリーを追加…"
+      }
+    },
+    "bgpPeerGroup": {
+      "group": {
+        "label": "ピアグループ",
+        "plural": "ピアグループ",
+        "empty": "ピアグループが設定されていません。"
+      }
+    },
+    "bgpPeerGroupAf": {
+      "group": {
+        "label": "アドレスファミリー",
+        "plural": "アドレスファミリー",
+        "empty": "アドレスファミリーが設定されていません。",
+        "add": "アドレスファミリーを追加…"
+      }
+    },
+    "dhcpClientClass": {
+      "group": {
+        "label": "クライアントクラス",
+        "plural": "クライアントクラス",
+        "empty": "クライアントクラスが設定されていません。"
+      }
+    },
+    "dhcpSharedNetwork": {
+      "group": {
+        "label": "共有ネットワーク",
+        "plural": "共有ネットワーク",
+        "empty": "共有ネットワークが設定されていません。"
+      }
+    },
+    "dhcpStaticMapping": {
+      "group": {
+        "label": "静的マッピング",
+        "plural": "静的マッピング",
+        "empty": "静的マッピングが設定されていません。"
+      }
+    },
+    "dhcpSubnet": {
+      "group": {
+        "label": "サブネット",
+        "plural": "サブネット",
+        "empty": "サブネットが設定されていません。"
+      }
+    },
+    "dhcpSubnetRange": {
+      "group": {
+        "label": "レンジ",
+        "plural": "レンジ",
+        "empty": "レンジが設定されていません。",
+        "idPlaceholder": "レンジ名"
+      }
+    },
+    "dhcpv6SharedNetwork": {
+      "group": {
+        "label": "共有ネットワーク",
+        "plural": "共有ネットワーク",
+        "empty": "共有ネットワークが設定されていません。"
+      }
+    },
+    "dhcpv6Subnet": {
+      "group": {
+        "label": "サブネット",
+        "plural": "サブネット",
+        "empty": "サブネットが設定されていません。"
+      }
+    },
+    "dhcpv6SubnetPdPrefix": {
+      "group": {
+        "label": "委任プリフィックス",
+        "plural": "委任プリフィックス",
+        "empty": "委任プリフィックスが設定されていません。"
+      }
+    },
+    "dhcpv6SubnetRange": {
+      "group": {
+        "label": "レンジ",
+        "plural": "レンジ",
+        "empty": "レンジが設定されていません。",
+        "idPlaceholder": "レンジ名"
+      }
+    },
+    "dhcpv6SubnetStaticMapping": {
+      "group": {
+        "label": "静的マッピング",
+        "plural": "静的マッピング",
+        "empty": "静的マッピングが設定されていません。"
+      }
+    },
+    "ospf": {
+      "segmentRoutingMaximumLabelDepth": {
+        "label": "ラベルの最大深度"
+      }
+    },
+    "ospfArea": {
+      "group": {
+        "label": "エリア",
+        "plural": "エリア",
+        "empty": "エリアが設定されていません。"
+      }
+    },
+    "ospfAreaRange": {
+      "group": {
+        "label": "範囲",
+        "plural": "範囲",
+        "empty": "範囲が設定されていません。"
+      }
+    },
+    "ospfAreaVirtualLink": {
+      "group": {
+        "label": "仮想リンク",
+        "plural": "仮想リンク",
+        "empty": "仮想リンクが設定されていません。",
+        "idPlaceholder": "ルーターID"
+      }
+    },
+    "ospfAreaVirtualLinkAuthenticationMd5KeyId": {
+      "group": {
+        "label": "MD5キー",
+        "plural": "MD5キー",
+        "empty": "MD5キーが設定されていません。",
+        "idPlaceholder": "キーID（1-255）"
+      }
+    },
+    "ospfInterface": {
+      "group": {
+        "label": "インターフェース",
+        "plural": "インターフェース",
+        "add": "インターフェースを追加…",
+        "empty": "インターフェースが設定されていません。"
+      }
+    },
+    "ospfInterfaceAuthenticationMd5KeyId": {
+      "group": {
+        "label": "MD5キー",
+        "plural": "MD5キー",
+        "empty": "MD5キーが設定されていません。",
+        "idPlaceholder": "キーID（1-255）"
+      }
+    },
+    "ospfNeighbor": {
+      "group": {
+        "label": "ネイバー",
+        "plural": "ネイバー",
+        "empty": "ネイバーが設定されていません。"
+      }
+    },
+    "ospfRedistribute": {
+      "group": {
+        "label": "再配布",
+        "plural": "再配布",
+        "empty": "再配布が設定されていません。",
+        "add": "再配布を追加…"
+      }
+    },
+    "ospfSummaryAddress": {
+      "group": {
+        "label": "サマリーアドレス",
+        "plural": "サマリーアドレス",
+        "empty": "サマリーアドレスが設定されていません。"
+      }
+    },
+    "ospfv3Area": {
+      "group": {
+        "label": "エリア",
+        "plural": "エリア",
+        "empty": "エリアが設定されていません。"
+      }
+    },
+    "ospfv3AreaRange": {
+      "group": {
+        "label": "範囲",
+        "plural": "範囲",
+        "empty": "範囲が設定されていません。"
+      }
+    },
+    "ospfv3Interface": {
+      "group": {
+        "label": "インターフェース",
+        "plural": "インターフェース",
+        "add": "インターフェースを追加…",
+        "empty": "インターフェースが設定されていません。"
+      }
+    },
+    "ospfv3Redistribute": {
+      "group": {
+        "label": "再配布",
+        "plural": "再配布",
+        "empty": "再配布が設定されていません。",
+        "add": "再配布を追加…"
+      }
+    }
+  }
+}

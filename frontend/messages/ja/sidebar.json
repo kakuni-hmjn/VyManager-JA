@@ -1,0 +1,10 @@
+{
+  "subtitle": "VyOS 管理",
+  "reportBug": "不具合を報告",
+  "connected": "接続済み",
+  "disconnectInstance": "ルーターとの接続を解除",
+  "connectToInstance": "ルーターに接続",
+  "userFallback": "ユーザー",
+  "logout": "ログアウト",
+  "logoAlt": "VyOS ロゴ"
+}

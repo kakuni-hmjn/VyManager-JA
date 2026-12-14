@@ -1,0 +1,85 @@
+{
+  "adminGroups": "管理グループ",
+  "errors": {
+    "loadConfig": "トラフィックエンジニアリング設定を読み込めませんでした",
+    "saveGroup": "管理グループを保存できませんでした",
+    "saveInterface": "インターフェースパラメータを保存できませんでした",
+    "deleteGroup": "管理グループを削除できませんでした",
+    "deleteInterface": "インターフェース設定を削除できませんでした",
+    "deleteAll": "トラフィックエンジニアリングを削除できませんでした"
+  },
+  "header": {
+    "title": "トラフィックエンジニアリング",
+    "subtitle": "MPLS-TEリンクのパラメータ設定"
+  },
+  "stats": {
+    "configuredInterfaces": "設定済みインターフェース",
+    "withAdminGroups": "管理グループあり",
+    "customMetrics": "カスタムメトリック"
+  },
+  "tabs": {
+    "interfaces": "インターフェース"
+  },
+  "groups": {
+    "description": "管理カテゴリごとにTEリンクを分類する管理グループを定義します。",
+    "add": "管理グループを追加",
+    "empty": "管理グループが設定されていません",
+    "emptyHint": "管理グループを追加してTEリンクを分類します",
+    "bitPosition": "ビット位置"
+  },
+  "interfaces": {
+    "description": "インターフェースごとにトラフィックエンジニアリングパラメータを設定します。",
+    "empty": "インターフェースが設定されていません",
+    "emptyHint": "インターフェースを追加してTEパラメータを設定します",
+    "interface": "インターフェース",
+    "maxBw": "最大帯域幅 (Mbps)",
+    "maxReservBw": "最大予約可能帯域幅 (Mbps)",
+    "metric": "メトリック"
+  },
+  "groupModal": {
+    "editTitle": "管理グループを編集",
+    "description": "リンク分類用のトラフィックエンジニアリング管理グループを設定します。",
+    "namePlaceholder": "例: gold"
+  },
+  "interfaceModal": {
+    "editTitle": "インターフェースパラメータを編集",
+    "addTitle": "インターフェースパラメータを追加",
+    "description": "ネットワークインターフェースのトラフィックエンジニアリングパラメータを設定します。",
+    "noGroups": "管理グループが設定されていません — 「管理グループ」タブで追加してください",
+    "bit": "ビット {position}"
+  },
+  "validation": {
+    "nameRequired": "名前は必須です",
+    "nameInvalid": "名前に使用できるのは英字、数字、ハイフンのみです",
+    "groupExists": "管理グループ {name} はすでに存在します",
+    "bitRequired": "ビット位置は必須です",
+    "bitTaken": "管理グループ {name} はすでにこのビット位置を使用しています",
+    "interfaceRequired": "インターフェースは必須です",
+    "interfaceExists": "インターフェース {name} はすでにトラフィックエンジニアリングパラメータを設定済みです",
+    "numberInvalid": {
+      "bit_position": "ビット位置は整数で指定してください",
+      "max_bandwidth": "最大帯域幅は整数で指定してください",
+      "max_reservable_bandwidth": "最大予約可能帯域幅は整数で指定してください",
+      "metric": "メトリックは整数で指定してください"
+    },
+    "range": {
+      "bit_position": "ビット位置は {min} から {max} の間で指定してください",
+      "max_bandwidth": "最大帯域幅は {min} から {max} の間で指定してください",
+      "max_reservable_bandwidth": "最大予約可能帯域幅は {min} から {max} の間で指定してください",
+      "metric": "メトリックは {min} から {max} の間で指定してください"
+    }
+  },
+  "deleteGroup": {
+    "title": "管理グループを削除",
+    "description": "管理グループ <mono>{name}</mono> を削除しますか？このグループを参照しているインターフェースは割り当てが解除されます。"
+  },
+  "deleteInterface": {
+    "title": "インターフェース設定を削除",
+    "description": "インターフェース <mono>{name}</mono> のトラフィックエンジニアリングパラメータを削除しますか？このインターフェースのTE設定はすべてクリアされます。",
+    "confirm": "インターフェース設定を削除"
+  },
+  "deleteAll": {
+    "title": "トラフィックエンジニアリングを削除",
+    "description": "すべての管理グループとインターフェースを含む、トラフィックエンジニアリング設定の全体を削除しますか？"
+  }
+}

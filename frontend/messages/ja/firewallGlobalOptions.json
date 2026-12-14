@@ -1,0 +1,108 @@
+{
+  "title": "グローバルオプション",
+  "subtitle": "ファイアウォールのグローバル設定を構成します",
+  "reset": "リセット",
+  "unsavedChanges": "未保存の変更があります",
+  "loadFailed": "グローバルオプションを読み込めませんでした",
+  "saveSuccess": "設定を正常に保存しました",
+  "saveFailed": "設定を保存できませんでした",
+  "options": {
+    "notSetDefault": "未設定（デフォルト）",
+    "notSet": "未設定",
+    "enable": "有効化",
+    "disable": "無効化",
+    "accept": "許可 (Accept)",
+    "drop": "破棄 (Drop)",
+    "reject": "拒否 (Reject)",
+    "strict": "厳格",
+    "loose": "緩やか",
+    "emerg": "緊急",
+    "alert": "警戒",
+    "crit": "重大",
+    "err": "エラー",
+    "warn": "警告",
+    "notice": "通知",
+    "info": "情報",
+    "debug": "デバッグ"
+  },
+  "icmp": {
+    "title": "ICMP 設定",
+    "allPing": "すべての Ping",
+    "broadcastPing": "ブロードキャスト Ping",
+    "directedBroadcast": "ダイレクトブロードキャスト"
+  },
+  "sourceRouting": {
+    "title": "送信元ルーティング",
+    "ipv4": "IPv4 送信元ルーティング",
+    "ipv6": "IPv6 送信元ルーティング"
+  },
+  "redirects": {
+    "title": "ICMP リダイレクト",
+    "receiveIpv4": "リダイレクトを受信（IPv4）",
+    "receiveIpv6": "リダイレクトを受信（IPv6）",
+    "send": "リダイレクトを送信"
+  },
+  "security": {
+    "title": "セキュリティオプション",
+    "logMartians": "不正な送信元アドレスをログに記録",
+    "sourceValidation": "送信元検証",
+    "ipv6SourceValidation": "IPv6 送信元検証",
+    "synCookies": "SYNクッキー",
+    "twaHazards": "TWA ハザード保護"
+  },
+  "dns": {
+    "title": "DNSリゾルバー",
+    "resolverCache": "リゾルバーキャッシュ",
+    "resolverInterval": "リゾルバー間隔（秒）"
+  },
+  "statePolicies": {
+    "title": "状態ポリシー",
+    "established": "確立済み",
+    "invalid": "無効",
+    "related": "関連",
+    "action": "アクション",
+    "logLevel": "ログレベル",
+    "log": "ログ",
+    "offloadTarget": "フローテーブルへオフロード"
+  },
+  "bridged": {
+    "title": "ブリッジトラフィック",
+    "ipv4": "IPv4ブリッジトラフィックに適用",
+    "ipv6": "IPv6ブリッジトラフィックに適用",
+    "acceptInvalid": "無効なEthernetタイプを許可 (Accept)"
+  },
+  "geoip": {
+    "title": "GeoIP",
+    "provider": "プロバイダー",
+    "accountId": "MaxMindアカウントID",
+    "licenseKey": "MaxMind ライセンスキー",
+    "lite": "MaxMind GeoLite2 を使用",
+    "sourceAddress": "送信元アドレス",
+    "vrf": "VRF"
+  },
+  "timeouts": {
+    "title": "接続タイムアウト",
+    "icmp": "ICMP（秒）",
+    "other": "その他（秒）",
+    "established": "確立済み",
+    "close": "クローズ",
+    "closeWait": "クローズ待機",
+    "finWait": "FIN 待機",
+    "lastAck": "最終 ACK",
+    "synRecv": "SYN 受信",
+    "synSent": "SYN 送信済み",
+    "timeWait": "TIME 待機",
+    "stream": "ストリーム",
+    "udpOther": "その他",
+    "tcp": "TCP",
+    "udp": "UDP"
+  },
+  "errors": {
+    "resolverIntervalRange": "リゾルバー間隔は{min}秒から{max}秒の範囲で指定してください",
+    "timeoutRange": "各タイムアウトは{min}秒から{max}秒の範囲で指定してください",
+    "maxmindAccountRequired": "MaxMindプロバイダーにはアカウントIDが必要です",
+    "maxmindKeyRequired": "MaxMindプロバイダーにはライセンスキーが必要です",
+    "licenseKeyIsMask": "マスクではなく、ライセンスキー自体を入力してください",
+    "sourceAddressInvalid": "送信元アドレスにはIPv4またはIPv6アドレスを指定してください"
+  }
+}

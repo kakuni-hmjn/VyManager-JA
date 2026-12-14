@@ -1,0 +1,23 @@
+{
+  "trigger": "すべてを検索…",
+  "placeholder": "ページ、ルール、インターフェース、NAT、BGP、HAProxyなどを検索…",
+  "filter": "フィルター",
+  "all": "すべて",
+  "allTypes": "すべての種類",
+  "columnsLabel": "列：",
+  "columns": {
+    "title": "タイトル",
+    "context": "コンテキスト",
+    "kind": "種類",
+    "description": "説明"
+  },
+  "buildingIndex": "検索インデックスを構築しています…",
+  "noResults": "結果が見つかりません",
+  "startTyping": "入力を開始して目的の項目を検索してください",
+  "starred": "お気に入り",
+  "addFavorite": "お気に入りに追加",
+  "removeFavorite": "お気に入りから削除",
+  "toOpen": "Kで開く",
+  "resultCount": "{count, plural, one {#件} other {#件}} · ",
+  "shortcuts": "↑↓ 移動 · Enter 開く · ★ 保存"
+}

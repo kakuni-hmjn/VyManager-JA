@@ -1,0 +1,54 @@
+{
+  "content": {
+    "loadFailed": "TFTP サーバーの設定を読み込めませんでした",
+    "title": "TFTP サーバー",
+    "subtitle": "Trivial File Transfer Protocol — ネットワークデバイスにファイルを提供します",
+    "editSettings": "設定を編集",
+    "setup": "TFTP サーバーを設定",
+    "removeService": "TFTP サーバーを削除",
+    "notConfigured": "TFTP サーバーは設定されていません。",
+    "settings": "設定",
+    "directory": "ディレクトリ",
+    "port": "ポート",
+    "defaultPort": "デフォルト（{value}）",
+    "uploads": "アップロード",
+    "allowed": "許可",
+    "readOnlyUploads": "読み取り専用",
+    "listenAddresses": "リッスンアドレス",
+    "listenEmpty": "リッスンアドレスがありません。TFTP サーバーには少なくとも 1 つ必要です。",
+    "colAddress": "アドレス"
+  },
+  "delete": {
+    "title": "リッスンアドレスの削除",
+    "description": "TFTP サーバーからリッスンアドレス <mono>{address}</mono> を削除しますか？この操作は取り消せません。",
+    "remove": "削除",
+    "failed": "リッスンアドレスを削除できませんでした"
+  },
+  "remove": {
+    "title": "TFTP サーバーを削除",
+    "description": "サービス tftp-server を、その設定およびすべてのリッスンアドレスごと削除しますか？",
+    "apply": "適用",
+    "failed": "TFTP サーバーを削除できませんでした"
+  },
+  "general": {
+    "directoryRequired": "TFTP サーバーを起動するにはディレクトリが必要です",
+    "portRange": "ポートは {min} から {max} の間で指定してください",
+    "title": "TFTP サーバーの設定",
+    "setupTitle": "TFTP サーバーを設定",
+    "description": "提供するディレクトリ、リッスンポート、アップロードの動作を設定します",
+    "directory": "ディレクトリ",
+    "directoryPlaceholder": "例: /config/tftpboot",
+    "port": "ポート",
+    "allowUploads": "アップロードを許可"
+  },
+  "listen": {
+    "addressRequired": "IP アドレスが必要です",
+    "addressInvalid": "有効な IPv4 または IPv6 アドレスを入力してください",
+    "addressExists": "リッスンアドレス \"{address}\" は既に存在します",
+    "editTitle": "リッスンアドレスを編集",
+    "addTitle": "リッスンアドレスを追加",
+    "description": "TFTP サーバーを特定のローカル IP アドレスにバインドします。必要に応じて VRF 内でも指定できます",
+    "ipAddress": "IP アドレス",
+    "ipAddressPlaceholder": "例: 192.0.2.1 または 2001:db8::1"
+  }
+}

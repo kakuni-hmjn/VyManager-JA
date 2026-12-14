@@ -1,0 +1,55 @@
+{
+  "content": {
+    "loadFailed": "Salt Minion の設定の読み込みに失敗しました",
+    "subtitle": "設定管理エージェント — Saltマスターに接続し、状態の自動適用を行います",
+    "editSettings": "設定を編集",
+    "removeService": "Salt Minion を削除",
+    "masters": "マスター",
+    "minionId": "ミニオンID",
+    "hostname": "ホスト名",
+    "interval": "間隔",
+    "intervalValue": "{value} 分",
+    "intervalDefault": "{value} 分（デフォルト）",
+    "hash": "ハッシュ",
+    "hashDefault": "{value}（デフォルト）",
+    "masterServers": "マスターサーバー",
+    "noMasters": "マスターが設定されていません",
+    "noMastersHint": "ミニオンが接続するには、少なくとも1台のマスターサーバーが必要です",
+    "configuration": "設定",
+    "masterKeyUrl": "マスターキーURL",
+    "notConfigured": "未設定",
+    "sourceInterface": "送信元インターフェース",
+    "defaultRoute": "デフォルトルート",
+    "unsupportedTitle": "このデバイスには Salt Minion が含まれていません",
+    "unsupportedBody": "接続中のルーターでは Salt Minion は利用できません。マスターサーバーとミニオンの設定を行うには、Salt Minion を含むデバイスに切り替えてください。"
+  },
+  "hash": {
+    "defaultLabel": "デフォルト（{value}）"
+  },
+  "settings": {
+    "title": "Salt Minion 設定を編集",
+    "description": "マスターサーバー、ミニオンID、接続オプションを設定します",
+    "masterServers": "マスターサーバー",
+    "masterServersPlaceholder": "例: salt-master.example.com または 10.0.0.1",
+    "minionId": "ミニオンID",
+    "minionIdPlaceholder": "ホスト名（デフォルト）",
+    "interval": "更新間隔",
+    "intervalPlaceholder": "{value}（デフォルト）",
+    "minutes": "分",
+    "hash": "ハッシュアルゴリズム",
+    "masterKeyUrl": "マスターキーURL",
+    "sourceInterface": "送信元インターフェース",
+    "saveFailed": "Salt Minion 設定の保存に失敗しました"
+  },
+  "problem": {
+    "masterInvalid": "{master} はIPアドレスまたはホスト名ではありません",
+    "masterDuplicate": "{master} が2回登録されています",
+    "intervalRange": "更新間隔は {min}～{max} 分である必要があります"
+  },
+  "remove": {
+    "title": "Salt Minion を削除しますか？",
+    "description": "これにより、マスターサーバーを含むルーター上の Salt Minion サービスおよびすべての設定が削除されます。",
+    "apply": "削除",
+    "failed": "Salt Minion の削除に失敗しました"
+  }
+}

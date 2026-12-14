@@ -1,0 +1,60 @@
+{
+  "defaultValue": "{value}（デフォルト）",
+  "allAddresses": "すべてのアドレス",
+  "content": {
+    "loadFailed": "DHCPv6リレー設定を読み込めませんでした",
+    "statusFailed": "サービスの状態を更新できませんでした",
+    "deleteFailed": "DHCPv6リレーサービスを削除できませんでした",
+    "unconfigured": "未設定",
+    "active": "稼働中",
+    "title": "DHCPv6リレー",
+    "subtitle": "クライアントからのDHCPv6要求を一元管理されたDHCPv6サーバーへ転送します",
+    "enableService": "サービスを有効化",
+    "disableService": "サービスを無効化",
+    "editConfiguration": "設定を編集",
+    "configure": "設定",
+    "disabledBanner": "DHCPv6リレーは無効です。クライアントの要求は転送されません。",
+    "reenable": "再度有効化",
+    "emptyTitle": "DHCPv6リレーが設定されていません",
+    "emptyDescription": "クライアントの要求を一元管理されたDHCPv6サーバーへ転送するように、DHCPv6リレーエージェントを設定します。リッスンインターフェース（クライアント側）と、サーバーアドレスを指定したアップストリームインターフェース（サーバー側）を定義してください。",
+    "configureRelay": "DHCPv6リレーを設定",
+    "serviceStatus": "サービスの状態",
+    "maxHopCount": "最大ホップ数",
+    "listenInterfaces": "リッスンインターフェース",
+    "upstreamInterfaces": "アップストリームインターフェース",
+    "globalOptions": "グローバルオプション",
+    "interfaceIdOption": "インターフェースIDオプション",
+    "noServerAddresses": "サーバーアドレスなし"
+  },
+  "confirm": {
+    "disableTitle": "DHCPv6リレーを無効にしますか？",
+    "disableDescription": "クライアントのDHCPv6要求は転送されなくなります。設定は保持されます。",
+    "enableTitle": "DHCPv6リレーを有効にしますか？",
+    "enableDescription": "保存されている設定で、クライアントのDHCPv6要求の転送を開始します。",
+    "deleteTitle": "DHCPv6リレーを削除しますか？",
+    "deleteDescription": "DHCPv6リレーサービス全体を削除します。リッスンインターフェース、アップストリームインターフェース、およびグローバルオプションがすべて削除されます。"
+  },
+  "modal": {
+    "errors": {
+      "listenInvalid": "リッスンインターフェース{iface}: 「{addr}」は有効なIPv6アドレスではありません",
+      "upstreamInvalid": "アップストリームインターフェース{iface}: 「{addr}」は有効なIPv6アドレスではありません",
+      "duplicateAddress": "{addr}はすでに{iface}に登録されています",
+      "hopCountRange": "最大ホップ数には{min}～{max}の整数を指定してください",
+      "listenRequired": "リッスンインターフェースを1つ以上指定してください",
+      "upstreamRequired": "DHCPv6要求を転送するには、アップストリームインターフェースを1つ以上指定してください",
+      "upstreamAddressRequired": "アップストリームインターフェース{iface}には、サーバーアドレスを1つ以上指定してください",
+      "updateFailed": "DHCPv6リレー設定を保存できませんでした"
+    },
+    "editTitle": "DHCPv6リレー設定を編集",
+    "editDescription": "DHCPv6リレーサービスの設定を変更します。",
+    "createDescription": "クライアントの要求を一元管理されたサーバーへ転送するように、DHCPv6リレーエージェントを設定します。",
+    "disableService": "DHCPv6リレーサービスを無効化",
+    "examplePlaceholder": "例: {example}",
+    "listenAddress": "{iface}のリッスンアドレス",
+    "serverIpv6Address": "サーバーのIPv6アドレス",
+    "selectListenInterface": "追加するリッスンインターフェースを選択",
+    "selectUpstreamInterface": "追加するアップストリームインターフェースを選択",
+    "useInterfaceIdOption": "Interface-IDオプションを使用",
+    "saveConfiguration": "設定を保存"
+  }
+}

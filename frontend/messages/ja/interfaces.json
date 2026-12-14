@@ -1,0 +1,293 @@
+{
+  "page": {
+    "title": "インターフェース",
+    "total": "合計 {count} 件",
+    "loadFailed": "インターフェースデータの取得に失敗しました",
+    "loading": "インターフェースを読み込み中…",
+    "failedToLoadInterfaces": "インターフェースの取得に失敗しました",
+    "tryAgain": "再試行"
+  },
+  "types": {
+    "bonding": "ボンディング",
+    "bridge": "ブリッジ",
+    "dummy": "ダミー",
+    "ethernet": "イーサネット",
+    "input": "入力 (Input)",
+    "loopback": "ループバック",
+    "pseudoEthernet": "擬似イーサネット",
+    "tunnel": "トンネル",
+    "virtualEthernet": "仮想 Ethernet",
+    "wireless": "無線"
+  },
+  "sidebar": {
+    "interfaceCount": "{count} 件のインターフェース",
+    "vlanCount": "{count} 件の VLAN",
+    "tunnelCount": "{count} 件のトンネル"
+  },
+  "titles": {
+    "ethernet": "Ethernet インターフェース",
+    "vlan": "VLAN 一覧",
+    "vxlan": "VXLAN インターフェース",
+    "tunnel": "トンネル インターフェース",
+    "l2tpv3": "L2TPv3 インターフェース",
+    "dummy": "ダミー インターフェース",
+    "geneve": "GENEVE インターフェース",
+    "input": "入力 インターフェース",
+    "loopback": "ループバックインターフェース",
+    "macsec": "MACsec インターフェース",
+    "bonding": "ボンディング インターフェース",
+    "bridge": "ブリッジ インターフェース",
+    "pppoe": "PPPoE インターフェース",
+    "pseudoEthernet": "擬似 Ethernet インターフェース",
+    "sstpc": "SSTPC インターフェース",
+    "virtualEthernet": "仮想 Ethernet インターフェース",
+    "vpp": "VPP インターフェース",
+    "vti": "VTI インターフェース",
+    "wireless": "無線 インターフェース",
+    "wwan": "WWAN インターフェース",
+    "wireguard": "WireGuard インターフェース"
+  },
+  "descriptions": {
+    "ethernet": "物理および仮想Ethernetインターフェースの設定",
+    "vlan": "802.1Q VLAN、QinQサービス（VIF-S）、およびQinQカスタマー（VIF-C）サブインターフェース",
+    "vxlan": "オーバーレイネットワーク用のVXLANトンネルインターフェース",
+    "tunnel": "GRE、IPIP、SIT、ERSPANなどのトンネルインターフェース",
+    "l2tpv3": "Layer 2 Tunnel Protocol Version 3トンネルインターフェース",
+    "dummy": "テストおよびルーティング用のソフトウェアのみのダミーインターフェース",
+    "geneve": "ネットワーク仮想化のカプセル化に使用するGENEVEトンネルインターフェース",
+    "input": "トラフィックのリダイレクトおよびシェーピング用のInput Functional Block（IFB）インターフェース",
+    "loopback": "ローカルアドレスの割り当ておよびルーティング用のループバックインターフェース",
+    "macsec": "レイヤー2暗号化用のIEEE 802.1AE MACsecインターフェース",
+    "bonding": "高可用性とスループット向上のためのリンクアグリゲーション（ボンディング）インターフェース",
+    "bridge": "レイヤー2ネットワークブリッジ用のブリッジインターフェース",
+    "pppoe": "PPP over Ethernetダイヤルアップインターフェース — Ethernet送信元を介して上流のアクセスコンセントレーターに接続します",
+    "pseudoEthernet": "設定可能な分離モードを備え、物理Ethernetポートに関連付けられたMacVLAN疑似Ethernetインターフェース",
+    "sstpc": "SSTPクライアントインターフェース — PPPをHTTPS上でリモートサーバーへトンネリングし、制限の厳しいファイアウォールを通過してVPN接続を確立します",
+    "virtualEthernet": "仮想Ethernet（veth）ピアインターフェースのペア — ネットワーク名前空間を接続するカーネルレベルのポイントツーポイントリンク",
+    "vpp": "VPP（Vector Packet Processing）インターフェース — ボンディング、ブリッジ、GRE、IPIP、ループバック、VXLAN、およびXConnectタイプ",
+    "vti": "仮想トンネルインターフェース（VTI）— IPsecトンネル用のルーティング可能なエンドポイント",
+    "wireless": "無線（802.11）インターフェース — アクセスポイント、ステーション、およびモニターモード",
+    "wwan": "無線WAN（セルラーモデム）インターフェース — LTE/5GモデムでAPNを介して接続します",
+    "wireguard": "WireGuardトンネルインターフェースとステータス"
+  },
+  "create": {
+    "ethernet": "インターフェースを作成",
+    "vxlan": "VXLANインターフェースを作成",
+    "tunnel": "トンネルを作成",
+    "dummy": "ダミーインターフェースを作成",
+    "geneve": "GENEVEインターフェースを作成",
+    "input": "入力インターフェースを作成",
+    "l2tpv3": "L2TPv3インターフェースを作成",
+    "loopback": "ループバックを設定",
+    "macsec": "MACsecインターフェースを作成",
+    "bonding": "ボンディングを作成",
+    "bridge": "ブリッジを作成",
+    "pppoe": "PPPoEインターフェースを作成",
+    "pseudoEthernet": "疑似Ethernetインターフェースを作成",
+    "sstpc": "SSTPCインターフェースを作成",
+    "virtualEthernet": "仮想Ethernetインターフェースを作成",
+    "vpp": "VPPインターフェースを作成",
+    "vti": "VTIインターフェースを作成",
+    "wireless": "無線インターフェースを作成",
+    "wwan": "WWANインターフェースを作成",
+    "wireguard": "WireGuard を管理",
+    "vlan": "{label} を作成",
+    "wirelessInterface": "無線インターフェースを作成",
+    "wwanInterface": "WWANインターフェースを作成"
+  },
+  "vlan": {
+    "tabVifS": "VIF-S（QinQサービス）",
+    "tabVifC": "VIF-C（QinQカスタマー）"
+  },
+  "search": {
+    "ethernet": "名前、説明、IPアドレス、VRF、またはMACで検索...",
+    "vlan": "名前、親、説明、IPアドレス、またはVRFで検索...",
+    "vxlan": "名前、説明、アドレス、またはVNIで検索...",
+    "tunnel": "名前、説明、アドレス、カプセル化方式、またはリモートで検索...",
+    "dummy": "名前、説明、アドレス、またはVRFで検索...",
+    "geneve": "名前、説明、アドレス、リモート、またはVNIで検索...",
+    "input": "名前、説明、またはリダイレクトで検索...",
+    "l2tpv3": "名前、説明、リモート、またはアドレスで検索...",
+    "loopback": "名前、説明、またはアドレスで検索...",
+    "bonding": "名前、説明、アドレス、モード、またはメンバーで検索...",
+    "bridge": "名前、説明、アドレス、またはメンバーで検索...",
+    "pppoe": "名前、送信元、AC、またはユーザー名で検索...",
+    "pseudoEthernet": "名前、説明、送信元、またはアドレスで検索...",
+    "virtualEthernet": "名前、ピア、説明、またはアドレスで検索...",
+    "default": "名前、説明、またはアドレスで検索..."
+  },
+  "empty": {
+    "ethernet": {
+      "noMatch": "検索条件に一致するEthernetインターフェースはありません",
+      "none": "Ethernetインターフェースが設定されていません"
+    },
+    "vxlan": {
+      "noMatch": "検索条件に一致するVXLANインターフェースはありません",
+      "none": "VXLANインターフェースは設定されていません"
+    },
+    "tunnel": {
+      "noMatch": "検索条件に一致するトンネルインターフェースはありません",
+      "none": "トンネルインターフェースは設定されていません"
+    },
+    "dummy": {
+      "noMatch": "検索条件に一致するダミーインターフェースはありません",
+      "none": "ダミーインターフェースが設定されていません"
+    },
+    "geneve": {
+      "noMatch": "検索条件に一致するGENEVEインターフェースはありません",
+      "none": "GENEVEインターフェースが設定されていません"
+    },
+    "l2tpv3": {
+      "noMatch": "検索条件に一致するL2TPv3インターフェースはありません",
+      "none": "L2TPv3インターフェースは設定されていません"
+    },
+    "input": {
+      "noMatch": "検索条件に一致する入力インターフェースはありません",
+      "none": "入力インターフェースが設定されていません"
+    },
+    "loopback": {
+      "noMatch": "検索条件に一致するループバックインターフェースはありません",
+      "none": "ループバックインターフェースは設定されていません"
+    },
+    "macsec": {
+      "noMatch": "検索条件に一致するMACsecインターフェースはありません",
+      "none": "MACsecインターフェースは設定されていません"
+    },
+    "pppoe": {
+      "noMatch": "検索条件に一致するPPPoEインターフェースはありません",
+      "none": "PPPoEインターフェースは設定されていません"
+    },
+    "pseudoEthernet": {
+      "noMatch": "検索条件に一致する疑似イーサネットインターフェースはありません",
+      "none": "疑似イーサネットインターフェースは設定されていません"
+    },
+    "sstpc": {
+      "noMatch": "検索条件に一致するSSTPCインターフェースはありません",
+      "none": "SSTPCインターフェースは設定されていません"
+    },
+    "virtualEthernet": {
+      "noMatch": "検索条件に一致する仮想イーサネットインターフェースはありません",
+      "none": "仮想イーサネットインターフェースは設定されていません"
+    },
+    "bonding": {
+      "noMatch": "検索条件に一致するボンディングインターフェースはありません",
+      "none": "ボンディングインターフェースが設定されていません"
+    },
+    "bridge": {
+      "noMatch": "検索条件に一致するブリッジインターフェースはありません",
+      "none": "ブリッジインターフェースが設定されていません"
+    },
+    "vti": {
+      "noMatch": "検索条件に一致するVTIインターフェースはありません",
+      "none": "VTIインターフェースは設定されていません"
+    },
+    "wireless": {
+      "noMatch": "検索条件に一致する無線インターフェースはありません",
+      "none": "無線インターフェースは設定されていません"
+    },
+    "wwan": {
+      "noMatch": "検索条件に一致するWWANインターフェースはありません",
+      "none": "WWANインターフェースは設定されていません"
+    },
+    "wireguard": {
+      "noMatch": "検索条件に一致するWireGuardインターフェースはありません",
+      "none": "WireGuardインターフェースは設定されていません"
+    },
+    "vlan": {
+      "noMatch": {
+        "vif": "検索条件に一致するVLANはありません",
+        "vifS": "検索条件に一致するVIF-Sはありません",
+        "vifC": "検索条件に一致するVIF-Cはありません"
+      },
+      "none": {
+        "vif": "VLANは設定されていません",
+        "vifS": "VIF-Sは設定されていません",
+        "vifC": "VIF-Cは設定されていません"
+      }
+    },
+    "vpp": {
+      "noMatch": "検索条件に一致するVPP {label}インターフェースはありません",
+      "none": "VPP {label}インターフェースは設定されていません"
+    }
+  },
+  "table": {
+    "parent": "親",
+    "addresses": "アドレス",
+    "extra": "追加情報",
+    "macHwId": "MAC / ハードウェアID",
+    "vlans": "VLAN 一覧",
+    "optic": "光モジュール",
+    "source": "送信元",
+    "remotes": "リモート",
+    "remote": "リモート",
+    "encapsulation": "カプセル化方式",
+    "tunnelId": "トンネルID",
+    "sessionId": "セッションID",
+    "redirect": "リダイレクト",
+    "sourceValidation": "送信元検証",
+    "cipher": "暗号方式",
+    "securityMode": "セキュリティモード",
+    "acService": "AC / サービス",
+    "sourceInterface": "送信元インターフェース",
+    "mode": "モード",
+    "server": "サーバー",
+    "port": "ポート",
+    "peer": "ピア",
+    "namespace": "名前空間",
+    "subInterfaces": "サブインターフェース",
+    "hashPolicy": "ハッシュポリシー",
+    "members": "メンバー",
+    "tunnelType": "トンネルタイプ",
+    "key": "キー",
+    "subInterface": "サブインターフェース",
+    "type": "タイプ",
+    "channel": "チャネル",
+    "security": "セキュリティ",
+    "peers": "ピア",
+    "showingInterfaces": "{total}件中{shown}件のインターフェースを表示",
+    "showingTunnels": "{total}件中{shown}件のトンネルを表示",
+    "showingVlans": {
+      "vif": "{count}件のVLANを表示",
+      "vifS": "{count, plural, one {# 件のVIF-Sを表示} other {# 件のVIF-Sを表示}}",
+      "vifC": "{count}件のVIF-Cを表示"
+    },
+    "showingVpp": "{shown, plural, one {{total}件中#件のインターフェースを表示} other {{total}件中#件のインターフェースを表示}}"
+  },
+  "optic": {
+    "alarm": "アラーム",
+    "alarmTitle": "光モジュールのアラーム",
+    "warning": "警告",
+    "warningTitle": "光モジュールの警告",
+    "healthy": "正常",
+    "healthyTitle": "光モジュールは正常です",
+    "na": "該当なし",
+    "noneTitle": "光トランシーバーがありません",
+    "error": "エラー",
+    "errorTitle": "トランシーバーの読み取りに失敗しました",
+    "absentTitle": "トランシーバーが検出されません"
+  },
+  "actions": {
+    "viewDiagnostics": "トランシーバー診断を表示"
+  },
+  "macsec": {
+    "static": "静的"
+  },
+  "vpp": {
+    "memberCount": "{count, plural, one {# メンバー} other {# メンバー}}",
+    "bviCount": " ({count} BVI)"
+  },
+  "bridge": {
+    "vifCount": "{count, plural, one {# 件のVIF} other {# 件のVIF}}",
+    "vifSubInterfaces": "VIFサブインターフェース（{count}）",
+    "addVif": "VIFを追加",
+    "noVifs": "このブリッジにはVIFが設定されていません。"
+  },
+  "wireless": {
+    "open": "オープン",
+    "station": "ステーション",
+    "monitor": "モニター"
+  },
+  "wireguard": {
+    "auto": "自動"
+  }
+}

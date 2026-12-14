@@ -1,0 +1,73 @@
+{
+  "adding": "追加中...",
+  "setupProxy": "IGMP プロキシを設定",
+  "upstream": "上流",
+  "downstream": "下流",
+  "interface": "インターフェース",
+  "ttlThreshold": "TTLしきい値",
+  "thresholdPlaceholder": "1（デフォルト）",
+  "alternateSubnets": "代替サブネット",
+  "whitelist": "マルチキャストグループホワイトリスト",
+  "altSubnetPlaceholder": "例: 10.0.0.0/8",
+  "whitelistPlaceholder": "例: 239.0.0.0/8",
+  "content": {
+    "loadFailed": "IGMP プロキシ設定の読み込みに失敗しました",
+    "updateStatusFailed": "プロキシステータスの更新に失敗しました",
+    "updateQuickleaveFailed": "クイックリーフ設定の更新に失敗しました",
+    "title": "IGMP プロキシ",
+    "subtitle": "上流ネットワークと下流ネットワークの間でマルチキャストトラフィックをプロキシする",
+    "proxyEnabled": "プロキシ有効",
+    "active": "アクティブ",
+    "quickleave": "Quickleave",
+    "statInterfaces": "インターフェース",
+    "searchInterfaces": "インターフェースを検索...",
+    "noInterfaces": "インターフェースが設定されていません",
+    "noInterfacesHint": "IGMP プロキシには、少なくとも 1 つの上流インターフェースと 1 つの下流インターフェースが必要です。両方を一度に設定するには、セットアップウィザードを使用してください。",
+    "noMatch": "\"{query}\" に一致するインターフェースはありません",
+    "colInterface": "インターフェース",
+    "colRole": "役割",
+    "colThreshold": "閾値",
+    "colAltSubnets": "代替サブネット",
+    "colWhitelist": "ホワイトリスト"
+  },
+  "deleteModal": {
+    "failed": "インターフェースの削除に失敗しました",
+    "title": "インターフェースを削除",
+    "description": "<mono>{name}</mono> を IGMP プロキシ設定から削除してもよろしいですか? これにより、インターフェースのロール、しきい値、代替サブネット、ホワイトリストのエントリが削除されます。",
+    "removing": "削除中..."
+  },
+  "interfaceModal": {
+    "interfaceRequired": "インターフェースが必要です",
+    "thresholdRange": "しきい値は {min} から {max} の間である必要があります",
+    "invalidAltSubnet": "代替サブネットの形式が不正です: {value}。CIDR 表記を使用してください (例: 10.0.0.0/8)",
+    "invalidWhitelist": "ホワイトリストの形式が不正です: {value}。CIDR 表記を使用してください (例: 239.0.0.0/8)",
+    "altSubnetExists": "代替サブネットが既に存在します",
+    "whitelistExists": "ホワイトリストエントリが既に存在します",
+    "editTitle": "インターフェースの編集",
+    "editDescription": "{name} の IGMP プロキシ設定を変更します。",
+    "addDescription": "IGMP プロキシ設定に新しいインターフェースを追加します。",
+    "role": "ロール",
+    "roleDefault": "デフォルト ({role})"
+  },
+  "setupModal": {
+    "upstreamRequired": "アップストリームインターフェースが必要です",
+    "downstreamRequired": "下流インターフェースは必須です",
+    "upstreamThresholdRange": "アップストリーム閾値は {min} から {max} の間である必要があります",
+    "downstreamThresholdRange": "下流しきい値は {min} から {max} の範囲で指定してください",
+    "invalidUpstreamAltSubnet": "無効なアップストリーム代替サブネット: {value}。CIDR 表記を使用してください（例：10.0.0.0/8）",
+    "invalidWhitelist": "無効なホワイトリスト: {value}。CIDR 表記を使用してください（例：239.0.0.0/8）",
+    "entryExists": "エントリは既に存在します",
+    "description": "IGMP プロキシには、少なくとも 1 つの上流インターフェースと 1 つの下流インターフェースが必要です。設定して開始してください。",
+    "upstreamInterface": "アップストリームインターフェース",
+    "downstreamInterface": "ダウンストリームのインターフェース",
+    "settingUp": "設定中..."
+  },
+  "confirm": {
+    "title": "IGMPプロキシの変更を適用",
+    "apply": "適用",
+    "disableProxy": "IGMPプロキシを無効にしますか？",
+    "enableProxy": "IGMPプロキシを有効にしますか？",
+    "disableQuickleave": "quickleaveを無効にしますか？",
+    "enableQuickleave": "quickleaveを有効にしますか？"
+  }
+}

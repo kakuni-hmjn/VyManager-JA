@@ -1,0 +1,404 @@
+{
+  "eg": "例：{value}",
+  "content": {
+    "loadFailed": "BGP設定の読み込みに失敗しました",
+    "saveFailed": "保存に失敗しました",
+    "saveOverviewFailed": "概要の保存に失敗しました",
+    "evpnFlagFailed": "EVPNフラグの更新に失敗しました",
+    "addNetworkFailed": "ネットワークの追加に失敗しました",
+    "deleteNetworkFailed": "ネットワークの削除に失敗しました",
+    "addRedistributeFailed": "再配布の追加に失敗しました",
+    "deleteRedistributeFailed": "再配布設定の削除に失敗しました",
+    "addAggregateFailed": "集約の追加に失敗しました",
+    "deleteAggregateFailed": "集約の削除に失敗しました",
+    "networkExists": "ネットワーク {prefix} はすでに設定されています。",
+    "aggregateExists": "集約プレフィックス {prefix} はすでに設定されています。",
+    "prefixInvalid": "{prefix}は{afi}のネットワークプレフィックスではありません。",
+    "systemAsRequired": "システムAS番号は必須です。",
+    "bmpTargetExists": "BMPターゲット {name} はすでに存在します。",
+    "saveParamsFailed": "パラメーターの保存に失敗しました",
+    "subtitle": "ボーダーゲートウェイプロトコル - 自律システムルーティング",
+    "neighbors": "ネイバー",
+    "active": "アクティブ",
+    "shutdown": "シャットダウン",
+    "peerGroups": "ピアグループ",
+    "addressFamilies": "アドレスファミリー",
+    "overviewTab": "概要",
+    "parametersTab": "パラメーター",
+    "bmpTab": "BMP",
+    "bmp": {
+      "sourceInterface": "送信元インターフェース",
+      "minRetry": "最小再試行回数",
+      "maxRetry": "最大再試行回数",
+      "mirror": "ミラーリング",
+      "mirrorBufferLimit": "ミラーリングバッファー上限",
+      "deleteTarget": "ターゲットを削除",
+      "applyChange": "変更を適用"
+    },
+    "defaultValue": "{value}（デフォルト）",
+    "address": "アドレス",
+    "remoteAs": "リモートAS",
+    "peerGroup": "ピアグループ",
+    "prefix": "プレフィックス",
+    "routeMap": "ルートマップ",
+    "routeMapOptional": "ルートマップ（任意）",
+    "yes": "はい",
+    "no": "いいえ",
+    "overview": {
+      "description": "このルーターのBGP基本設定",
+      "systemAs": "システムAS番号",
+      "notConfigured": "未設定",
+      "systemAsHelp": "このBGPルーターの自律システム番号",
+      "routerId": "ルーターID",
+      "autoDetect": "自動検出",
+      "routerIdHelp": "デフォルトのルーター識別子を上書きします",
+      "keepalive": "キープアライブ間隔（秒）",
+      "keepaliveHelp": "ピアにキープアライブメッセージを送信する間隔",
+      "holdTime": "ホールドタイム（秒）",
+      "holdTimeHelp": "ピアをダウンと判定するまでキープアライブを待機する時間",
+      "listenTitle": "動的ネイバー（Listen）",
+      "connectionLimit": "接続上限："
+    },
+    "neighborsTab": {
+      "description": "リモートルーターとのBGPピアリングセッションを設定します",
+      "add": "ネイバーを追加",
+      "empty": "BGPネイバーが設定されていません",
+      "emptyHint": "BGPピアリングセッションを確立するには、ネイバーを追加してください"
+    },
+    "peerGroupsTab": {
+      "description": "複数のネイバーに共通設定を適用するテンプレート",
+      "add": "ピアグループを追加",
+      "empty": "ピアグループが設定されていません",
+      "emptyHint": "複数のネイバーに共通設定を適用するには、ピアグループを作成してください",
+      "members": "メンバー",
+      "memberCount": "{count, plural, one {# ネイバー} other {# ネイバー}}"
+    },
+    "af": {
+      "description": "ネットワーク、再配布、集約、EVPNのグローバルアドレスファミリー設定",
+      "selectPlaceholder": "アドレスファミリーを選択",
+      "evpnTitle": "EVPN制御フラグ",
+      "evpnDescription": "L2VPN EVPNのアドレスファミリーフラグ",
+      "networks": "ネットワーク",
+      "networksHelp": "このBGPルーターから生成するプレフィックス",
+      "redistribute": "再配布",
+      "redistributeHelp": "他のプロトコルのルートをBGPへ再配布します",
+      "protocol": "プロトコル",
+      "metric": "メトリック",
+      "selectEllipsis": "選択...",
+      "aggregate": "集約アドレス",
+      "aggregateHelp": "複数のルートを単一のアドバタイズメントに集約します",
+      "asSet": "ASセット",
+      "summaryOnly": "サマリーのみ",
+      "maximumPaths": "最大パス数",
+      "ebgp": "eBGP",
+      "ibgp": "iBGP",
+      "maximumPathsRange": "最大パス数には1～256の整数を指定してください",
+      "table": "テーブル"
+    },
+    "params": {
+      "description": "BGPの高度なパラメーターと動作設定",
+      "general": "一般設定",
+      "clusterId": "クラスターID",
+      "defaultLocalPref": "デフォルトのローカルプリファレンス",
+      "behaviorFlags": "動作フラグ",
+      "bestpathTitle": "ベストパス選択",
+      "asNotation": "AS表記",
+      "inputQueueLimit": "入力キュー上限",
+      "outputQueueLimit": "出力キュー上限",
+      "updateDelayEstablishWait": "確立待機時間",
+      "updateDelayMaxDelay": "最大遅延時間",
+      "updateDelayNeedsMaxDelay": "確立待機時間を指定するには、最大遅延時間が必要です。",
+      "updateDelayEstablishTooLarge": "確立待機時間は最大遅延時間以下にする必要があります。",
+      "distanceIncomplete": "3つの管理距離をすべて設定するか、すべて未設定にしてください。",
+      "sessionTitle": "AS表記とキュー",
+      "distanceTitle": "管理距離",
+      "flags": {
+        "log_neighbor_changes": {
+          "label": "ネイバー変更をログに記録",
+          "desc": "ネイバーのアップ／ダウンとリセット理由をログに記録します"
+        },
+        "always_compare_med": {
+          "label": "常にMEDを比較",
+          "desc": "同一ASからのルートだけでなく、すべてのルート間でMEDを比較します"
+        },
+        "deterministic_med": {
+          "label": "決定論的MED",
+          "desc": "MEDを比較する前に、パスをAS別にグループ化します"
+        },
+        "ebgp_requires_policy": {
+          "label": "eBGPにポリシーを必須化",
+          "desc": "eBGPセッションにroute-mapを必須とします"
+        },
+        "graceful_shutdown": {
+          "label": "グレースフルシャットダウン",
+          "desc": "グレースフルシャットダウン手順を開始します"
+        },
+        "no_client_to_client_reflection": {
+          "label": "クライアント間リフレクションなし",
+          "desc": "RRクライアント間の経路リフレクションを無効にします"
+        },
+        "no_fast_external_failover": {
+          "label": "外部高速フェイルオーバーなし",
+          "desc": "eBGPリンク停止時の高速フェイルオーバーを無効にします"
+        },
+        "allow_martian_nexthop": {
+          "label": "不正なネクストホップを許可",
+          "desc": "BGPテーブルで不正なネクストホップを許可します"
+        },
+        "disable_ebgp_connected_route_check": {
+          "label": "eBGP直接接続チェックを無効化",
+          "desc": "eBGPピアの直接接続ルートチェックをスキップします"
+        },
+        "fast_convergence": {
+          "label": "高速コンバージェンス",
+          "desc": "変更後のベストパス選択を高速化します"
+        },
+        "network_import_check": {
+          "label": "ネットワークインポートチェック",
+          "desc": "アドバタイズ前にRIB内のBGPネットワーク経路を確認します"
+        },
+        "reject_as_sets": {
+          "label": "ASセットを拒否",
+          "desc": "AS_SETまたはAS_CONFED_SETを含む経路を拒否します"
+        },
+        "route_reflector_allow_outbound_policy": {
+          "label": "RRで送信ポリシーを許可",
+          "desc": "リフレクトされた経路に送信ポリシーを適用します"
+        },
+        "suppress_fib_pending": {
+          "label": "FIB保留中の経路を抑制",
+          "desc": "FIBへのインストール待ちの経路をアドバタイズしません"
+        },
+        "no_suppress_duplicates": {
+          "label": "重複経路の抑制なし",
+          "desc": "重複するBGP経路を抑制しません"
+        },
+        "no_ipv6_auto_ra": {
+          "label": "IPv6自動RAなし",
+          "desc": "IPv6ルーターアドバタイズの自動送信を無効にします"
+        },
+        "no_hard_administrative_reset": {
+          "label": "ハード管理リセットなし",
+          "desc": "管理リセット時にHard Reset通知を送信しません"
+        },
+        "shutdown": {
+          "label": "シャットダウン",
+          "desc": "BGPを管理上シャットダウンします"
+        }
+      },
+      "bestpath": {
+        "as_path_confed": {
+          "label": "ASパスのコンフェデレーション",
+          "desc": "コンフェデレーションセグメントを含めてパス長を比較します"
+        },
+        "as_path_ignore": {
+          "label": "ASパス長を無視",
+          "desc": "ベストパス選択でASパス長を無視します"
+        },
+        "as_path_multipath_relax": {
+          "label": "ASパスのマルチパス条件を緩和",
+          "desc": "異なるASパスを持つプロバイダー間での負荷分散を許可します"
+        },
+        "compare_routerid": {
+          "label": "ルーターIDを比較",
+          "desc": "同一のeBGPパスについてルーターIDを比較します"
+        },
+        "peer_type_multipath_relax": {
+          "label": "ピアタイプのマルチパス条件を緩和",
+          "desc": "iBGPパスとeBGPパス間での負荷分散を許可します"
+        },
+        "bandwidth": {
+          "label": "帯域幅"
+        },
+        "med": {
+          "label": "MED"
+        }
+      },
+      "distance": {
+        "external": "外部",
+        "internal": "内部",
+        "local": "ローカル"
+      }
+    },
+    "afiNames": {
+      "ipv4-unicast": "IPv4ユニキャスト",
+      "ipv6-unicast": "IPv6ユニキャスト",
+      "ipv4-multicast": "IPv4マルチキャスト",
+      "ipv6-multicast": "IPv6マルチキャスト",
+      "ipv4-labeled-unicast": "IPv4 Labeled Unicast",
+      "ipv6-labeled-unicast": "IPv6ラベル付きユニキャスト",
+      "ipv4-vpn": "IPv4 VPN",
+      "ipv6-vpn": "IPv6 VPN",
+      "ipv4-flowspec": "IPv4 FlowSpec",
+      "ipv6-flowspec": "IPv6 FlowSpec",
+      "l2vpn-evpn": "L2VPN EVPN"
+    }
+  },
+  "form": {
+    "basicSettings": "基本設定",
+    "statusOptions": "状態とオプション",
+    "remoteAs": "リモートAS",
+    "peerGroup": "ピアグループ",
+    "updateSource": "更新元",
+    "updateSourcePlaceholder": "例: eth0または192.0.2.1",
+    "shutdown": "シャットダウン",
+    "passive": "パッシブ",
+    "overrideCapability": "ケイパビリティを上書き",
+    "strictCapabilityMatch": "厳密なケイパビリティ一致",
+    "solo": "単独",
+    "linkState": "リンク状態",
+    "bfdStrict": "BFD厳密モード",
+    "bfdStrictHoldTime": "保持時間",
+    "rangeInvalid": "{field}には{min}から{max}までの整数を指定してください。",
+    "afRangeInvalid": "{afi}：{field}には{min}～{max}の整数を指定してください。",
+    "ipv4Invalid": "{field}には有効なIPv4アドレスを指定してください。",
+    "ipAddressInvalid": "{field}には有効なIPv4またはIPv6アドレスを指定してください。",
+    "localAsIsSystemAs": "ローカルASをシステムAS番号と同じ値にすることはできません。",
+    "localAsIsRemoteAs": "ローカルASをリモートASと同じ値にすることはできません。",
+    "multihopWithTtl": "eBGPマルチホップとTTLセキュリティホップを同時に設定することはできません。",
+    "overrideWithStrict": "ケイパビリティの上書きと厳密なケイパビリティ一致を同時に有効にすることはできません。",
+    "passwordWhitespace": "パスワードにスペースを含めることはできません。",
+    "remoteAsRequired": "リモートASを設定するか、リモートASが設定されているピアグループを選択してください。",
+    "remoteAsOverridesPeerGroup": "選択したピアグループにはリモートASがすでに設定されています。リモートASは空欄にしてください。",
+    "localAsNeedsEbgp": "ローカルASはeBGPピアにのみ設定できます。リモートASがシステムAS番号になっています。",
+    "interfaceRemoteAs": "インターフェースネイバーのリモートASとピアグループは、インターフェースノードで設定されます。ここでは空欄のままにしてください。",
+    "peerGroupMixed": "ピアグループのメンバーは、すべて内部ピアまたはすべて外部ピアに統一する必要があります。",
+    "memberOverridesRemoteAs": "このピアグループのメンバーには固有のリモートASが設定されています。ここでリモートASを設定する前に、メンバー側の設定を削除してください。",
+    "memberNeedsRemoteAs": "このピアグループのメンバーには固有のリモートASが設定されていないため、ここで指定したリモートASを削除しないでください。",
+    "memberLocalAsNeedsEbgp": "このピアグループのメンバーにローカルASが設定されています。ローカルASはeBGPピアにのみ設定できるため、ここでリモートASにシステムAS番号を指定することはできません。",
+    "routeReflectorNeedsIbgp": "ルートリフレクタークライアントはiBGPピアにのみ設定できます。リモートASにはinternalまたはシステムAS番号を指定する必要があります。",
+    "interfaceMultihop": "直接接続されたインターフェースネイバーでは、eBGPマルチホップを使用できません。",
+    "unicastWithLabeled": "{family}ユニキャストと{family}ラベル付きユニキャストを同時に有効にすることはできません。",
+    "overrideCapabilityHelp": "ケイパビリティネゴシエーションの結果を上書きします。",
+    "disableCapNeg": "ケイパビリティネゴシエーションを無効化",
+    "disableConnectedCheck": "直結チェックを無効化",
+    "enableBfd": "BFDを有効化",
+    "checkControlPlane": "コントロールプレーン障害を確認",
+    "bfdProfile": "BFDプロファイル",
+    "capability": "ケイパビリティ",
+    "dynamic": "動的",
+    "extendedNexthop": "拡張ネクストホップ",
+    "extendedNexthopHelp": "拡張ネクストホップケイパビリティをアドバタイズします。",
+    "softwareVersion": "ソフトウェアバージョン",
+    "softwareVersionHelp": "ソフトウェアバージョンケイパビリティを広告します。",
+    "advanced": "詳細設定",
+    "ebgpMultihop": "eBGPマルチホップ",
+    "ttlSecurityHops": "TTLセキュリティホップ数",
+    "password": "パスワード",
+    "gracefulRestart": "グレースフルリスタート",
+    "gracefulRestartPlaceholder": "グレースフルリスタートモードを選択",
+    "grEnable": "有効化",
+    "grDisable": "無効化",
+    "grRestartHelper": "再起動ヘルパー",
+    "localAs": "ローカルAS番号",
+    "noPrependReplaceAs": "ASをプリペンドせず置換",
+    "localRole": "ローカルロール",
+    "roleProvider": "プロバイダー",
+    "roleCustomer": "カスタマー",
+    "roleRsServer": "RSサーバー",
+    "roleRsClient": "RSクライアント",
+    "rolePeer": "ピア",
+    "strictMode": "厳密モード",
+    "addressFamilies": "アドレスファミリー",
+    "routeMapImport": "インポート用ルートマップ",
+    "routeMapExport": "エクスポート用ルートマップ",
+    "softReconfig": "受信ソフトリコンフィグレーション",
+    "routeReflectorClient": "ルートリフレクタークライアント"
+  },
+  "neighborModal": {
+    "editTitle": "BGPネイバーを編集",
+    "addTitle": "BGPネイバーを追加",
+    "editDescription": "{address}のBGPネイバー設定を変更します。",
+    "addDescription": "新しいBGPネイバーセッションを設定します。",
+    "addressRequired": "ネイバーアドレスは必須です。",
+    "addressInvalid": "ネイバーアドレスには有効なIPv4またはIPv6アドレスを指定してください。",
+    "addressExists": "ネイバー{address}はすでに存在します。",
+    "address": "アドレス",
+    "addressPlaceholder": "例: 192.0.2.1または2001:db8::1",
+    "addressHelp": "BGPネイバーのIPv4またはIPv6アドレス。",
+    "remoteAsPlaceholder": "例: 65001、「internal」、または「external」",
+    "remoteAsHelp": "自律システム番号、または「internal」/「external」。",
+    "updateSourceHelp": "BGPセッションの送信元アドレスまたはインターフェース。",
+    "shutdownHelp": "このネイバーを管理上無効にします。",
+    "passiveHelp": "セッションを開始せず、リモートピアからの接続を待機します。",
+    "soloHelp": "単独ピア（グループ内で単一の隣接関係）。",
+    "enforceFirstAs": "先頭ASを強制",
+    "enforceFirstAsHelp": "このネイバーから受信したASパスの先頭ASを検証します。",
+    "disableCapNegHelp": "ケイパビリティネゴシエーションの送信を抑止します。",
+    "disableConnectedCheckHelp": "直接接続されたネットワーク上にないeBGPネイバーとのピアリングを許可します。",
+    "bfdHelp": "このネイバーに対して双方向フォワーディング検出（BFD）を有効にします。",
+    "checkControlPlaneHelp": "BFDを使用してコントロールプレーンの障害を検出します。",
+    "dynamicHelp": "動的ケイパビリティを広告します。",
+    "timers": "タイマー",
+    "connectTimer": "接続タイマー",
+    "keepalive": "キープアライブ",
+    "holdtime": "ホールドタイム",
+    "seconds": "秒",
+    "ebgpMultihopPlaceholder": "最大ホップ数（1～255）",
+    "advertisementInterval": "広告間隔",
+    "port": "ポート",
+    "passwordPlaceholder": "BGPセッションのパスワード（任意）",
+    "localAsPlaceholder": "ローカルAS番号",
+    "noPrependHelp": "このピアからの更新にlocal-asをプリペンドせず、ASパス内の実際のASを置き換えます。",
+    "localRolePlaceholder": "ローカルロールを選択（任意）",
+    "strictModeHelp": "リモートピアが正しいロールを送信することを必須にします。",
+    "noAfTypes": "利用可能なアドレスファミリータイプがありません。先にケイパビリティを読み込んでください。",
+    "nexthopSelf": "自身をネクストホップに設定",
+    "force": "強制",
+    "defaultOriginate": "デフォルトルートを生成",
+    "defaultOriginateRouteMap": "デフォルトルート生成用ルートマップ",
+    "asOverride": "ASの上書き",
+    "removePrivateAs": "プライベートASを削除",
+    "all": "すべて",
+    "maximumPrefix": "最大プレフィックス数",
+    "maxPrefixesPlaceholder": "最大プレフィックス数",
+    "allowasIn": "Allowas-In回数",
+    "count": "回数",
+    "weight": "ウェイト",
+    "submit": "ネイバーを追加"
+  },
+  "peerGroupModal": {
+    "editTitle": "ピアグループを編集",
+    "addTitle": "ピアグループを追加",
+    "editDescription": "「{name}」のBGPピアグループ設定を変更します。",
+    "addDescription": "新しいBGPピアグループを設定します。",
+    "nameRequired": "ピアグループ名は必須です",
+    "nameExists": "ピアグループ{name}はすでに存在します。",
+    "nameHelp": "このBGPピアグループの一意の名前。",
+    "remoteAsPlaceholder": "例: 65001、external、またはinternal",
+    "remoteAsHelp": "リモートAS番号、または「external」/「internal」。",
+    "descriptionPlaceholder": "ピアグループの説明",
+    "updateSourceHelp": "BGPセッションの送信元インターフェースまたはアドレス。",
+    "shutdownHelp": "このピアグループを管理上無効にします。",
+    "passiveHelp": "このグループ内のピアへのBGP接続を開始しません。",
+    "disableCapNegHelp": "OPENメッセージでのケイパビリティネゴシエーションの送信を抑制します。",
+    "disableConnectedCheckHelp": "ループバックアドレスを使用する、直接接続されたeBGPピア間のピアリングを許可します。",
+    "bfdHelp": "このピアグループでBidirectional Forwarding Detection（BFD）を有効にします。",
+    "checkControlPlaneHelp": "コントロールプレーンとは独立した障害が発生した場合に、セッションダウンをトリガーします。",
+    "dynamicHelp": "このピアグループに動的ケイパビリティを通知します。",
+    "ebgpMultihopHelp": "eBGPネイバーへの最大ホップ数（1～255）。",
+    "ttlHelp": "TTLセキュリティのホップ値（1～254）を適用します。",
+    "passwordPlaceholder": "MD5認証パスワード",
+    "passwordHelp": "BGP MD5認証パスワード。",
+    "gracefulRestartHelp": "このピアグループのグレースフルリスタートを設定します。",
+    "localAsHelp": "このピアグループに通知する代替ローカルAS番号。",
+    "noPrependHelp": "このピアグループからの更新にローカルASを付加せず、送信する更新内のASを置換します。",
+    "localRolePlaceholder": "ローカルロールを選択",
+    "localRoleHelp": "このピアグループのローカルロールを設定します（RFC 9234）。",
+    "strictModeHelp": "ピアが正しいロールを送信することを必須にし、それ以外の場合はセッションを拒否します。",
+    "afHelp": "このピアグループで有効にするアドレスファミリーを選択します。",
+    "nexthopSelf": "ネクストホップを自身に設定",
+    "submit": "ピアグループを追加"
+  },
+  "deleteNeighbor": {
+    "title": "BGPネイバーを削除",
+    "description": "BGPネイバー<mono>{address}</mono>を削除してもよろしいですか？ピアリングセッションと関連するすべてのアドレスファミリー設定が削除されます。アクティブなBGPセッションは切断されます。",
+    "confirm": "ネイバーを削除"
+  },
+  "deletePeerGroup": {
+    "title": "BGPピアグループを削除",
+    "description": "ピアグループ<mono>{name}</mono>を削除してもよろしいですか？",
+    "membersWarning": "このピアグループは現在、{count, plural, one {<b>#</b> 件のネイバー} other {<b>#</b> 件のネイバー}}から参照されています。これらのネイバーとピアグループとの関連付けは解除されます。",
+    "confirm": "ピアグループを削除"
+  }
+}

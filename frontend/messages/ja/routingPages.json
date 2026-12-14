@@ -1,0 +1,94 @@
+{
+  "unicast": {
+    "title": "ユニキャストプロトコル",
+    "subtitle": "動的ルーティングプロトコル",
+    "loading": "プロトコルを読み込み中...",
+    "empty": "アクセス可能なプロトコルがありません",
+    "items": {
+      "bgp": {
+        "name": "BGP",
+        "description": "ボーダーゲートウェイプロトコル"
+      },
+      "ospf": {
+        "name": "OSPF",
+        "description": "オープン最短経路優先"
+      },
+      "ospfv3": {
+        "name": "OSPFv3",
+        "description": "IPv6 用の OSPF"
+      },
+      "isis": {
+        "name": "IS-IS",
+        "description": "中間システム間プロトコル"
+      },
+      "openfabric": {
+        "name": "OpenFabric",
+        "description": "OpenFabric プロトコル"
+      },
+      "rip": {
+        "name": "RIP",
+        "description": "ルーティング情報プロトコル"
+      },
+      "ripng": {
+        "name": "RIPng",
+        "description": "次世代 RIP"
+      },
+      "babel": {
+        "name": "Babel",
+        "description": "Babel ルーティングプロトコル"
+      }
+    }
+  },
+  "infrastructure": {
+    "title": "ルーティングインフラストラクチャ",
+    "subtitle": "高度なルーティング機能",
+    "loading": "インフラストラクチャを読み込み中...",
+    "empty": "アクセス可能なインフラストラクチャがありません",
+    "items": {
+      "bfd": {
+        "name": "BFD",
+        "description": "双方向転送検出"
+      },
+      "mpls": {
+        "name": "MPLS",
+        "description": "マルチプロトコルラベルスイッチング"
+      },
+      "segment-routing": {
+        "name": "セグメントルーティング",
+        "description": "セグメントを使用したソースルーティング"
+      },
+      "nhrp": {
+        "name": "NHRP",
+        "description": "ネクストホップ解決プロトコル"
+      },
+      "rpki": {
+        "name": "RPKI",
+        "description": "リソース公開鍵基盤"
+      },
+      "traffic-engineering": {
+        "name": "トラフィックエンジニアリング",
+        "description": "MPLS-TE リンクパラメータの設定"
+      }
+    }
+  },
+  "multicast": {
+    "title": "マルチキャスト",
+    "subtitle": "マルチキャストルーティングプロトコル",
+    "loading": "マルチキャストプロトコルを読み込み中...",
+    "empty": "アクセス可能なマルチキャストプロトコルがありません",
+    "items": {
+      "igmp-proxy": {
+        "name": "IGMP プロキシ",
+        "description": "インターネットグループ管理プロトコルプロキシ"
+      },
+      "pim": {
+        "name": "PIM",
+        "description": "プロトコルに依存しないマルチキャスト"
+      },
+      "pim6": {
+        "name": "PIM6",
+        "description": "IPv6 用のプロトコルに依存しないマルチキャスト"
+      }
+    }
+  }
+}

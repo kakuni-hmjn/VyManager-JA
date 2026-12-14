@@ -1,0 +1,63 @@
+{
+  "content": {
+    "loadFailed": "ブロードキャストリレー設定を読み込めませんでした",
+    "updateStatusFailed": "サービスの状態を更新できませんでした",
+    "deleteServiceFailed": "ブロードキャストリレーサービスを削除できませんでした",
+    "title": "ブロードキャストリレー",
+    "subtitle": "インターフェース間のUDPブロードキャストリレー",
+    "enableService": "サービスを有効化",
+    "disableService": "サービスを無効化",
+    "deleteService": "サービスを削除",
+    "globallyDisabled": "ブロードキャストリレーサービスは全体で無効になっています。すべてのインスタンスが非アクティブです。",
+    "reEnable": "再度有効化",
+    "totalInstances": "インスタンス総数",
+    "activeInstances": "稼働中のインスタンス",
+    "disabledInstances": "無効なインスタンス",
+    "addInstance": "インスタンスを追加",
+    "empty": "リレーインスタンスが設定されていません",
+    "colId": "ID",
+    "colPort": "ポート",
+    "colInterfaces": "インターフェース",
+    "colSourceAddress": "送信元アドレス",
+    "udpPortValue": "UDP/{port}",
+    "active": "稼働中",
+    "confirm": {
+      "disableTitle": "ブロードキャストリレーを無効化",
+      "disableDescription": "ブロードキャストリレーサービスを無効にしますか？",
+      "enableTitle": "ブロードキャストリレーを有効化",
+      "enableDescription": "ブロードキャストリレーサービスを有効にしますか？",
+      "deleteTitle": "ブロードキャストリレーサービスを削除",
+      "deleteDescription": "すべてのリレーインスタンスとともにサービス broadcast-relay を削除しますか？この操作は元に戻せません。",
+      "apply": "適用"
+    }
+  },
+  "delete": {
+    "failed": "インスタンスを削除できませんでした",
+    "title": "リレーインスタンスを削除",
+    "description": "リレーインスタンス<mono>#{id}</mono>を削除してもよろしいですか？この操作は元に戻せません。",
+    "descriptionWithPort": "リレーインスタンス<mono>#{id}</mono>（UDPポート<mono>{port}</mono>）を削除してもよろしいですか？この操作は元に戻せません。",
+    "confirm": "インスタンスを削除"
+  },
+  "modal": {
+    "idRange": "インスタンスIDには{min}から{max}までの整数を指定してください",
+    "idExists": "リレーインスタンス#{id}はすでに存在します",
+    "portRange": "UDPポートには{min}から{max}までの整数を指定してください",
+    "interfacesRequired": "少なくとも{min}個のインターフェースが必要です",
+    "addressInvalid": "送信元アドレスには有効なIPv4アドレスを指定してください（例: 192.168.1.1）",
+    "descriptionTooLong": "説明は{max}文字以内で入力してください",
+    "editTitle": "リレーインスタンスを編集",
+    "addTitle": "リレーインスタンスを追加",
+    "editDescription": "リレーインスタンス#{id}を変更します。",
+    "addDescription": "新しいUDPブロードキャストリレーインスタンスを設定します。",
+    "instanceId": "インスタンスID",
+    "rangePlaceholder": "{min}–{max}",
+    "udpPort": "UDPポート",
+    "udpPortPlaceholder": "例: 67",
+    "interfaces": "インターフェース",
+    "selectInterface": "追加するインターフェースを選択",
+    "sourceAddress": "送信元アドレス",
+    "sourceAddressPlaceholder": "例: 192.168.1.1",
+    "disableInstance": "このインスタンスを無効化",
+    "adding": "追加中..."
+  }
+}

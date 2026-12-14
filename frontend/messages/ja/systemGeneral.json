@@ -1,0 +1,78 @@
+{
+  "unexpectedError": "予期しないエラーが発生しました",
+  "page": {
+    "loadFailed": "システム設定の読み込みに失敗しました。",
+    "title": "システム設定",
+    "subtitle": "VyOS のシステム設定を管理します — ホスト名、ユーザー、syslog、conntrack など。",
+    "readOnly": "システム設定へのアクセスは読み取り専用です。",
+    "loading": "システム設定を読み込んでいます…",
+    "tabs": {
+      "general": "一般",
+      "users": "ユーザーとログイン",
+      "syslog": "Syslog（システムログ）",
+      "conntrack": "コネクショントラッキング（Conntrack）",
+      "hostmap": "ホストマッピング",
+      "ipSettings": "IP 設定",
+      "scheduler": "スケジューラ",
+      "flowAccounting": "フローアカウンティング",
+      "advanced": "詳細設定",
+      "history": "適用履歴"
+    }
+  },
+  "general": {
+    "saved": "一般設定を保存しました",
+    "saveFailed": "設定を保存できませんでした",
+    "title": "一般",
+    "description": "ホスト名、ドメイン、ネームサーバー、タイムゾーン、パフォーマンスプロファイル。",
+    "hostname": "ホスト名",
+    "domainName": "ドメイン名",
+    "timezone": "タイムゾーン",
+    "selectTimezone": "タイムゾーンを選択",
+    "performanceProfile": "パフォーマンスプロファイル",
+    "defaultNotSet": "デフォルト（未設定）",
+    "nameServers": "ネームサーバー",
+    "noneConfigured": "未設定"
+  },
+  "ip": {
+    "saveIpFailed": "IP 設定の保存に失敗しました",
+    "ipSaved": "IP 設定を保存しました",
+    "saveIpv6Failed": "IPv6 設定の保存に失敗しました",
+    "ipv6Saved": "IPv6 設定を保存しました",
+    "ipv4Title": "IPv4 設定",
+    "ipv4Description": "カーネルの IPv4 転送およびマルチパスのオプションです。",
+    "ipv6Title": "IPv6 設定",
+    "ipv6Description": "カーネルの IPv6 転送および近隣探索（Neighbor Discovery）のオプションです。",
+    "arpNdpTableSize": "ARP/NDP テーブルサイズ",
+    "neighborTableSize": "近隣テーブルサイズ",
+    "disableForwarding": "転送を無効化",
+    "multipathIgnoreUnreachable": "マルチパスで到達不能を無視",
+    "multipathLayer4Hashing": "マルチパス Layer4 ハッシュ",
+    "nhtNoResolveViaDefault": "NHT：デフォルト経由での解決を行わない",
+    "strictDad": "厳格な DAD"
+  },
+  "hostMap": {
+    "deleteFailed": "削除に失敗しました",
+    "deleteFailedDetail": "ホストマッピングの削除に失敗しました",
+    "removed": "ホストマッピングを削除しました",
+    "title": "静的ホストマッピング",
+    "description": "ローカルでの DNS 解決のために、ホスト名を静的 IP アドレスにマッピングします。",
+    "addMapping": "マッピングを追加",
+    "ipAddress": "IP アドレス",
+    "aliases": "エイリアス",
+    "empty": "ホストマッピングは設定されていません",
+    "removeTitle": "ホストマッピングの削除",
+    "removeConfirm": "<strong>{name}</strong> の静的マッピングを削除しますか？",
+    "removing": "削除中…",
+    "remove": "削除"
+  },
+  "hostModal": {
+    "hostnameRequired": "ホスト名は必須です。",
+    "ipRequired": "IP アドレスを少なくとも 1 つ入力してください。",
+    "createFailed": "ホストマッピングの作成に失敗しました",
+    "title": "静的ホストマッピングの追加",
+    "description": "ホスト名を静的 IP アドレスにマッピングします。",
+    "ipAddresses": "IP アドレス",
+    "aliasesOptional": "エイリアス（任意）",
+    "adding": "追加中…"
+  }
+}
