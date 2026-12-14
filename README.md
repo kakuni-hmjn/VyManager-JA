@@ -1,3 +1,15 @@
+# VyManager Japanese Edition
+
+> Unofficial Japanese localization maintained by HC.
+
+**[日本語版の説明・ビルド方法](README.ja.md)**
+
+Japanese Edition R4.8.1 / VyManager 1.0.0-beta.5
+
+The original upstream README follows below.
+
+---
+
 # VyManager
 
 > **Multi-tenant network management platform** to configure, deploy, and monitor VyOS instances across multiple sites.
