@@ -26,6 +26,21 @@ maintained by HC.
 - Docker起動スクリプトの権限修正
 - VyOS実機での起動確認
 
+## 配布イメージ・導入
+
+Linux AMD64 向けのビルド済みイメージを配布しています。
+
+```bash
+docker pull ghcr.io/kakuni-hmjn/vymanager-ja-frontend@sha256:c2b1247f705728523ce5a10c1ef24221a6761ff32e8e23e1adea68382f4c7a76
+```
+
+- [既存環境への導入](docs/ja/installation.md)
+- [復旧手順](docs/ja/rollback.md)
+- [トラブルシューティング](docs/ja/troubleshooting.md)
+- [検証結果・制限](docs/ja/validation.md)
+- [配布イメージ対応ソース](https://github.com/kakuni-hmjn/VyManager-JA/tree/b062dc59dc902df2a09278a2bb49c8092e8b91cc)
+- [Releases](https://github.com/kakuni-hmjn/VyManager-JA/releases)
+
 ## ソースコードからのビルド
 
     docker buildx build --platform linux/amd64 \
