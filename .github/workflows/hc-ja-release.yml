@@ -1,0 +1,79 @@
+name: HC Japanese Edition Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: hc-ja-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'kakuni-hmjn/VyManager-JA' && github.ref == 'refs/heads/ja-r4.8.1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    env:
+      IMAGE: ghcr.io/kakuni-hmjn/vymanager-ja-frontend:ja-r4.8.1
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+
+      - name: Build Japanese frontend
+        run: |
+          docker buildx build \
+            --platform linux/amd64 \
+            --build-arg VYMANAGER_VERSION=1.0.0-beta.5 \
+            --build-arg VYMANAGER_ENV=production \
+            --label "org.opencontainers.image.source=https://github.com/kakuni-hmjn/VyManager-JA" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --label "org.opencontainers.image.version=ja-r4.8.1" \
+            --label "org.opencontainers.image.licenses=GPL-3.0-only" \
+            -f Dockerfile.frontend \
+            -t "$IMAGE" \
+            --load .
+
+      - name: Verify runtime permissions
+        run: |
+          docker run --rm \
+            --network none \
+            --entrypoint /bin/sh \
+            "$IMAGE" -ec '
+              test "$(id -u)" = 1000
+              test -r /usr/local/bin/docker-entrypoint.sh
+              test -x /usr/local/bin/docker-entrypoint.sh
+              sh -n /usr/local/bin/docker-entrypoint.sh
+              test -r /app/package.json
+              test -r /app/.next/BUILD_ID
+              echo RUNTIME_PERMISSION=PASS
+            '
+
+      - name: Login to GHCR
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          printf '%s' "$GHCR_TOKEN" |
+          docker login ghcr.io \
+            -u "$GITHUB_ACTOR" \
+            --password-stdin
+
+      - name: Publish verified image
+        run: docker push "$IMAGE"
+
+      - name: Release summary
+        run: |
+          echo "## HC Japanese Edition R4.8.1" >> "$GITHUB_STEP_SUMMARY"
+          echo "Image: $IMAGE" >> "$GITHUB_STEP_SUMMARY"
+          echo "Commit: $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+          echo "Architecture: linux/amd64" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Logout
+        if: always()
+        run: docker logout ghcr.io
